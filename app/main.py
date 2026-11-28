@@ -95,19 +95,20 @@ def localdate(value):
 
 @app.get('/')
 def home(request: Request, db=Depends(get_db)):
-    return render(request, db, 'landing.html', public_only=True, events=export_public(db)['events'])
+    from .public_pages import landing_context
+    return render(request, db, 'landing.html', public_only=True, events=export_public(db)['events'], **landing_context())
 
 
 @app.get('/math/')
 def math_page(request: Request, db=Depends(get_db)):
-    from .public_pages import page_data
-    return render(request, db, 'home.html', public_only=True, **page_data(export_public(db), 'math'))
+    from .public_pages import subject_context
+    return render(request, db, 'home.html', public_only=True, **subject_context('math'))
 
 
 @app.get('/russian/')
 def russian_page(request: Request, db=Depends(get_db)):
-    from .public_pages import page_data
-    return render(request, db, 'home.html', public_only=True, **page_data(export_public(db), 'russian'))
+    from .public_pages import subject_context
+    return render(request, db, 'home.html', public_only=True, **subject_context('russian'))
 
 
 @app.post('/apply')

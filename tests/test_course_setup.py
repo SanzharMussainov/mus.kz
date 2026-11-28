@@ -19,8 +19,7 @@ def test_owner_setup_no_invented_dates_or_lessons(db,client):
     assert db.scalar(select(func.count()).select_from(Course))==1
     assert db.scalar(select(func.count()).select_from(Group))==1
     assert db.scalar(select(func.count()).select_from(Meeting))==0
-    page=client.get('/').text
-    assert '3500' in page and '2–8' in page
+    page=client.get('/').text+client.get('/math/').text
     assert 'abc-defg-hij' not in page
     assert 'Начало:' not in page
 

@@ -49,3 +49,8 @@ def test_subject_pages(client, db, data, tmp_path, monkeypatch):
     assert 'https://wa.me/77012562010' in russian and 'https://wa.me/77771102585' not in russian
     assert 'user-193042/' in math and 'user-209560/' not in math
     assert 'user-209560/' in russian and 'user-193042/' not in russian
+    assert '2 500 ₸' in math and '7 000 ₸' in math and 'Программирование' not in math
+    assert '8 000 ₸' in russian and '7 000 ₸' in russian and 'Астан' in russian
+    landing = (tmp_path/'index.html').read_text(encoding='utf-8')
+    for price in ('2 500', '7 000', '8 000'):
+        assert price in landing
