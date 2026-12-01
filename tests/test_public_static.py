@@ -44,9 +44,9 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     assert [c['title'] for c in page_data(sample, 'russian')['courses']] == ['Reading']
     home = client.get('/')
     assert home.status_code == 200
-    assert client.get('/math/').status_code == 200
-    response = client.get('/russian/', follow_redirects=False)
-    assert response.status_code == 301 and response.headers['location'] == '/'
+    for route in ('/math/', '/russian/'):
+        response = client.get(route, follow_redirects=False)
+        assert response.status_code == 301 and response.headers['location'] == '/'
     probnik = client.get('/probnik/')
     assert probnik.status_code == 200 and 'Пробник ЕНТ' in probnik.text
     assert client.get('/probnik/data/v01/math.json').status_code == 200
@@ -55,13 +55,11 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     landing = (tmp_path/'index.html').read_text(encoding='utf-8')
     for text in ('20 000 ₸', '37 000 ₸', '12 000 ₸', '18 000 ₸', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
                  'https://t.me/+XStYs5VgwLRmOTcy', 'href="/probnik/"', 'theme-ent',
-                 'src="/static/teacher.jpg"', 'Санжар Русланович', 'href="/math/"', '2 500 ₸'):
+                 'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу'):
         assert text in landing
-    for gone in ('Ислам', 'Ахметбек', 'teacher-aigul.jpg', 'Айгуль', 'wa.me/77012562010', 'href="/russian/"'):
+    for gone in ('Ислам', 'Ахметбек', 'buki', 'teacher-aigul.jpg', 'Айгуль', 'wa.me/77012562010', 'href="/russian/"', 'href="/math/"'):
         assert gone not in landing
-    math = (tmp_path/'math/index.html').read_text(encoding='utf-8')
-    assert 'https://wa.me/77771102585' in math and 'user-193042/' in math
-    assert 'wa.me/77012562010' not in math and 'user-209560/' not in math
+    assert 'url=/' in (tmp_path/'math/index.html').read_text(encoding='utf-8')
     assert 'url=/' in (tmp_path/'russian/index.html').read_text(encoding='utf-8')
     test = (tmp_path/'probnik/index.html').read_text(encoding='utf-8')
     assert test.startswith('<!doctype html>') and '<meta charset="utf-8">' in test

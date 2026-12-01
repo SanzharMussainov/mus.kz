@@ -103,14 +103,9 @@ def home(request: Request, db=Depends(get_db)):
 
 
 @app.get('/math/')
-def math_page(request: Request, db=Depends(get_db)):
-    from .public_pages import subject_context
-    return render(request, db, 'home.html', public_only=True, **subject_context('math'))
-
-
 @app.get('/russian/')
-def archived_russian_page():
-    # Aigul's page is archived in archive/teacher-profiles/.
+def archived_subject_page():
+    # The personal teacher pages are archived in archive/teacher-profiles/.
     return RedirectResponse('/', 301)
 
 

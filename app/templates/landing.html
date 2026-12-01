@@ -59,9 +59,22 @@
   </div>
 </section>
 
-<section class="section" id="teacher">
+<section id="teacher" class="section">
+  <div class="section-heading"><div><p class="eyebrow">ПРЕПОДАВАТЕЛИ</p><h2>Рядом, когда<br>нужна подсказка.</h2></div></div>
   <div class="teachers-grid single-teacher">
-<article class="card"><img class="teacher-photo" src="/static/teacher.jpg" alt="Санжар Русланович"><span class="tag">Опыт более 4 лет</span><h2>Математика: школа и ЕНТ</h2><h3>Санжар Русланович</h3><p>Школьная программа, СОР и СОЧ, подготовка к ЕНТ. Разбираем сложные темы и учимся решать самостоятельно.</p>{% for o in prices.math %}<p class="price-line">{{o.title}} — <strong>{{o.price_label}}</strong> / час</p>{% endfor %}<a class="button" href="/math/">Выбрать направление ↗</a></article>
+    <div class="card teacher-card">
+      <img class="teacher-photo" src="/static/teacher.jpg" alt="Санжар Русланович — преподаватель математики" loading="lazy">
+      <span class="tag">Опыт более 4 лет</span>
+      <h3>Санжар Русланович</h3>
+      <p><strong>Школьная математика · Подготовка к ЕНТ</strong></p>
+      <p>Я преподаю математику онлайн на русском и английском языках.</p>
+      <p>В начале обучения я всегда провожу диагностику знаний ученика и составляю индивидуальный план занятий. На уроках мы подробно разбираем теорию и решаем практики. Большое внимание я уделяю регулярной домашней работе и её самостоятельному выполнению.</p>
+      <p><strong>Образование:</strong> Назарбаев Университет, 2027 год. Специальность — компьютерные науки (программист).</p>
+      <div class="ent-teacher-prices">
+        {% for c in courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+      </div>
+      <p><a href="https://wa.me/77771102585">Санжар Русланович · WhatsApp: +7 777 110 25 85</a></p>
+    </div>
   </div>
 </section>
 

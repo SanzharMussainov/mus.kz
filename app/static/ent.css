@@ -29,3 +29,4 @@
 .ent-cta{align-items:center}
 .ent-cta-actions{display:flex;flex-wrap:wrap;gap:14px}
 @media(max-width:700px){.ent-board{box-shadow:6px 6px 0 var(--apricot);padding:22px}.ent-board-mark b{font-size:60px}.ent-cta-actions .button{width:100%}}
+.ent-teacher-prices{margin:18px 0;padding:14px 16px;border-radius:10px;background:var(--wash)}
