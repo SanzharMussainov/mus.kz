@@ -114,6 +114,5 @@ def test_photo_uploads_removed_and_public_photo_is_static(client,data):
     assert 'type="file"' not in client.get('/admin/settings/1').text
     for path in ('/profile/avatar','/settings/teacher-photo',f'/admin/students/{data["alice"].id}/avatar'):
         assert client.post(path,data={'csrf':token(client,'/profile')}).status_code==404
-    # Teacher photos are archived with the personal pages (archive/teacher-profiles/).
-    assert 'teacher.jpg' not in client.get('/').text
-    assert client.get('/static/logo.svg').status_code==200
+    assert 'src="/static/teacher.jpg"' in client.get('/').text
+    assert client.get('/static/teacher.jpg').status_code==200

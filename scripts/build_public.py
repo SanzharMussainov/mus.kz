@@ -14,7 +14,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from app.public_pages import landing_context
+from app.public_pages import landing_context, subject_context
 
 REDIRECT_HOME = ('<!doctype html><html lang="ru"><head><meta charset="utf-8">'
                  '<meta http-equiv="refresh" content="0; url=/"><link rel="canonical" href="/">'
@@ -50,11 +50,12 @@ def build(cabinet_url, output=None):
     output=Path(output or ROOT/'dist-public')
     output.mkdir(parents=True,exist_ok=True)
     (output/'index.html').write_text(html,encoding='utf-8')
-    # The personal teacher pages are archived (archive/teacher-profiles/); old links lead home.
-    for subject in ('math', 'russian'):
-        directory = output / subject
-        directory.mkdir(exist_ok=True)
-        (directory / 'index.html').write_text(REDIRECT_HOME, encoding='utf-8')
+    # Sanzhar's teacher page; Aigul's page is archived (archive/teacher-profiles/) and its old link leads home.
+    (output/'math').mkdir(exist_ok=True)
+    page = env.get_template('home.html').render(**subject_context('math'), **common)
+    (output/'math'/'index.html').write_text(page, encoding='utf-8')
+    (output/'russian').mkdir(exist_ok=True)
+    (output/'russian'/'index.html').write_text(REDIRECT_HOME, encoding='utf-8')
     # Copy only public assets, never app sources, configuration, or uploaded files.
     shutil.copytree(ROOT/'app/static',output/'static',dirs_exist_ok=True)
     # The ENT practice test: a self-contained page with its question files.

@@ -59,12 +59,9 @@
   </div>
 </section>
 
-<section class="section" id="teachers">
-  <div class="section-heading"><h2>Преподаватели</h2><p>Каждый ведёт свои группы и сам проверяет домашние задания.</p></div>
-  <div class="cards ent-teachers">
-    {% for t in teachers %}
-    <article class="card ent-teacher"><span class="ent-initial" aria-hidden="true">{{t.initial}}</span><div><h3>{{t.name}}</h3><p>{{t.subjects}}</p></div></article>
-    {% endfor %}
+<section class="section" id="teacher">
+  <div class="teachers-grid single-teacher">
+<article class="card"><img class="teacher-photo" src="/static/teacher.jpg" alt="Санжар Русланович"><span class="tag">Опыт более 4 лет</span><h2>Математика: школа и ЕНТ</h2><h3>Санжар Русланович</h3><p>Школьная программа, СОР и СОЧ, подготовка к ЕНТ. Разбираем сложные темы и учимся решать самостоятельно.</p>{% for o in prices.math %}<p class="price-line">{{o.title}} — <strong>{{o.price_label}}</strong> / час</p>{% endfor %}<a class="button" href="/math/">Выбрать направление ↗</a></article>
   </div>
 </section>
 

@@ -25,11 +25,6 @@
 .ent-small{font-size:13px!important;margin:0}
 .ent-note{margin-top:8px;font-size:14px;color:#52677a;max-width:70ch}
 
-.ent-teachers{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.ent-teacher{display:flex;align-items:center;gap:18px}
-.ent-teacher h3{margin:0 0 4px}
-.ent-teacher p{margin:0}
-.ent-initial{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#173e79;color:var(--apricot);font-weight:800;font-size:24px}
 
 .ent-cta{align-items:center}
 .ent-cta-actions{display:flex;flex-wrap:wrap;gap:14px}
