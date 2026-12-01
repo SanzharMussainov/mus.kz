@@ -1,0 +1,678 @@
+{
+ "subject": "math",
+ "variant": 8,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Покупка ноутбука",
+   "text": "Айгерим хочет купить ноутбук стоимостью 480 000 тг. Она рассматривает несколько способов.\n\nРассрочка: первоначальный взнос 20 % от стоимости, остаток выплачивается равными ежемесячными платежами в течение 12 месяцев без переплаты.\n\nКредит: банк выдаёт всю сумму 480 000 тг на 12 месяцев, ежемесячный платёж — 44 000 тг.\n\nНакопление: у Айгерим есть вклад 400 000 тг под 14 % годовых с ежегодной капитализацией (проценты в конце года прибавляются к вкладу). При оплате всей суммы сразу магазин даёт скидку 6 %."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Вычисления",
+   "text": "Вычислите: \\((-2)^{3} \\cdot 0{,}5 + 3^{2} : 1{,}5\\).",
+   "options": [
+    "2",
+    "\\(-10\\)",
+    "10",
+    "\\(-2\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\((-2)^{3} \\cdot 0{,}5 = -8 \\cdot 0{,}5 = -4\\); \\(3^{2} : 1{,}5 = 9 : 1{,}5 = 6\\); \\(-4 + 6 = 2\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Проценты",
+   "text": "Зарплата выросла с 240 000 тг до 276 000 тг. На сколько процентов увеличилась зарплата?",
+   "options": [
+    "36 %",
+    "13 %",
+    "15 %",
+    "11,5 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Прирост 36 000 тг; \\(36\\,000 : 240\\,000 = 0{,}15\\), то есть 15 %."
+  },
+  {
+   "type": "single",
+   "topic": "Степени",
+   "text": "Вычислите: \\((3^{-1} + 6^{-1})^{-1}\\).",
+   "options": [
+    "2",
+    "9",
+    "\\(\\frac{1}{2}\\)",
+    "\\(\\frac{1}{9}\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(3^{-1} + 6^{-1} = \\frac{1}{3} + \\frac{1}{6} = \\frac{1}{2}\\); \\(\\left(\\frac{1}{2}\\right)^{-1} = 2\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Корни",
+   "text": "Вычислите: \\(\\sqrt[3]{-125} + \\sqrt{0{,}49} - \\sqrt[4]{81}\\).",
+   "options": [
+    "\\(-2{,}7\\)",
+    "2,7",
+    "\\(-8{,}3\\)",
+    "\\(-7{,}3\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(\\sqrt[3]{-125} = -5\\), \\(\\sqrt{0{,}49} = 0{,}7\\), \\(\\sqrt[4]{81} = 3\\); \\(-5 + 0{,}7 - 3 = -7{,}3\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Преобразование выражений",
+   "text": "Сократите дробь \\(\\frac{\\sqrt{a} - \\sqrt{b}}{a - b}\\), где \\(a > 0\\), \\(b > 0\\), \\(a \\ne b\\).",
+   "options": [
+    "\\(\\sqrt{a} + \\sqrt{b}\\)",
+    "\\(\\frac{1}{\\sqrt{a} + \\sqrt{b}}\\)",
+    "\\(\\frac{1}{\\sqrt{a} - \\sqrt{b}}\\)",
+    "\\(\\sqrt{a} - \\sqrt{b}\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(a - b = (\\sqrt{a} - \\sqrt{b})(\\sqrt{a} + \\sqrt{b})\\), поэтому дробь равна \\(\\frac{1}{\\sqrt{a} + \\sqrt{b}}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Линейные уравнения",
+   "text": "Решите уравнение: \\(0{,}4(x - 3) + 2{,}5 = 0{,}5(4 + x)\\).",
+   "options": [
+    "7",
+    "\\(-7\\)",
+    "\\(-33\\)",
+    "3,3"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(0{,}4x - 1{,}2 + 2{,}5 = 2 + 0{,}5x \\Rightarrow -0{,}1x = 0{,}7 \\Rightarrow x = -7\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Квадратные уравнения",
+   "text": "При каких значениях \\(m\\) уравнение \\(x^{2} - 6x + m = 0\\) не имеет действительных корней?",
+   "options": [
+    "\\((-\\infty ;\\,9)\\)",
+    "\\((9;\\,+\\infty)\\)",
+    "\\([9;\\,+\\infty)\\)",
+    "\\((-9;\\,9)\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Корней нет при \\(D < 0\\): \\(36 - 4m < 0 \\Rightarrow m > 9\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Дробно-рациональные уравнения",
+   "text": "Решите уравнение: \\(\\frac{x^{2} + 2x}{x + 3} = \\frac{3}{x + 3}\\).",
+   "options": [
+    "\\(-3\\)",
+    "1",
+    "\\(-3;\\,1\\)",
+    "3"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "При \\(x \\ne -3\\): \\(x^{2} + 2x - 3 = 0 \\Rightarrow x = 1\\) или \\(x = -3\\). Корень −3 обращает знаменатель в нуль, ответ: 1."
+  },
+  {
+   "type": "single",
+   "topic": "Иррациональные уравнения",
+   "text": "Найдите сумму корней уравнения \\(\\sqrt{3x + 1} - \\sqrt{x - 1} = 2\\).",
+   "options": [
+    "5",
+    "6",
+    "1",
+    "4"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(\\sqrt{3x + 1} = 2 + \\sqrt{x - 1} \\Rightarrow 3x + 1 = 4 + 4\\sqrt{x - 1} + x - 1 \\Rightarrow x - 1 = 2\\sqrt{x - 1}\\). Отсюда \\(\\sqrt{x - 1} = 0\\) или 2, \\(x = 1\\) или \\(x = 5\\); проверка подтверждает оба корня. Сумма 6."
+  },
+  {
+   "type": "single",
+   "topic": "Системы уравнений",
+   "text": "Известно, что \\(x + y = 5\\) и \\(x^{2} + y^{2} = 13\\). Найдите \\(x^{3} + y^{3}\\).",
+   "options": [
+    "125",
+    "35",
+    "65",
+    "13"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(xy = \\frac{(x + y)^{2} - (x^{2} + y^{2})}{2} = \\frac{25 - 13}{2} = 6\\). \\(x^{3} + y^{3} = (x + y)^{3} - 3xy(x + y) = 125 - 90 = 35\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Метод интервалов",
+   "text": "Решите неравенство: \\(\\frac{(x + 1)^{2}(x - 3)}{x - 6} \\le 0\\).",
+   "options": [
+    "\\(\\{-1\\} \\cup [3;\\,6)\\)",
+    "\\([3;\\,6)\\)",
+    "\\((-\\infty ;\\,-1] \\cup [3;\\,6)\\)",
+    "\\([-1;\\,3] \\cup (6;\\,+\\infty)\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Множитель \\((x + 1)^{2}\\) неотрицателен и равен нулю при \\(x = -1\\). При \\(x \\ne -1\\) нужно \\(\\frac{x - 3}{x - 6} \\le 0 \\Rightarrow 3 \\le x < 6\\). Ответ: \\(\\{-1\\} \\cup [3;\\,6)\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Уравнения с модулем",
+   "text": "Найдите произведение корней уравнения \\(|x + 2| + |x - 4| = 8\\).",
+   "options": [
+    "15",
+    "2",
+    "\\(-15\\)",
+    "\\(-8\\)"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "При \\(x \\le -2\\): \\(-2x + 2 = 8\\), \\(x = -3\\). При \\(-2 < x < 4\\) сумма равна \\(6 \\ne 8\\). При \\(x \\ge 4\\): \\(2x - 2 = 8\\), \\(x = 5\\). Произведение −15."
+  },
+  {
+   "type": "single",
+   "topic": "Арифметическая прогрессия",
+   "text": "В арифметической прогрессии \\(a_{4} = 10\\), \\(a_{9} = 25\\). Найдите сумму первых пятнадцати её членов.",
+   "options": [
+    "345",
+    "315",
+    "660",
+    "330"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(5d = 25 - 10 \\Rightarrow d = 3\\), \\(a_{1} = 10 - 9 = 1\\). \\(S_{15} = \\frac{2 \\cdot 1 + 14 \\cdot 3}{2} \\cdot 15 = 22 \\cdot 15 = 330\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Функции",
+   "text": "Какая из функций является чётной?",
+   "options": [
+    "\\(y = x^{3} + x\\)",
+    "\\(y = x^{2} + x\\)",
+    "\\(y = \\sin x + x^{2}\\)",
+    "\\(y = x^{4} - 3x^{2}\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(f(-x) = (-x)^{4} - 3(-x)^{2} = x^{4} - 3x^{2} = f(x)\\). Функция \\(x^{3} + x\\) нечётная, \\(x^{2} + x\\) и \\(\\sin x + x^{2}\\) — ни чётные, ни нечётные."
+  },
+  {
+   "type": "single",
+   "topic": "Показательные уравнения",
+   "text": "Найдите сумму корней уравнения \\(3^{x^{2} - 4x} = \\frac{1}{27}\\).",
+   "options": [
+    "4",
+    "\\(-4\\)",
+    "3",
+    "1"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(\\frac{1}{27} = 3^{-3}\\), значит \\(x^{2} - 4x = -3 \\Rightarrow x^{2} - 4x + 3 = 0 \\Rightarrow x = 1\\) или 3. Сумма 4."
+  },
+  {
+   "type": "single",
+   "topic": "Логарифмические уравнения",
+   "text": "Решите уравнение: \\(\\log_x(2x + 3) = 2\\).",
+   "options": [
+    "\\(-1\\)",
+    "\\(-1;\\,3\\)",
+    "1",
+    "3"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Основание \\(x > 0\\), \\(x \\ne 1\\). \\(x^{2} = 2x + 3 \\Rightarrow x = 3\\) или \\(x = -1\\); \\(x = -1\\) не может быть основанием. Ответ: 3."
+  },
+  {
+   "type": "single",
+   "topic": "Логарифмические неравенства",
+   "text": "Решите неравенство: \\(\\log_{2}(x^{2} - 3x) \\le 2\\).",
+   "options": [
+    "\\([-1;\\,0) \\cup (3;\\,4]\\)",
+    "\\([-1;\\,4]\\)",
+    "\\((-\\infty ;\\,0] \\cup [3;\\,+\\infty)\\)",
+    "\\((-1;\\,0) \\cup (3;\\,4)\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Нужно \\(0 < x^{2} - 3x \\le 4\\). \\(x^{2} - 3x > 0 \\Rightarrow x < 0\\) или \\(x > 3\\); \\(x^{2} - 3x - 4 \\le 0 \\Rightarrow -1 \\le x \\le 4\\). Ответ: \\([-1;\\,0) \\cup (3;\\,4]\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Тригонометрия",
+   "text": "Известно, что \\(\\operatorname{tg} \\alpha = 2\\). Найдите значение выражения \\(\\frac{3\\sin \\alpha - \\cos \\alpha}{\\sin \\alpha + 2\\cos \\alpha}\\).",
+   "options": [
+    "\\(\\frac{5}{3}\\)",
+    "1",
+    "\\(\\frac{7}{4}\\)",
+    "\\(\\frac{5}{4}\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Разделим числитель и знаменатель на \\(\\cos \\alpha\\): \\(\\frac{3\\operatorname{tg} \\alpha - 1}{\\operatorname{tg} \\alpha + 2} = \\frac{6 - 1}{2 + 2} = \\frac{5}{4}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Тригонометрические уравнения",
+   "text": "Найдите сумму корней уравнения \\(\\cos 2x + 3\\sin x - 2 = 0\\), принадлежащих отрезку \\([0;\\,2\\pi]\\).",
+   "options": [
+    "\\(\\pi\\)",
+    "\\(2\\pi\\)",
+    "\\(\\frac{5\\pi}{6}\\)",
+    "\\(\\frac{3\\pi}{2}\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(1 - 2\\sin^{2}x + 3\\sin x - 2 = 0 \\Rightarrow 2\\sin^{2}x - 3\\sin x + 1 = 0 \\Rightarrow \\sin x = 1\\) или \\(\\sin x = \\frac{1}{2}\\). На \\([0;\\,2\\pi]\\): \\(\\frac{\\pi}{2}\\), \\(\\frac{\\pi}{6}\\), \\(\\frac{5\\pi}{6}\\). Сумма \\(\\frac{3\\pi}{2}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Производная",
+   "text": "Найдите \\(f'(2)\\), если \\(f(x) = \\frac{x^{2} + 3}{x - 1}\\).",
+   "options": [
+    "3",
+    "7",
+    "\\(-3\\)",
+    "1"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(f'(x) = \\frac{2x(x - 1) - (x^{2} + 3)}{(x - 1)^{2}} = \\frac{x^{2} - 2x - 3}{(x - 1)^{2}}\\). \\(f'(2) = \\frac{4 - 4 - 3}{1} = -3\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Интеграл: площадь фигуры",
+   "text": "Найдите площадь фигуры, ограниченной графиками функций \\(y = x^{2}\\) и \\(y = 2x + 3\\) (см. рисунок).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 248 320\" width=\"248\"><line x1=\"34\" y1=\"298\" x2=\"34\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"58\" y1=\"298\" x2=\"58\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"82\" y1=\"298\" x2=\"82\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"106\" y1=\"298\" x2=\"106\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"130\" y1=\"298\" x2=\"130\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"154\" y1=\"298\" x2=\"154\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"178\" y1=\"298\" x2=\"178\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"202\" y1=\"298\" x2=\"202\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"226\" y1=\"298\" x2=\"226\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"286\" x2=\"226\" y2=\"286\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"262\" x2=\"226\" y2=\"262\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"238\" x2=\"226\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"214\" x2=\"226\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"190\" x2=\"226\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"166\" x2=\"226\" y2=\"166\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"142\" x2=\"226\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"118\" x2=\"226\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"94\" x2=\"226\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"70\" x2=\"226\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"46\" x2=\"226\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"22\" x2=\"226\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"262\" x2=\"238\" y2=\"262\" stroke=\"currentColor\" stroke-width=\"1.3\" fill=\"none\"/><polygon points=\"238,262 231,264.8 231,259.2\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"1\"/><line x1=\"82\" y1=\"298\" x2=\"82\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1.3\" fill=\"none\"/><polygon points=\"82,10 84.8,17 79.2,17\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"1\"/><text x=\"234\" y=\"280\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><text x=\"71\" y=\"19\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">y</text><text x=\"74\" y=\"278\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><line x1=\"58\" y1=\"259\" x2=\"58\" y2=\"265\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"58\" y=\"280\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">−1</text><line x1=\"106\" y1=\"259\" x2=\"106\" y2=\"265\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"106\" y=\"280\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"154\" y1=\"259\" x2=\"154\" y2=\"265\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"154\" y=\"280\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"79\" y1=\"238\" x2=\"85\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"76\" y=\"243\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1</text><line x1=\"79\" y1=\"46\" x2=\"85\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"76\" y=\"51\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">9</text><polygon points=\"58,238 58.8,236.4 59.6,234.8 60.4,233.2 61.2,231.6 62,230 62.8,228.4 63.6,226.8 64.4,225.2 65.2,223.6 66,222 66.8,220.4 67.6,218.8 68.4,217.2 69.2,215.6 70,214 70.8,212.4 71.6,210.8 72.4,209.2 73.2,207.6 74,206 74.8,204.4 75.6,202.8 76.4,201.2 77.2,199.6 78,198 78.8,196.4 79.6,194.8 80.4,193.2 81.2,191.6 82,190 82.8,188.4 83.6,186.8 84.4,185.2 85.2,183.6 86,182 86.8,180.4 87.6,178.8 88.4,177.2 89.2,175.6 90,174 90.8,172.4 91.6,170.8 92.4,169.2 93.2,167.6 94,166 94.8,164.4 95.6,162.8 96.4,161.2 97.2,159.6 98,158 98.8,156.4 99.6,154.8 100.4,153.2 101.2,151.6 102,150 102.8,148.4 103.6,146.8 104.4,145.2 105.2,143.6 106,142 106.8,140.4 107.6,138.8 108.4,137.2 109.2,135.6 110,134 110.8,132.4 111.6,130.8 112.4,129.2 113.2,127.6 114,126 114.8,124.4 115.6,122.8 116.4,121.2 117.2,119.6 118,118 118.8,116.4 119.6,114.8 120.4,113.2 121.2,111.6 122,110 122.8,108.4 123.6,106.8 124.4,105.2 125.2,103.6 126,102 126.8,100.4 127.6,98.8 128.4,97.2 129.2,95.6 130,94 130.8,92.4 131.6,90.8 132.4,89.2 133.2,87.6 134,86 134.8,84.4 135.6,82.8 136.4,81.2 137.2,79.6 138,78 138.8,76.4 139.6,74.8 140.4,73.2 141.2,71.6 142,70 142.8,68.4 143.6,66.8 144.4,65.2 145.2,63.6 146,62 146.8,60.4 147.6,58.8 148.4,57.2 149.2,55.6 150,54 150.8,52.4 151.6,50.8 152.4,49.2 153.2,47.6 154,46 154,46 153.2,50.8 152.4,55.5 151.6,60.2 150.8,64.8 150,69.3 149.2,73.8 148.4,78.3 147.6,82.7 146.8,87 146,91.3 145.2,95.6 144.4,99.8 143.6,103.9 142.8,108 142,112 141.2,116 140.4,119.9 139.6,123.8 138.8,127.6 138,131.3 137.2,135 136.4,138.7 135.6,142.3 134.8,145.8 134,149.3 133.2,152.8 132.4,156.2 131.6,159.5 130.8,162.8 130,166 129.2,169.2 128.4,172.3 127.6,175.4 126.8,178.4 126,181.3 125.2,184.2 124.4,187.1 123.6,189.9 122.8,192.6 122,195.3 121.2,198 120.4,200.6 119.6,203.1 118.8,205.6 118,208 117.2,210.4 116.4,212.7 115.6,215 114.8,217.2 114,219.3 113.2,221.4 112.4,223.5 111.6,225.5 110.8,227.4 110,229.3 109.2,231.2 108.4,233 107.6,234.7 106.8,236.4 106,238 105.2,239.6 104.4,241.1 103.6,242.6 102.8,244 102,245.3 101.2,246.6 100.4,247.9 99.6,249.1 98.8,250.2 98,251.3 97.2,252.4 96.4,253.4 95.6,254.3 94.8,255.2 94,256 93.2,256.8 92.4,257.5 91.6,258.2 90.8,258.8 90,259.3 89.2,259.8 88.4,260.3 87.6,260.7 86.8,261 86,261.3 85.2,261.6 84.4,261.8 83.6,261.9 82.8,262 82,262 81.2,262 80.4,261.9 79.6,261.8 78.8,261.6 78,261.3 77.2,261 76.4,260.7 75.6,260.3 74.8,259.8 74,259.3 73.2,258.8 72.4,258.2 71.6,257.5 70.8,256.8 70,256 69.2,255.2 68.4,254.3 67.6,253.4 66.8,252.4 66,251.3 65.2,250.2 64.4,249.1 63.6,247.9 62.8,246.6 62,245.3 61.2,244 60.4,242.6 59.6,241.1 58.8,239.6 58,238\" stroke=\"none\" fill=\"currentColor\" fill-opacity=\"0.18\"/><polyline points=\"22,112 22.7,115.4 23.4,118.7 24,122 24.7,125.3 25.4,128.5 26.1,131.7 26.8,134.8 27.4,137.9 28.1,141 28.8,144 29.5,147 30.2,150 30.8,152.9 31.5,155.8 32.2,158.6 32.9,161.4 33.6,164.2 34.2,166.9 34.9,169.6 35.6,172.3 36.3,174.9 36.9,177.4 37.6,180 38.3,182.5 39,184.9 39.7,187.3 40.3,189.7 41,192 41.7,194.3 42.4,196.6 43.1,198.8 43.7,201 44.4,203.2 45.1,205.3 45.8,207.3 46.5,209.4 47.1,211.4 47.8,213.3 48.5,215.2 49.2,217.1 49.9,219 50.5,220.8 51.2,222.5 51.9,224.2 52.6,225.9 53.3,227.6 53.9,229.2 54.6,230.8 55.3,232.3 56,233.8 56.7,235.2 57.3,236.6 58,238 58.7,239.4 59.4,240.7 60.1,241.9 60.7,243.1 61.4,244.3 62.1,245.5 62.8,246.6 63.4,247.7 64.1,248.7 64.8,249.7 65.5,250.6 66.2,251.6 66.8,252.4 67.5,253.3 68.2,254.1 68.9,254.8 69.6,255.6 70.2,256.2 70.9,256.9 71.6,257.5 72.3,258.1 73,258.6 73.6,259.1 74.3,259.5 75,260 75.7,260.3 76.4,260.7 77,261 77.7,261.2 78.4,261.5 79.1,261.6 79.8,261.8 80.4,261.9 81.1,262 81.8,262 82.5,262 83.2,261.9 83.8,261.9 84.5,261.7 85.2,261.6 85.9,261.4 86.5,261.1 87.2,260.9 87.9,260.5 88.6,260.2 89.3,259.8 89.9,259.4 90.6,258.9 91.3,258.4 92,257.8 92.7,257.3 93.3,256.6 94,256 94.7,255.3 95.4,254.5 96.1,253.8 96.7,252.9 97.4,252.1 98.1,251.2 98.8,250.3 99.5,249.3 100.1,248.3 100.8,247.2 101.5,246.2 102.2,245 102.9,243.9 103.5,242.7 104.2,241.4 104.9,240.2 105.6,238.8 106.3,237.5 106.9,236.1 107.6,234.7 108.3,233.2 109,231.7 109.7,230.1 110.3,228.6 111,226.9 111.7,225.3 112.4,223.6 113,221.8 113.7,220.1 114.4,218.2 115.1,216.4 115.8,214.5 116.4,212.6 117.1,210.6 117.8,208.6 118.5,206.5 119.2,204.4 119.8,202.3 120.5,200.2 121.2,198 121.9,195.7 122.6,193.4 123.2,191.1 123.9,188.8 124.6,186.4 125.3,184 126,181.5 126.6,179 127.3,176.4 128,173.8 128.7,171.2 129.4,168.6 130,165.9 130.7,163.1 131.4,160.3 132.1,157.5 132.8,154.7 133.4,151.8 134.1,148.8 134.8,145.9 135.5,142.9 136.2,139.8 136.8,136.7 137.5,133.6 138.2,130.4 138.9,127.2 139.5,124 140.2,120.7 140.9,117.4 141.6,114.1 142.3,110.7 142.9,107.2 143.6,103.8 144.3,100.3 145,96.7 145.7,93.1 146.3,89.5 147,85.8 147.7,82.1 148.4,78.4 149.1,74.6 149.7,70.8 150.4,66.9 151.1,63 151.8,59.1 152.5,55.1 153.1,51.1 153.8,47.1 154.5,43 155.2,38.9 155.9,34.7 156.5,30.5 157.2,26.3 157.9,22\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"28,298 28.7,296.6 29.4,295.2 30.1,293.9 30.8,292.5 31.4,291.1 32.1,289.7 32.8,288.3 33.5,287 34.2,285.6 34.9,284.2 35.6,282.8 36.3,281.4 37,280.1 37.7,278.7 38.3,277.3 39,275.9 39.7,274.5 40.4,273.2 41.1,271.8 41.8,270.4 42.5,269 43.2,267.6 43.9,266.3 44.6,264.9 45.2,263.5 45.9,262.1 46.6,260.7 47.3,259.4 48,258 48.7,256.6 49.4,255.2 50.1,253.8 50.8,252.5 51.5,251.1 52.2,249.7 52.8,248.3 53.5,246.9 54.2,245.6 54.9,244.2 55.6,242.8 56.3,241.4 57,240 57.7,238.7 58.4,237.3 59,235.9 59.7,234.5 60.4,233.1 61.1,231.8 61.8,230.4 62.5,229 63.2,227.6 63.9,226.2 64.6,224.9 65.3,223.5 66,222.1 66.6,220.7 67.3,219.3 68,218 68.7,216.6 69.4,215.2 70.1,213.8 70.8,212.4 71.5,211.1 72.2,209.7 72.8,208.3 73.5,206.9 74.2,205.5 74.9,204.2 75.6,202.8 76.3,201.4 77,200 77.7,198.6 78.4,197.3 79.1,195.9 79.8,194.5 80.4,193.1 81.1,191.7 81.8,190.4 82.5,189 83.2,187.6 83.9,186.2 84.6,184.8 85.3,183.5 86,182.1 86.7,180.7 87.3,179.3 88,177.9 88.7,176.6 89.4,175.2 90.1,173.8 90.8,172.4 91.5,171 92.2,169.7 92.9,168.3 93.6,166.9 94.2,165.5 94.9,164.1 95.6,162.8 96.3,161.4 97,160 97.7,158.6 98.4,157.2 99.1,155.9 99.8,154.5 100.4,153.1 101.1,151.7 101.8,150.3 102.5,149 103.2,147.6 103.9,146.2 104.6,144.8 105.3,143.4 106,142.1 106.7,140.7 107.3,139.3 108,137.9 108.7,136.5 109.4,135.2 110.1,133.8 110.8,132.4 111.5,131 112.2,129.6 112.9,128.3 113.6,126.9 114.2,125.5 114.9,124.1 115.6,122.7 116.3,121.4 117,120 117.7,118.6 118.4,117.2 119.1,115.8 119.8,114.5 120.5,113.1 121.1,111.7 121.8,110.3 122.5,108.9 123.2,107.6 123.9,106.2 124.6,104.8 125.3,103.4 126,102 126.7,100.7 127.4,99.3 128.1,97.9 128.7,96.5 129.4,95.1 130.1,93.8 130.8,92.4 131.5,91 132.2,89.6 132.9,88.2 133.6,86.9 134.3,85.5 134.9,84.1 135.6,82.7 136.3,81.3 137,80 137.7,78.6 138.4,77.2 139.1,75.8 139.8,74.4 140.5,73.1 141.2,71.7 141.9,70.3 142.5,68.9 143.2,67.5 143.9,66.2 144.6,64.8 145.3,63.4 146,62 146.7,60.6 147.4,59.3 148.1,57.9 148.8,56.5 149.4,55.1 150.1,53.7 150.8,52.4 151.5,51 152.2,49.6 152.9,48.2 153.6,46.8 154.3,45.5 155,44.1 155.6,42.7 156.3,41.3 157,39.9 157.7,38.6 158.4,37.2 159.1,35.8 159.8,34.4 160.5,33 161.2,31.7 161.9,30.3 162.6,28.9 163.2,27.5 163.9,26.1 164.6,24.8 165.3,23.4 166,22\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"25.6\" y=\"96.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-style=\"italic\">y = x²</text><text x=\"172\" y=\"46.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-style=\"italic\">y = 2x + 3</text></svg>",
+   "options": [
+    "\\(\\frac{32}{3}\\)",
+    "\\(\\frac{28}{3}\\)",
+    "\\(20\\)",
+    "\\(\\frac{34}{3}\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(x^{2} = 2x + 3 \\Rightarrow x = -1\\) или \\(x = 3\\). \\(S = \\int_{-1}^{3} (2x + 3 - x^{2})\\,dx = \\left(9 + 9 - 9\\right) - \\left(1 - 3 + \\frac{1}{3}\\right) = \\frac{32}{3}\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Вероятность",
+   "text": "Монету подбрасывают три раза. Найдите вероятность того, что орёл выпадет ровно два раза.",
+   "options": [
+    "\\(\\frac{1}{2}\\)",
+    "\\(\\frac{3}{8}\\)",
+    "\\(\\frac{2}{3}\\)",
+    "\\(\\frac{1}{4}\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Всего \\(2^{3} = 8\\) исходов, благоприятных \\(C_{3}^{2} = 3\\) (ООР, ОРО, РОО). \\(P = \\frac{3}{8}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Векторы",
+   "text": "Найдите угол между векторами \\(a(1;\\,0;\\,1)\\) и \\(b(0;\\,1;\\,1)\\).",
+   "options": [
+    "30°",
+    "60°",
+    "45°",
+    "90°"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(a \\cdot b = 0 + 0 + 1 = 1\\), \\(|a| = |b| = \\sqrt{2}\\). \\(\\cos \\varphi = \\frac{1}{2}\\), \\(\\varphi = 60^\\circ\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Планиметрия",
+   "text": "В окружность радиуса 5 вписан прямоугольник, одна из сторон которого равна 6. Найдите площадь прямоугольника.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\" width=\"240\"><circle cx=\"120\" cy=\"120\" r=\"96\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><polygon points=\"43.2,177.6 43.2,62.4 196.8,62.4 196.8,177.6\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"120\" cy=\"120\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"120\" y1=\"120\" x2=\"120\" y2=\"24\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"129\" y=\"46.3\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"120\" y=\"140\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">O</text><text x=\"32.8\" y=\"190.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"32.8\" y=\"59.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"207.2\" y=\"59.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C</text><text x=\"207.2\" y=\"190.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">D</text><text x=\"32.2\" y=\"125\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">6</text></svg>",
+   "options": [
+    "60",
+    "24",
+    "80",
+    "48"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Диагональ вписанного прямоугольника — диаметр, 10. Вторая сторона \\(\\sqrt{100 - 36} = 8\\). \\(S = 6 \\cdot 8 = 48\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Стереометрия",
+   "text": "Измерения прямоугольного параллелепипеда равны 3, 4 и 12 (см. рисунок). Найдите его диагональ.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 220\" width=\"300\"><line x1=\"32\" y1=\"145.9\" x2=\"239.7\" y2=\"145.9\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"239.7\" y1=\"145.9\" x2=\"268\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"268\" y1=\"126\" x2=\"60.3\" y2=\"126\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"60.3\" y1=\"126\" x2=\"32\" y2=\"145.9\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"32\" y1=\"94\" x2=\"239.7\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"239.7\" y1=\"94\" x2=\"268\" y2=\"74.1\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"268\" y1=\"74.1\" x2=\"60.3\" y2=\"74.1\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"60.3\" y1=\"74.1\" x2=\"32\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"32\" y1=\"145.9\" x2=\"32\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"239.7\" y1=\"145.9\" x2=\"239.7\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"268\" y1=\"126\" x2=\"268\" y2=\"74.1\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"60.3\" y1=\"126\" x2=\"60.3\" y2=\"74.1\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"19.6\" y=\"154.7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"251.7\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"280.9\" y=\"132.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C</text><text x=\"50.5\" y=\"124.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">D</text><text x=\"19.1\" y=\"97.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A₁</text><text x=\"250.2\" y=\"104.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B₁</text><text x=\"280.4\" y=\"75.3\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C₁</text><text x=\"48.3\" y=\"74.3\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">D₁</text><line x1=\"32\" y1=\"145.9\" x2=\"268\" y2=\"74.1\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><text x=\"135.8\" y=\"165.9\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">12</text><text x=\"266.8\" y=\"147\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"20\" y=\"124.9\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text></svg>",
+   "options": [
+    "\\(13\\)",
+    "\\(19\\)",
+    "\\(\\sqrt{153}\\)",
+    "\\(5\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(d = \\sqrt{3^{2} + 4^{2} + 12^{2}} = \\sqrt{169} = 13\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Проценты",
+   "text": "Чему равен ежемесячный платёж при покупке в рассрочку?",
+   "options": [
+    "40 000 тг",
+    "38 400 тг",
+    "32 000 тг",
+    "30 000 тг"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Взнос \\(20 \\% = 96\\,000\\) тг, остаток 384 000 тг; \\(384\\,000 : 12 = 32\\,000\\) тг."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Вычисления",
+   "text": "Какова переплата по кредиту?",
+   "options": [
+    "44 000 тг",
+    "52 800 тг",
+    "48 000 тг",
+    "4 000 тг"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "За 12 месяцев Айгерим заплатит \\(44\\,000 \\cdot 12 = 528\\,000\\) тг, переплата \\(528\\,000 - 480\\,000 = 48\\,000\\) тг."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Проценты",
+   "text": "Сколько процентов от стоимости ноутбука составляет переплата по кредиту?",
+   "options": [
+    "9,1 %",
+    "12 %",
+    "10 %",
+    "8 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(48\\,000 : 480\\,000 = 0{,}1 = 10 \\%\\)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Сложные проценты",
+   "text": "Какая сумма будет на вкладе через 2 года?",
+   "options": [
+    "512 000 тг",
+    "456 000 тг",
+    "519 840 тг",
+    "528 000 тг"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(400\\,000 \\cdot 1{,}14 = 456\\,000\\) тг через год; \\(456\\,000 \\cdot 1{,}14 = 519\\,840\\) тг через 2 года."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Проценты",
+   "text": "Через 2 года Айгерим снимает весь вклад и покупает ноутбук по той же цене со скидкой за оплату сразу. Сколько денег у неё останется?",
+   "options": [
+    "68 640 тг",
+    "39 840 тг",
+    "28 800 тг",
+    "60 800 тг"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Цена со скидкой \\(480\\,000 \\cdot 0{,}94 = 451\\,200\\) тг. \\(519\\,840 - 451\\,200 = 68\\,640\\) тг."
+  },
+  {
+   "type": "match",
+   "topic": "Логарифмическая функция",
+   "text": "Функция задана формулой \\(y = \\log_{2}(x + 4) - 1\\). Установите соответствие.",
+   "items": [
+    "нуль функции",
+    "точка пересечения графика функции с осью \\(Oy\\)"
+   ],
+   "options": [
+    "\\(2\\)",
+    "\\((0;\\,-3)\\)",
+    "\\(-2\\)",
+    "\\((0;\\,1)\\)"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "\\(\\log_{2}(x + 4) = 1 \\Rightarrow x + 4 = 2 \\Rightarrow x = -2\\). При \\(x = 0\\): \\(y = \\log_{2}4 - 1 = 1\\), точка \\((0;\\,1)\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Планиметрия: прямоугольник",
+   "text": "В прямоугольнике \\(ABCD\\) диагональ \\(AC = 10\\) образует со стороной \\(AD\\) угол \\(30^\\circ\\) (см. рисунок). Установите соответствие.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\"><polygon points=\"37.4,160 37.4,30 262.6,30 262.6,160\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"37.4\" y1=\"160\" x2=\"262.6\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1.4\" fill=\"none\"/><polyline points=\"37.4,152 45.4,152 45.4,160\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><polyline points=\"37.4,38 45.4,38 45.4,30\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><polyline points=\"254.6,30 254.6,38 262.6,38\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><polyline points=\"254.6,160 254.6,152 262.6,152\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><path d=\"M71.4,160 A34,34 0 0 0 66.9,143\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"87.6\" y=\"151.5\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30°</text><text x=\"26.2\" y=\"171.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"26.2\" y=\"28.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"273.8\" y=\"28.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C</text><text x=\"273.8\" y=\"171.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">D</text><text x=\"144.5\" y=\"90.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">10</text></svg>",
+   "items": [
+    "сторона \\(CD\\)",
+    "площадь прямоугольника"
+   ],
+   "options": [
+    "\\(25\\sqrt{3}\\)",
+    "\\(5\\sqrt{3}\\)",
+    "\\(5\\)",
+    "\\(50\\)"
+   ],
+   "answer": [
+    2,
+    0
+   ],
+   "explanation": "В прямоугольном треугольнике \\(ACD\\): \\(CD = AC \\cdot \\sin 30^\\circ = 5\\), \\(AD = AC \\cdot \\cos 30^\\circ = 5\\sqrt{3}\\). Площадь \\(S = AD \\cdot CD = 25\\sqrt{3}\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Планиметрия: касательная и секущая",
+   "text": "Из точки \\(A\\) к окружности проведены касательная \\(AB\\) (\\(B\\) — точка касания) и секущая, пересекающая окружность в точках \\(C\\) и \\(D\\), \\(AC = 4\\), \\(CD = 5\\) (см. рисунок). Установите соответствие между отрезками и их длинами.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" width=\"330\"><circle cx=\"194.7\" cy=\"100\" r=\"74\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"61.3\" y1=\"100\" x2=\"153.7\" y2=\"38.4\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"61.3\" y1=\"100\" x2=\"211.4\" y2=\"172.1\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"194.7\" cy=\"100\" r=\"2.6\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"153.7\" cy=\"38.4\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"128\" cy=\"132\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"211.4\" cy=\"172.1\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"49.3\" y=\"105\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"150.2\" y=\"31.9\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">B</text><text x=\"124\" y=\"150.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C</text><text x=\"219.2\" y=\"187.5\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">D</text><text x=\"194.7\" y=\"93\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">O</text><text x=\"89.9\" y=\"130.9\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"174.5\" y=\"147.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text></svg>",
+   "items": [
+    "\\(AB\\)",
+    "\\(AD\\)"
+   ],
+   "options": [
+    "\\(3\\)",
+    "\\(20\\)",
+    "\\(9\\)",
+    "\\(6\\)"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "\\(AD = AC + CD = 9\\). По теореме о касательной и секущей \\(AB^{2} = AC \\cdot AD = 4 \\cdot 9 = 36\\), \\(AB = 6\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Комбинаторика",
+   "text": "В кружке 5 мальчиков и 4 девочки. Для участия в конкурсе выбирают команду из трёх человек. Установите соответствие.",
+   "items": [
+    "число способов выбрать команду",
+    "число способов выбрать команду, в которой 2 мальчика и 1 девочка"
+   ],
+   "options": [
+    "\\(60\\)",
+    "\\(84\\)",
+    "\\(40\\)",
+    "\\(504\\)"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Команду из 3 человек из 9 можно выбрать \\(C_{9}^{3} = \\frac{9 \\cdot 8 \\cdot 7}{6} = 84\\) способами. Двух мальчиков — \\(C_{5}^{2} = 10\\) способами, девочку — 4 способами: \\(10 \\cdot 4 = 40\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Производная: график производной",
+   "text": "На рисунке изображён график производной \\(y = f'(x)\\) функции \\(f(x)\\), определённой на интервале \\((-4;\\,5)\\). Установите соответствие.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 274\" width=\"330\"><line x1=\"38.8\" y1=\"251.6\" x2=\"38.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"66.8\" y1=\"251.6\" x2=\"66.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"94.8\" y1=\"251.6\" x2=\"94.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"122.8\" y1=\"251.6\" x2=\"122.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"150.8\" y1=\"251.6\" x2=\"150.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"178.8\" y1=\"251.6\" x2=\"178.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"206.8\" y1=\"251.6\" x2=\"206.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"234.8\" y1=\"251.6\" x2=\"234.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"262.8\" y1=\"251.6\" x2=\"262.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"290.8\" y1=\"251.6\" x2=\"290.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"234.8\" x2=\"307.6\" y2=\"234.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"206.8\" x2=\"307.6\" y2=\"206.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"178.8\" x2=\"307.6\" y2=\"178.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"150.8\" x2=\"307.6\" y2=\"150.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"122.8\" x2=\"307.6\" y2=\"122.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"94.8\" x2=\"307.6\" y2=\"94.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"66.8\" x2=\"307.6\" y2=\"66.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"38.8\" x2=\"307.6\" y2=\"38.8\" stroke=\"currentColor\" stroke-width=\"0.8\" fill=\"none\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"150.8\" x2=\"319.6\" y2=\"150.8\" stroke=\"currentColor\" stroke-width=\"1.3\" fill=\"none\"/><polygon points=\"319.6,150.8 312.6,153.6 312.6,148\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"1\"/><line x1=\"150.8\" y1=\"251.6\" x2=\"150.8\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1.3\" fill=\"none\"/><polygon points=\"150.8,10 153.6,17 148,17\" stroke=\"currentColor\" stroke-width=\"1\" fill=\"currentColor\" fill-opacity=\"1\"/><text x=\"315.6\" y=\"168.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">x</text><text x=\"139.8\" y=\"19\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-style=\"italic\">y</text><text x=\"142.8\" y=\"166.8\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">0</text><line x1=\"178.8\" y1=\"147.8\" x2=\"178.8\" y2=\"153.8\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"186.8\" y=\"168.8\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"147.8\" y1=\"122.8\" x2=\"153.8\" y2=\"122.8\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><text x=\"144.8\" y=\"127.8\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">1</text><polyline points=\"38.8,38.8 40.1,45.4 41.3,51.8 42.6,58.1 43.8,64.3 45.1,70.2 46.4,76.1 47.6,81.7 48.9,87.3 50.1,92.7 51.4,97.9 52.7,103 53.9,107.9 55.2,112.8 56.4,117.4 57.7,122 59,126.4 60.2,130.6 61.5,134.8 62.7,138.8 64,142.6 65.3,146.4 66.5,150 67.8,153.5 69,156.9 70.3,160.1 71.6,163.3 72.8,166.3 74.1,169.2 75.3,171.9 76.6,174.6 77.9,177.1 79.1,179.6 80.4,181.9 81.6,184.1 82.9,186.2 84.2,188.2 85.4,190.1 86.7,191.9 87.9,193.6 89.2,195.2 90.5,196.7 91.7,198.2 93,199.5 94.2,200.7 95.5,201.8 96.8,202.9 98,203.8 99.3,204.7 100.5,205.4 101.8,206.1 103.1,206.8 104.3,207.3 105.6,207.7 106.8,208.1 108.1,208.4 109.4,208.6 110.6,208.8 111.9,208.9 113.1,208.9 114.4,208.8 115.7,208.7 116.9,208.5 118.2,208.3 119.4,207.9 120.7,207.6 122,207.1 123.2,206.6 124.5,206.1 125.7,205.5 127,204.8 128.3,204.1 129.5,203.3 130.8,202.5 132,201.7 133.3,200.8 134.6,199.8 135.8,198.8 137.1,197.8 138.3,196.8 139.6,195.6 140.9,194.5 142.1,193.3 143.4,192.1 144.6,190.9 145.9,189.6 147.2,188.3 148.4,187 149.7,185.6 150.9,184.2 152.2,182.8 153.5,181.4 154.7,180 156,178.5 157.2,177.1 158.5,175.6 159.8,174.1 161,172.5 162.3,171 163.5,169.5 164.8,167.9 166.1,166.4 167.3,164.9 168.6,163.3 169.8,161.7 171.1,160.2 172.4,158.6 173.6,157.1 174.9,155.6 176.1,154 177.4,152.5 178.7,151 179.9,149.5 181.2,148 182.4,146.5 183.7,145 185,143.6 186.2,142.1 187.5,140.7 188.7,139.4 190,138 191.3,136.6 192.5,135.3 193.8,134.1 195,132.8 196.3,131.6 197.6,130.4 198.8,129.2 200.1,128.1 201.3,127 202.6,126 203.9,125 205.1,124 206.4,123.1 207.6,122.2 208.9,121.4 210.2,120.6 211.4,119.9 212.7,119.2 213.9,118.6 215.2,118 216.5,117.5 217.7,117 219,116.6 220.2,116.3 221.5,116 222.8,115.8 224,115.6 225.3,115.5 226.5,115.5 227.8,115.6 229.1,115.7 230.3,115.9 231.6,116.2 232.8,116.5 234.1,116.9 235.4,117.4 236.6,118 237.9,118.7 239.1,119.4 240.4,120.2 241.7,121.2 242.9,122.2 244.2,123.3 245.4,124.4 246.7,125.7 248,127.1 249.2,128.5 250.5,130.1 251.7,131.8 253,133.5 254.3,135.4 255.5,137.4 256.8,139.4 258,141.6 259.3,143.9 260.6,146.3 261.8,148.8 263.1,151.4 264.3,154.1 265.6,157 266.9,159.9 268.1,163 269.4,166.2 270.6,169.5 271.9,173 273.2,176.5 274.4,180.2 275.7,184 276.9,188 278.2,192.1 279.5,196.3 280.7,200.6 282,205.1 283.2,209.7 284.5,214.5 285.8,219.4 287,224.4 288.3,229.6 289.5,234.9 290.8,240.4\" stroke=\"currentColor\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"38.8\" cy=\"38.8\" r=\"3\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><circle cx=\"290.8\" cy=\"240.4\" r=\"3\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><text x=\"195.6\" y=\"71.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-style=\"italic\">y = f′(x)</text></svg>",
+   "items": [
+    "количество точек максимума функции \\(f(x)\\)",
+    "точка минимума функции \\(f(x)\\)"
+   ],
+   "options": [
+    "\\(1\\)",
+    "\\(4\\)",
+    "\\(3\\)",
+    "\\(2\\)"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Производная меняет знак с «+» на «−» в точках \\(x = -3\\) и \\(x = 4\\) — это точки максимума (их две). С «−» на «+» производная меняет знак только в точке \\(x = 1\\) — это точка минимума.",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Геометрическая прогрессия",
+   "text": "Укажите все последовательности, которые являются геометрическими прогрессиями.",
+   "options": [
+    "\\(1;\\,4;\\,9;\\,16\\)",
+    "\\(2;\\,6;\\,18;\\,54\\)",
+    "\\(3;\\,6;\\,9;\\,12\\)",
+    "\\(16;\\,8;\\,4;\\,2\\)",
+    "\\(1;\\,-1;\\,1;\\,-1\\)",
+    "\\(1;\\,2;\\,4;\\,7\\)"
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "explanation": "У геометрической прогрессии отношение соседних членов постоянно: \\(2;\\,6;\\,18;\\,54\\) (\\(q = 3\\)), \\(1;\\,-1;\\,1;\\,-1\\) (\\(q = -1\\)), \\(16;\\,8;\\,4;\\,2\\) (\\(q = \\frac{1}{2}\\)). Последовательность \\(3;\\,6;\\,9;\\,12\\) — арифметическая прогрессия, \\(1;\\,4;\\,9;\\,16\\) и \\(1;\\,2;\\,4;\\,7\\) — ни та, ни другая."
+  },
+  {
+   "type": "multi",
+   "topic": "Тригонометрия",
+   "text": "Известно, что \\(\\cos \\alpha = -0{,}6\\) и \\(\\pi < \\alpha < \\frac{3\\pi}{2}\\). Укажите все верные утверждения.",
+   "options": [
+    "\\(\\sin \\alpha + \\cos \\alpha = 0{,}2\\)",
+    "\\(\\operatorname{tg} \\alpha = -\\frac{4}{3}\\)",
+    "\\(\\sin 2\\alpha = 0{,}96\\)",
+    "\\(\\cos 2\\alpha = 0{,}28\\)",
+    "\\(\\operatorname{ctg} \\alpha = \\frac{3}{4}\\)",
+    "\\(\\sin \\alpha = -0{,}8\\)"
+   ],
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "explanation": "В третьей четверти \\(\\sin \\alpha < 0\\): \\(\\sin \\alpha = -0{,}8\\). \\(\\operatorname{tg} \\alpha = \\frac{4}{3}\\), \\(\\operatorname{ctg} \\alpha = \\frac{3}{4}\\), \\(\\sin 2\\alpha = 2 \\cdot (-0{,}8)(-0{,}6) = 0{,}96\\), \\(\\cos 2\\alpha = 0{,}36 - 0{,}64 = -0{,}28\\), \\(\\sin \\alpha + \\cos \\alpha = -1{,}4\\)."
+  },
+  {
+   "type": "multi",
+   "topic": "Наибольшее и наименьшее значения",
+   "text": "Дана функция \\(f(x) = 2x^{3} - 3x^{2} - 12x + 1\\). Укажите все верные утверждения.",
+   "options": [
+    "Наименьшее значение на отрезке \\([-2;\\,3]\\) достигается при \\(x = 3\\)",
+    "Наибольшее значение функции на отрезке \\([-2;\\,3]\\) равно 8",
+    "Наименьшее значение функции на отрезке \\([-2;\\,3]\\) равно −19",
+    "\\(f'(1) = -12\\)",
+    "\\(x = 2\\) — точка максимума",
+    "Функция возрастает на отрезке \\([-1;\\,2]\\)"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": "\\(f'(x) = 6(x + 1)(x - 2)\\). \\(f(-2) = -3\\), \\(f(-1) = 8\\), \\(f(2) = -19\\), \\(f(3) = -8\\): наибольшее 8, наименьшее −19 (при \\(x = 2\\)). \\(f'(1) = -12\\); на \\([-1;\\,2]\\) функция убывает; \\(x = 2\\) — точка минимума."
+  },
+  {
+   "type": "multi",
+   "topic": "Статистика",
+   "text": "Результаты контрольной работы: оценку «2» получил 1 ученик, «3» — 5 учеников, «4» — 8 учеников, «5» — 6 учеников. Укажите все верные утверждения.",
+   "options": [
+    "Мода оценок равна 5",
+    "Оценку «5» получили 25 % учеников",
+    "Учеников с оценкой ниже «4» больше, чем учеников с оценкой «5»",
+    "Размах оценок равен 3",
+    "Средний балл равен 3,95",
+    "Медиана оценок равна 4"
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "Всего 20 учеников. Средний балл \\(\\frac{2 + 15 + 32 + 30}{20} = 3{,}95\\). 10-я и 11-я оценки в упорядоченном ряду — «4», медиана 4; мода 4; размах \\(5 - 2 = 3\\). «5» у 6 из 20, это 30 %. Ниже «4» — 6 учеников, столько же, сколько с «5»."
+  },
+  {
+   "type": "multi",
+   "topic": "Стереометрия",
+   "text": "Радиус основания конуса равен 5, высота равна 12 (см. рисунок). Укажите все верные утверждения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" width=\"250\"><polyline points=\"194.2,194.7 193.5,193.3 192.6,192 191.5,190.8 190,189.5 188.4,188.3 186.5,187.1 184.4,185.9 182.1,184.8 179.6,183.7 176.9,182.7 174,181.7 171,180.8 167.8,180 164.4,179.2 160.8,178.5 157.2,177.8 153.4,177.2 149.6,176.7 145.6,176.3 141.6,175.9 137.5,175.7 133.3,175.5 129.2,175.3 125,175.3 120.8,175.3 116.7,175.5 112.5,175.7 108.4,175.9 104.4,176.3 100.4,176.7 96.6,177.2 92.8,177.8 89.2,178.5 85.6,179.2 82.2,180 79,180.8 76,181.7 73.1,182.7 70.4,183.7 67.9,184.8 65.6,185.9 63.5,187.1 61.6,188.3 60,189.5 58.5,190.8 57.4,192 56.5,193.3 55.8,194.7\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" fill=\"none\"/><polyline points=\"55.8,194.7 55.3,196.2 55.1,197.8 55.4,199.4 55.9,201 56.9,202.6 58.1,204.1 59.7,205.6 61.6,207.1 63.9,208.5 66.4,209.8 69.3,211.1 72.4,212.4 75.8,213.5 79.5,214.6 83.3,215.6 87.4,216.5 91.7,217.3 96.1,218 100.7,218.6 105.4,219.1 110.2,219.5 115.1,219.8 120,219.9 125,220 130,219.9 134.9,219.8 139.8,219.5 144.6,219.1 149.3,218.6 153.9,218 158.3,217.3 162.6,216.5 166.7,215.6 170.5,214.6 174.2,213.5 177.6,212.4 180.7,211.1 183.6,209.8 186.1,208.5 188.4,207.1 190.3,205.6 191.9,204.1 193.1,202.6 194.1,201 194.6,199.4 194.9,197.8 194.7,196.2 194.2,194.7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"125\" y1=\"30\" x2=\"55.8\" y2=\"194.7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"125\" y1=\"30\" x2=\"194.2\" y2=\"194.7\" stroke=\"currentColor\" stroke-width=\"1.6\" fill=\"none\"/><line x1=\"125\" y1=\"30\" x2=\"125\" y2=\"197.6\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><line x1=\"125\" y1=\"197.6\" x2=\"194.9\" y2=\"197.6\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\" fill=\"none\"/><polyline points=\"125,189.6 133,189.6 133,197.6\" stroke=\"currentColor\" stroke-width=\"1.2\" fill=\"none\"/><circle cx=\"125\" cy=\"197.6\" r=\"2.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"125\" y=\"23\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">P</text><text x=\"117.8\" y=\"214.7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">O</text><text x=\"206\" y=\"207.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"163.9\" y=\"193.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text><text x=\"113\" y=\"118.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">12</text></svg>",
+   "options": [
+    "Площадь полной поверхности равна \\(85\\pi\\)",
+    "Объём конуса равен \\(300\\pi\\)",
+    "Площадь осевого сечения равна 120",
+    "Осевое сечение конуса — равносторонний треугольник",
+    "Площадь боковой поверхности равна \\(65\\pi\\)",
+    "Образующая конуса равна 13"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": "\\(l = \\sqrt{25 + 144} = 13\\); \\(V = \\frac{1}{3} \\cdot \\pi \\cdot 25 \\cdot 12 = 100\\pi\\); \\(S_{\\text{бок}} = \\pi \\cdot 5 \\cdot 13 = 65\\pi\\); \\(S_{\\text{полн}} = 65\\pi + 25\\pi = 90\\pi\\). Осевое сечение — треугольник со сторонами 13, 13, 10, его площадь \\(\\frac{1}{2} \\cdot 10 \\cdot 12 = 60\\).",
+   "rev": 2
+  }
+ ]
+}

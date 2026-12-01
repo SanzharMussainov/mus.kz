@@ -1,10 +1,91 @@
 {% extends 'base.html' %}
-{% block title %}MUS.KZ · Онлайн-занятия с преподавателями{% endblock %}
+{% block title %}Подготовка к ЕНТ онлайн · MUS.KZ{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/ent.css?v=1"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, географии и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
 {% block public %}
-<section class="section"><p class="eyebrow">ОНЛАЙН-ОБУЧЕНИЕ · MUS.KZ</p><h1>С пониманием.<br>С поддержкой.</h1><p class="lead">Школьная математика и подготовка к ЕНТ, русский язык и начальная школа. Выберите направление и познакомьтесь с вашим преподавателем.</p>
-<div class="teachers-grid">
-<article class="card"><img class="teacher-photo" src="/static/teacher.jpg" alt="Санжар Русланович"><span class="tag">Опыт более 4 лет</span><h2>Математика: школа и ЕНТ</h2><h3>Санжар Русланович</h3><p>Школьная программа, СОР и СОЧ, подготовка к ЕНТ. Разбираем сложные темы и учимся решать самостоятельно.</p>{% for o in prices.math %}<p class="price-line">{{o.title}} — <strong>{{o.price_label}}</strong> / час</p>{% endfor %}<a class="button" href="/math/">Выбрать направление ↗</a></article>
-<article class="card"><img class="teacher-photo teacher-photo-aigul" src="/static/teacher-aigul.jpg" alt="Айгуль Келдыбаевна"><span class="tag">Опыт более 20 лет</span><h2>Русский язык и начальная школа</h2><h3>Айгуль Келдыбаевна</h3><p>Русский язык и литература, начальная школа, подготовка к школе. Занятия для детей и взрослых.</p>{% for o in prices.russian %}<p class="price-line">{{o.title}} — <strong>{{o.price_label}}</strong> / час</p>{% endfor %}<a class="button" href="/russian/">Выбрать направление ↗</a></article>
-</div></section><section class="section"><h2>Будем на связи</h2><p>Отзывы, набор в группы и вопросы об обучении — в нашем сообществе.</p><a class="button outline" href="https://t.me/+XStYs5VgwLRmOTcy" target="_blank" rel="noopener noreferrer">Перейти в Telegram ↗</a></section>
-<section class="section"><p class="eyebrow">ДОПОЛНИТЕЛЬНЫЕ ВСТРЕЧИ</p><h2>Разберём важное</h2><div class="cards">{% for e in events %}<article class="card"><span class="tag">{{e.payment_mode|label}}</span><h3>{{e.title}}</h3><p>{{e.description}}</p><p>{{e.starts_at|date}} · {{e.duration}} мин</p><a href="{{'/meetings/' ~ e.id if user else cabinet_login_url|default('/login')}}">{{'Подробнее' if user else 'Войти для записи'}} ↗</a><p class="muted">{{'Запись доступна ученикам выбранной аудитории.' if e.audience=='selected' else 'Для всех учеников.'}}</p></article>{% else %}<p>Расписание консультаций и подготовки к СОР / СОЧ появится здесь.</p>{% endfor %}</div></section>
+<section class="hero section ent-hero">
+  <div>
+    <p class="eyebrow"><span class="dot"></span> ОНЛАЙН-ШКОЛА ПОДГОТОВКИ К ЕНТ</p>
+    <h1>Баллы ЕНТ растут, когда видно, где ошибки</h1>
+    <p class="lead">Живые онлайн-уроки в небольших группах, пробник ЕНТ каждую неделю и разбор каждой ошибки. Математика, физика, география и математическая грамотность.</p>
+    <div class="actions">
+      <a class="button" href="{{probnik_url}}">Пройти бесплатный пробник</a>
+      <a class="button outline" href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a>
+    </div>
+    <div class="hero-foot"><span>10–11 класс</span><span>Занятия в Google Meet</span><span>Записи всех уроков</span></div>
+  </div>
+  <aside class="ent-board" aria-label="Пробник ЕНТ">
+    <p class="ent-board-top">Пробник ЕНТ</p>
+    <dl class="ent-board-list">
+      <div><dt>История Казахстана</dt><dd>20 баллов</dd></div>
+      <div><dt>Математическая грамотность</dt><dd>10 баллов</dd></div>
+      <div><dt>Грамотность чтения</dt><dd>10 баллов</dd></div>
+      <div><dt>Два профильных предмета</dt><dd>по 50 баллов</dd></div>
+    </dl>
+    <div class="ent-board-mark"><b>140</b><span>максимум баллов</span></div>
+    <p class="ent-board-note">10 вариантов в формате 2026 года. Баллы и разбор сразу после теста.</p>
+    <a class="ent-board-link" href="{{probnik_url}}">Начать пробник</a>
+  </aside>
+</section>
+
+<section class="section" id="courses">
+  <div class="section-heading">
+    <h2>Курсы и цены</h2>
+    <p>Оплата помесячно. Первый урок бесплатно.</p>
+  </div>
+  <div class="cards ent-courses">
+    {% for c in courses %}
+    <article class="card course-card{% if c.featured %} ent-featured{% endif %}">
+      <p class="course-number" aria-hidden="true">{{c.symbol}}</p>
+      <h3>{{c.title}}</h3>
+      <p>{{c.text}}</p>
+      <p class="price-value"><strong>{{c.price_label}}</strong> в месяц</p>
+      <p class="ent-small">{{c.lessons}}. С отзывом — {{c.review_label}}.</p>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="ent-note">Скидка {{review_discount}} в месяц действует со второго месяца, если ученик оставит отзыв и разрешит показать свои баллы. Если ученику нет 18 лет, согласие даёт родитель.</p>
+</section>
+
+<section class="section format" id="how">
+  <div>
+    <h2>Как проходит <em>обучение</em></h2>
+    <p>Мы начинаем с диагностики, чтобы не тратить время на то, что вы уже знаете, и сразу работать со слабыми темами.</p>
+    <a class="button" href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться</a>
+  </div>
+  <div class="steps">
+    {% for s in steps %}
+    <article><span>{{loop.index}}</span><div><h3>{{s.title}}</h3><p>{{s.text}}</p></div></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" id="teachers">
+  <div class="section-heading"><h2>Преподаватели</h2><p>Каждый ведёт свои группы и сам проверяет домашние задания.</p></div>
+  <div class="cards ent-teachers">
+    {% for t in teachers %}
+    <article class="card ent-teacher"><span class="ent-initial" aria-hidden="true">{{t.initial}}</span><div><h3>{{t.name}}</h3><p>{{t.subjects}}</p></div></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section application ent-cta">
+  <div>
+    <h2>Узнайте свой балл до начала занятий</h2>
+    <p>Пробник в формате ЕНТ 2026 года: формулы и задания с рисунками, как на настоящем экзамене. После теста вы увидите баллы по каждому предмету и разбор ошибок, а результат можно отправить преподавателю.</p>
+  </div>
+  <div class="ent-cta-actions">
+    <a class="button" href="{{probnik_url}}">Пройти пробник</a>
+    <a class="button outline" href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Будем на связи</h2>
+  <p>Задача дня, разборы, лайфхаки и даты бесплатных пробников — в нашем Telegram-канале.</p>
+  <a class="button outline" href="{{telegram_url}}" target="_blank" rel="noopener noreferrer">Перейти в Telegram</a>
+</section>
+
+{% if events %}
+<section class="section"><h2>Дополнительные встречи</h2><div class="cards">{% for e in events %}<article class="card"><span class="tag">{{e.payment_mode|label}}</span><h3>{{e.title}}</h3><p>{{e.description}}</p><p>{{e.starts_at|date}}, {{e.duration}} мин</p><a href="{{'/meetings/' ~ e.id if user else cabinet_login_url|default('/login')}}">{{'Подробнее' if user else 'Войти для записи'}}</a></article>{% endfor %}</div></section>
+{% endif %}
 {% endblock %}

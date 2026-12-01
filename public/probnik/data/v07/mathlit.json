@@ -1,0 +1,180 @@
+{
+ "subject": "mathlit",
+ "variant": 7,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Сервисы такси",
+   "text": "В городе работают два сервиса такси. Их тарифы:\n\nСервис | Посадка | 1 км пути | 1 мин ожидания\n«Жол» | 400 ₸ | 120 ₸ | 30 ₸ (первые 3 минуты ожидания бесплатно)\n«Сапар» | 0 ₸ | 160 ₸ | бесплатно\n\nДругих платежей нет."
+  },
+  {
+   "id": "c2",
+   "title": "Температура за сутки",
+   "text": "На графике показано, как менялась температура воздуха в течение суток (по горизонтали — время в часах, по вертикали — температура в градусах Цельсия). Между отмеченными точками температура менялась равномерно.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"40\" y1=\"30\" x2=\"40\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">0</text><line x1=\"55.2\" y1=\"30\" x2=\"55.2\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"70.5\" y1=\"30\" x2=\"70.5\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"85.8\" y1=\"30\" x2=\"85.8\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"85.8\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">3</text><line x1=\"101\" y1=\"30\" x2=\"101\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"116.2\" y1=\"30\" x2=\"116.2\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"131.5\" y1=\"30\" x2=\"131.5\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"131.5\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">6</text><line x1=\"146.8\" y1=\"30\" x2=\"146.8\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"162\" y1=\"30\" x2=\"162\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"177.2\" y1=\"30\" x2=\"177.2\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"177.2\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">9</text><line x1=\"192.5\" y1=\"30\" x2=\"192.5\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"207.8\" y1=\"30\" x2=\"207.8\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"223\" y1=\"30\" x2=\"223\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"223\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">12</text><line x1=\"238.2\" y1=\"30\" x2=\"238.2\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"253.5\" y1=\"30\" x2=\"253.5\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"268.8\" y1=\"30\" x2=\"268.8\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"268.8\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">15</text><line x1=\"284\" y1=\"30\" x2=\"284\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"299.2\" y1=\"30\" x2=\"299.2\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"314.5\" y1=\"30\" x2=\"314.5\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"314.5\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">18</text><line x1=\"329.8\" y1=\"30\" x2=\"329.8\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"345\" y1=\"30\" x2=\"345\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"360.2\" y1=\"30\" x2=\"360.2\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"360.2\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">21</text><line x1=\"375.5\" y1=\"30\" x2=\"375.5\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"390.8\" y1=\"30\" x2=\"390.8\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"406\" y1=\"30\" x2=\"406\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"406\" y=\"308\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">24</text><line x1=\"40\" y1=\"290\" x2=\"406\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"295\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">−12</text><line x1=\"40\" y1=\"266.4\" x2=\"406\" y2=\"266.4\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"271.4\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">−10</text><line x1=\"40\" y1=\"242.7\" x2=\"406\" y2=\"242.7\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"247.7\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">−8</text><line x1=\"40\" y1=\"219.1\" x2=\"406\" y2=\"219.1\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"224.1\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">−6</text><line x1=\"40\" y1=\"195.5\" x2=\"406\" y2=\"195.5\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"200.5\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">−4</text><line x1=\"40\" y1=\"171.8\" x2=\"406\" y2=\"171.8\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"176.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">−2</text><line x1=\"40\" y1=\"148.2\" x2=\"406\" y2=\"148.2\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"153.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"40\" y1=\"124.5\" x2=\"406\" y2=\"124.5\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"129.5\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">2</text><line x1=\"40\" y1=\"100.9\" x2=\"406\" y2=\"100.9\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"105.9\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">4</text><line x1=\"40\" y1=\"77.3\" x2=\"406\" y2=\"77.3\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"82.3\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">6</text><line x1=\"40\" y1=\"53.6\" x2=\"406\" y2=\"53.6\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"58.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">8</text><line x1=\"40\" y1=\"30\" x2=\"406\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"34\" y=\"35\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">10</text><line x1=\"40\" y1=\"290\" x2=\"406\" y2=\"290\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"40\" y1=\"148.2\" x2=\"414\" y2=\"148.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"418,148.2 410,144.2 410,152.2\" fill=\"currentColor\"/><line x1=\"40\" y1=\"290\" x2=\"40\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"40,18 36,26 44,26\" fill=\"currentColor\"/><text x=\"48\" y=\"14\" fill=\"currentColor\" font-size=\"13\">T, °C</text><text x=\"436\" y=\"142.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">t, ч</text><polyline points=\"40,219.1 131.5,266.4 268.8,53.6 406,195.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"219.1\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"131.5\" cy=\"266.4\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"268.8\" cy=\"53.6\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"406\" cy=\"195.5\" r=\"3.2\" fill=\"currentColor\"/></g></svg>"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Тарифы",
+   "text": "Сколько стоит поездка на 8 км в такси «Жол» без ожидания?",
+   "options": [
+    "960 ₸",
+    "1 280 ₸",
+    "1 360 ₸",
+    "1 760 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "400 + 8 · 120 = 400 + 960 = 1 360 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Выбор выгодного варианта",
+   "text": "При какой длине поездки без ожидания оба сервиса возьмут одинаковую плату?",
+   "options": [
+    "10 км",
+    "2,5 км",
+    "8 км",
+    "12 км"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Пусть длина поездки \\(x\\) км. Тогда \\(400 + 120x = 160x\\), откуда \\(40x = 400\\), \\(x = 10\\) км."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Выбор выгодного варианта",
+   "text": "Поездка длиной 12 км, при этом такси ждало пассажира 10 минут. Какое утверждение верно?",
+   "options": [
+    "«Сапар» дешевле на 220 ₸",
+    "«Жол» дешевле на 80 ₸",
+    "оба сервиса стоят одинаково",
+    "«Сапар» дешевле на 130 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "«Жол»: 400 + 12 · 120 + 7 · 30 = 2 050 ₸ (оплачиваются 7 минут ожидания). «Сапар»: 12 · 160 = 1 920 ₸. «Сапар» дешевле на 130 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Чтение графиков",
+   "text": "На сколько градусов наибольшая температура за сутки выше наименьшей?",
+   "options": [
+    "на 14 °C",
+    "на 2 °C",
+    "на 18 °C",
+    "на 12 °C"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Наибольшая температура +8 °C, наименьшая −10 °C: 8 − (−10) = 18 °C."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Чтение графиков",
+   "text": "Какой была температура воздуха в 10:00?",
+   "options": [
+    "−2 °C",
+    "−6 °C",
+    "0 °C",
+    "+2 °C"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "С 6:00 до 15:00 температура выросла на 18 °C за 9 ч, то есть на 2 °C в час. В 10:00: −10 + 4 · 2 = −2 °C."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Чтение графиков",
+   "text": "Сколько часов в течение суток температура воздуха была выше 0 °C?",
+   "options": [
+    "9 ч",
+    "10 ч",
+    "6 ч",
+    "4 ч"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "При подъёме 0 °C достигается в 11:00 (−10 + 5 · 2 = 0). При спуске температура падает на 12 °C за 9 ч, то есть на \\(\\frac{4}{3}\\) °C в час, и 0 °C будет через 6 ч после 15:00, в 21:00. С 11:00 до 21:00 — 10 ч."
+  },
+  {
+   "type": "single",
+   "topic": "Проценты",
+   "text": "Банк начисляет кешбэк: 2 % от покупок продуктов, 5 % — на АЗС, 10 % — в кафе, но не более 7 000 ₸ в месяц. За месяц клиент потратил 120 000 ₸ на продукты, 45 000 ₸ на АЗС и 30 000 ₸ в кафе. Какой кешбэк он получит за этот месяц?",
+   "options": [
+    "7 000 ₸",
+    "7 650 ₸",
+    "9 750 ₸",
+    "3 900 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "По категориям: 2 400 + 2 250 + 3 000 = 7 650 ₸, но это больше лимита, поэтому клиент получит 7 000 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Масштаб",
+   "text": "На рисунке изображён план комнаты в масштабе 1 : 100. Все углы комнаты прямые, размеры на плане указаны в сантиметрах. Какова площадь комнаты в действительности?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 255\" width=\"400\"><g font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"80,30 260,30 260,97.5 350,97.5 350,210 80,210\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"80\" y1=\"18\" x2=\"260\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"80\" y1=\"26\" x2=\"80\" y2=\"13\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"260\" y1=\"26\" x2=\"260\" y2=\"13\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"80,18 87,15 87,21\" fill=\"currentColor\"/><polygon points=\"260,18 253,15 253,21\" fill=\"currentColor\"/><text x=\"170\" y=\"13\" fill=\"currentColor\" text-anchor=\"middle\">4 см</text><line x1=\"270\" y1=\"30\" x2=\"270\" y2=\"97.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"264\" y1=\"30\" x2=\"275\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"264\" y1=\"97.5\" x2=\"275\" y2=\"97.5\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"270,30 273,37 267,37\" fill=\"currentColor\"/><polygon points=\"270,97.5 273,90.5 267,90.5\" fill=\"currentColor\"/><text x=\"276\" y=\"68.8\" fill=\"currentColor\" font-size=\"13\">1,5 см</text><line x1=\"350\" y1=\"222\" x2=\"80\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"350\" y1=\"214\" x2=\"350\" y2=\"227\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"80\" y1=\"214\" x2=\"80\" y2=\"227\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"350,222 343,225 343,219\" fill=\"currentColor\"/><polygon points=\"80,222 87,225 87,219\" fill=\"currentColor\"/><text x=\"215\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\">6 см</text><line x1=\"68\" y1=\"210\" x2=\"68\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"76\" y1=\"210\" x2=\"63\" y2=\"210\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"76\" y1=\"30\" x2=\"63\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"68,210 65,203 71,203\" fill=\"currentColor\"/><polygon points=\"68,30 65,37 71,37\" fill=\"currentColor\"/><text x=\"62\" y=\"125\" fill=\"currentColor\" text-anchor=\"end\">4 см</text><text x=\"197\" y=\"147\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">М 1 : 100</text></g></svg>",
+   "options": [
+    "2,1 м²",
+    "210 м²",
+    "24 м²",
+    "21 м²"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Площадь комнаты на плане 6 · 4 − 2 · 1,5 = 21 см². При масштабе 1 : 100 длины увеличиваются в 100 раз, а площади — в 10 000 раз: 21 · 10 000 = 210 000 см² = 21 м²."
+  },
+  {
+   "type": "single",
+   "topic": "Средняя скорость",
+   "text": "Автомобиль ехал из города в село со скоростью 60 км/ч, а обратно по той же дороге — со скоростью 40 км/ч. Какова средняя скорость на всём пути туда и обратно?",
+   "options": [
+    "50 км/ч",
+    "48 км/ч",
+    "45 км/ч",
+    "52 км/ч"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Пусть расстояние в одну сторону \\(S\\) км. Время в пути \\(\\frac{S}{60} + \\frac{S}{40} = \\frac{S}{24}\\) ч, весь путь \\(2S\\) км. Средняя скорость \\(2S : \\frac{S}{24} = 48\\) км/ч."
+  },
+  {
+   "type": "single",
+   "topic": "Комбинаторика",
+   "text": "Код замка состоит из трёх цифр. Первая цифра не может быть нулём, и все три цифры должны быть разными. Сколько существует таких кодов?",
+   "options": [
+    "720",
+    "900",
+    "504",
+    "648"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Первую цифру можно выбрать 9 способами, вторую — 9 (любая, кроме первой), третью — 8. 9 · 9 · 8 = 648."
+  }
+ ]
+}

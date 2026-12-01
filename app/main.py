@@ -30,6 +30,9 @@ if len(SECRET) < 32 or SECRET.startswith('REPLACE_'):
 app = FastAPI(title='mus.kz', docs_url=None, redoc_url=None)
 app.add_middleware(SessionMiddleware, secret_key=SECRET, same_site='lax', https_only=os.getenv('COOKIE_SECURE','false').lower() == 'true', max_age=43200)
 app.mount('/static', StaticFiles(directory=ROOT/'static'), name='static')
+PROBNIK_DIR = ROOT.parent/'public'/'probnik'
+if PROBNIK_DIR.is_dir():
+    app.mount('/probnik', StaticFiles(directory=PROBNIK_DIR, html=True), name='probnik')
 templates = Jinja2Templates(directory=ROOT/'templates')
 templates.env.filters['date'] = lambda d: d.astimezone(ZONE).strftime('%d.%m.%Y · %H:%M') if d else '—'
 templates.env.filters['localinput'] = lambda d: d.astimezone(ZONE).strftime('%Y-%m-%dT%H:%M') if d else ''
@@ -100,15 +103,10 @@ def home(request: Request, db=Depends(get_db)):
 
 
 @app.get('/math/')
-def math_page(request: Request, db=Depends(get_db)):
-    from .public_pages import subject_context
-    return render(request, db, 'home.html', public_only=True, **subject_context('math'))
-
-
 @app.get('/russian/')
-def russian_page(request: Request, db=Depends(get_db)):
-    from .public_pages import subject_context
-    return render(request, db, 'home.html', public_only=True, **subject_context('russian'))
+def archived_subject_page():
+    # The personal teacher pages are archived in archive/teacher-profiles/.
+    return RedirectResponse('/', 301)
 
 
 @app.post('/apply')

@@ -1,0 +1,695 @@
+{
+ "subject": "physics",
+ "variant": 9,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Исследование фотоэффекта",
+   "text": "В опыте катод \\(K\\) вакуумного фотоэлемента освещают монохроматическим светом с длиной волны 396 нм (схема опыта показана на рисунке). Подавая между анодом и катодом обратное (задерживающее) напряжение, ученик обнаружил, что фототок прекращается при напряжении 1,25 В.\n\n\\(h=6{,}6\\cdot10^{-34}\\) Дж·с, \\(c=3\\cdot10^8\\) м/с, \\(e=1{,}6\\cdot10^{-19}\\) Кл.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" width=\"400\" font-family=\"sans-serif\" font-size=\"14\"><circle cx=\"200\" cy=\"110\" r=\"48\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"224\" y1=\"82\" x2=\"224\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"176\" y1=\"92\" x2=\"176\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"214\" y=\"152\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">K</text><text x=\"178\" y=\"146\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">A</text><line x1=\"176\" y1=\"22\" x2=\"215.9\" y2=\"86.9\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"219,92 211.3,86.2 217.3,82.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"176\" y1=\"48\" x2=\"215.9\" y2=\"112.9\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"219,118 211.3,112.2 217.3,108.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"172\" y=\"30\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\">свет</text><line x1=\"176\" y1=\"110\" x2=\"60\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"110\" x2=\"60\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"224\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"340\" y1=\"110\" x2=\"340\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"240\" x2=\"115\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"128\" cy=\"240\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"128\" y=\"245\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">мА</text><line x1=\"141\" y1=\"240\" x2=\"246\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"246\" y1=\"233\" x2=\"246\" y2=\"247\" stroke=\"currentColor\" stroke-width=\"3.5\"/><line x1=\"254\" y1=\"226\" x2=\"254\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"254\" y1=\"240\" x2=\"340\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"239\" y=\"222\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">−</text><text x=\"262\" y=\"222\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">+</text><circle cx=\"60\" cy=\"190\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"340\" cy=\"190\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"60\" y1=\"190\" x2=\"187\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"213\" y1=\"190\" x2=\"340\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"200\" cy=\"190\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"200\" y=\"195\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">V</text><circle cx=\"60\" cy=\"110\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"340\" cy=\"110\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/></svg>",
+   "rev": 2
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Кинематика",
+   "text": "На рисунке изображён график зависимости координаты тела, движущегося вдоль оси \\(Ox\\), от времени. Чему равна проекция скорости тела на ось \\(Ox\\)?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"55\" y1=\"112\" x2=\"373.6\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"379.6,112 370.6,115.5 370.6,108.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"55\" y1=\"198.4\" x2=\"55\" y2=\"9.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"55,3.6 58.5,12.6 51.5,12.6\" fill=\"currentColor\" stroke=\"none\"/><text x=\"349.6\" y=\"131\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">t</tspan>, с</text><text x=\"64\" y=\"11.6\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">x</tspan>, м</text><line x1=\"123\" y1=\"184\" x2=\"123\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"191\" y1=\"184\" x2=\"191\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"259\" y1=\"184\" x2=\"259\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"327\" y1=\"184\" x2=\"327\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"184\" x2=\"327\" y2=\"184\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"148\" x2=\"327\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"76\" x2=\"327\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"55\" y1=\"40\" x2=\"327\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"123\" y1=\"109\" x2=\"123\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"191\" y1=\"109\" x2=\"191\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"259\" y1=\"109\" x2=\"259\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"327\" y1=\"109\" x2=\"327\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"123\" y=\"202\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"191\" y=\"202\" text-anchor=\"middle\" fill=\"currentColor\">4</text><text x=\"259\" y=\"202\" text-anchor=\"middle\" fill=\"currentColor\">6</text><text x=\"327\" y=\"202\" text-anchor=\"middle\" fill=\"currentColor\">8</text><line x1=\"52\" y1=\"184\" x2=\"58\" y2=\"184\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"49\" y=\"189\" text-anchor=\"end\" fill=\"currentColor\">−20</text><line x1=\"52\" y1=\"148\" x2=\"58\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"49\" y=\"153\" text-anchor=\"end\" fill=\"currentColor\">−10</text><line x1=\"52\" y1=\"76\" x2=\"58\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"49\" y=\"81\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"52\" y1=\"40\" x2=\"58\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"49\" y=\"45\" text-anchor=\"end\" fill=\"currentColor\">20</text><text x=\"47\" y=\"127\" text-anchor=\"end\" fill=\"currentColor\">0</text><polyline points=\"55,184 327,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+   "options": [
+    "2,5 м/с",
+    "\\(-5\\) м/с",
+    "5 м/с",
+    "20 м/с"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "График — прямая, движение равномерное. За 4 с координата изменилась от \\(-20\\) м до 0: \\(v_x=\\frac{\\Delta x}{\\Delta t}=\\frac{0-(-20)}{4}=5\\) м/с (координата растёт, поэтому проекция положительна).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Свободное падение",
+   "text": "Тело свободно падает без начальной скорости с высоты 80 м. Какой путь оно проходит за последнюю секунду падения?",
+   "options": [
+    "20 м",
+    "45 м",
+    "35 м",
+    "40 м"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(t=\\sqrt{\\frac{2H}{g}}=4\\) с; за первые 3 с тело проходит \\(\\frac{10\\cdot3^2}{2}=45\\) м, за последнюю секунду — \\(80-45=35\\) м."
+  },
+  {
+   "type": "single",
+   "topic": "Сила тяжести и вес",
+   "text": "Масса космонавта со снаряжением 50 кг. Каков его вес на Луне, где ускорение свободного падения 1,6 м/с²? Космонавт стоит неподвижно.",
+   "options": [
+    "500 Н",
+    "31,25 Н",
+    "50 Н",
+    "80 Н"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(P=mg_{\\text{Л}}=50\\cdot1{,}6=80\\) Н. Масса от места не зависит, а вес — зависит."
+  },
+  {
+   "type": "single",
+   "topic": "Динамика",
+   "text": "Через неподвижный блок перекинута лёгкая нерастяжимая нить, к концам которой подвешены грузы массами 3 кг и 2 кг (см. рисунок). С каким ускорением движутся грузы? Массой блока и трением пренебречь.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 260 250\" width=\"260\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"80\" y1=\"12\" x2=\"180\" y2=\"12\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"80\" y1=\"12\" x2=\"75.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"88\" y1=\"12\" x2=\"83.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"96\" y1=\"12\" x2=\"91.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"104\" y1=\"12\" x2=\"99.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"112\" y1=\"12\" x2=\"107.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"120\" y1=\"12\" x2=\"115.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"128\" y1=\"12\" x2=\"123.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"136\" y1=\"12\" x2=\"131.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"144\" y1=\"12\" x2=\"139.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"152\" y1=\"12\" x2=\"147.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"160\" y1=\"12\" x2=\"155.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"168\" y1=\"12\" x2=\"163.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"176\" y1=\"12\" x2=\"171.8\" y2=\"6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"130\" y1=\"12\" x2=\"130\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"70\" r=\"32\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"130\" cy=\"70\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"98\" y1=\"70\" x2=\"98\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"162\" y1=\"70\" x2=\"162\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"74\" y=\"170\" width=\"48\" height=\"52\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"98\" y=\"201\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">3 кг</text><rect x=\"141\" y=\"140\" width=\"42\" height=\"40\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"162\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">2 кг</text></svg>",
+   "options": [
+    "2 м/с²",
+    "10 м/с²",
+    "5 м/с²",
+    "3,33 м/с²"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Для системы грузов: \\((m_1-m_2)g=(m_1+m_2)a\\Rightarrow a=\\frac{(m_1-m_2)g}{m_1+m_2}=\\frac{1\\cdot10}{5}=2\\) м/с².",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Импульс",
+   "text": "Тело массой 2 кг движется вдоль оси \\(Ox\\) так, что его координата меняется по закону \\(x=5-3t+t^2\\) (в СИ). Чему равен модуль импульса тела в момент \\(t=4\\) с?",
+   "options": [
+    "6 кг·м/с",
+    "18 кг·м/с",
+    "10 кг·м/с",
+    "4 кг·м/с"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(v=-3+2t\\); \\(v(4)=5\\) м/с; \\(p=mv=2\\cdot5=10\\) кг·м/с."
+  },
+  {
+   "type": "single",
+   "topic": "Работа силы",
+   "text": "Груз массой 2 кг поднимают вертикально вверх с ускорением 2 м/с² на высоту 5 м. Какую работу совершает сила натяжения троса?",
+   "options": [
+    "100 Дж",
+    "20 Дж",
+    "120 Дж",
+    "80 Дж"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(T-mg=ma\\Rightarrow T=m(g+a)=24\\) Н; \\(A=Th=24\\cdot5=120\\) Дж."
+  },
+  {
+   "type": "single",
+   "topic": "Статика",
+   "text": "К гаечному ключу перпендикулярно его рукоятке приложена сила 20 Н на расстоянии 25 см от оси болта (см. рисунок). Чему равен момент этой силы?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 200\" width=\"400\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"92.5,67 70,54 47.5,67 47.5,93 70,106 92.5,93\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"70\" cy=\"80\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"90\" y=\"71\" width=\"275\" height=\"18\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"345\" y1=\"80\" x2=\"345\" y2=\"144\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"345,150 341.5,141 348.5,141\" fill=\"currentColor\" stroke=\"none\"/><text x=\"353\" y=\"146\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\">F</text><line x1=\"70\" y1=\"110\" x2=\"70\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"345\" y1=\"110\" x2=\"345\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"207.5\" y1=\"178\" x2=\"76\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"70,178 79,174.5 79,181.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"207.5\" y1=\"178\" x2=\"339\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"345,178 336,181.5 336,174.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"207.5\" y=\"172\" text-anchor=\"middle\" fill=\"currentColor\">25 см</text></svg>",
+   "options": [
+    "5 Н·м",
+    "500 Н·м",
+    "80 Н·м",
+    "50 Н·м"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Момент силы равен произведению силы на плечо: \\(M=Fd=20\\cdot0{,}25=5\\) Н·м.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Гидростатика",
+   "text": "Атмосферное давление 100 кПа. Чему равно полное давление в озере на глубине 10 м? Плотность воды 1000 кг/м³.",
+   "options": [
+    "100 кПа",
+    "110 кПа",
+    "300 кПа",
+    "200 кПа"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(p=p_0+\\rho gh\\) = 100 кПа + \\(1000\\cdot10\\cdot10\\) Па = 100 кПа + 100 кПа = 200 кПа."
+  },
+  {
+   "type": "single",
+   "topic": "Молекулярно-кинетическая теория",
+   "text": "Концентрация молекул идеального газа \\(2\\cdot10^{25}\\) м⁻³, температура 300 К. Чему равно давление газа? \\(k=1{,}38\\cdot10^{-23}\\) Дж/К.",
+   "options": [
+    "41,4 кПа",
+    "8,28 кПа",
+    "828 кПа",
+    "82,8 кПа"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(p=nkT=2\\cdot10^{25}\\cdot1{,}38\\cdot10^{-23}\\cdot300=82\\,800\\) Па \\(\\approx82{,}8\\) кПа.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Газовые законы",
+   "text": "Давление газа в закрытом баллоне при температуре 27 °C равно 150 кПа. Каким станет давление при нагревании баллона до 87 °C?",
+   "options": [
+    "483 кПа",
+    "180 кПа",
+    "125 кПа",
+    "210 кПа"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "При \\(V=\\mathrm{const}\\) \\(\\frac{p}{T}=\\mathrm{const}\\), \\(T_1=300\\) К, \\(T_2=360\\) К: \\(p_2=\\frac{150\\cdot360}{300}=180\\) кПа.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Парообразование",
+   "text": "Какое количество теплоты нужно сообщить 0,5 кг воды, взятой при температуре кипения 100 °C, чтобы полностью превратить её в пар? Удельная теплота парообразования воды \\(2{,}3\\cdot10^6\\) Дж/кг.",
+   "options": [
+    "115 кДж",
+    "1150 кДж",
+    "11 500 кДж",
+    "4,6 кДж"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(Q=Lm=2{,}3\\cdot10^6\\cdot0{,}5=1{,}15\\cdot10^6\\) Дж = 1150 кДж.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Первый закон термодинамики",
+   "text": "Идеальный газ адиабатно расширился, совершив работу 200 Дж. Как изменилась внутренняя энергия газа?",
+   "options": [
+    "уменьшилась на 200 Дж",
+    "увеличилась на 200 Дж",
+    "не изменилась",
+    "уменьшилась на 400 Дж"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Адиабатный процесс: \\(Q=0\\), поэтому \\(\\Delta U=-A=-200\\) Дж — газ совершает работу за счёт своей внутренней энергии."
+  },
+  {
+   "type": "single",
+   "topic": "Электростатика",
+   "text": "Какую работу совершает электрическое поле при перемещении заряда 4 мкКл между точками с разностью потенциалов 250 В?",
+   "options": [
+    "1 мДж",
+    "10 мДж",
+    "0,1 мДж",
+    "2 мДж"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(A=qU=4\\cdot10^{-6}\\cdot250=10^{-3}\\) Дж = 1 мДж.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Закон Ома для полной цепи",
+   "text": "В цепь, схема которой показана на рисунке, включают резистор \\(R\\). При \\(R=5\\) Ом амперметр показывает 1 А, а при \\(R=2\\) Ом — 2 А. Чему равна ЭДС источника?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 200\" width=\"300\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"50\" y1=\"45\" x2=\"146\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"154\" y1=\"45\" x2=\"250\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"146\" y1=\"31\" x2=\"146\" y2=\"59\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"154\" y1=\"38\" x2=\"154\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"3.5\"/><text x=\"150\" y=\"25\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">ε, r</text><line x1=\"250\" y1=\"45\" x2=\"250\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"250\" cy=\"105\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"250\" y=\"110\" text-anchor=\"middle\" font-size=\"13\" fill=\"currentColor\">A</text><line x1=\"250\" y1=\"118\" x2=\"250\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"250\" y1=\"165\" x2=\"126\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"174\" y1=\"165\" x2=\"50\" y2=\"165\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"126\" y=\"157\" width=\"48\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"191\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R</text><line x1=\"50\" y1=\"165\" x2=\"50\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+   "options": [
+    "5 В",
+    "6 В",
+    "4 В",
+    "9 В"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(\\varepsilon=I_1(R_1+r)=I_2(R_2+r)\\): \\(5+r=4+2r\\Rightarrow r=1\\) Ом, \\(\\varepsilon=1\\cdot(5+1)=6\\) В.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Мощность тока",
+   "text": "Две лампы, рассчитанные на напряжение 220 В, имеют номинальные мощности 60 Вт и 100 Вт. Их соединили последовательно и включили в сеть 220 В. Какая лампа будет светить ярче?",
+   "options": [
+    "лампа мощностью 60 Вт",
+    "лампа мощностью 100 Вт",
+    "обе лампы будут светить одинаково",
+    "та, которая подключена ближе к источнику"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(R=\\frac{U^2}{P}\\): у лампы 60 Вт сопротивление больше. При последовательном соединении ток одинаков, и мощность \\(I^2R\\) больше у лампы с большим сопротивлением."
+  },
+  {
+   "type": "single",
+   "topic": "Сила Лоренца",
+   "text": "Дейтрон (ядро дейтерия) и α-частица влетают с одинаковыми скоростями в однородное магнитное поле перпендикулярно линиям индукции. Масса дейтрона в 2 раза больше массы протона, а заряд равен заряду протона; масса α-частицы в 4 раза больше массы протона, а заряд в 2 раза больше. Как соотносятся радиусы окружностей, по которым движутся частицы?",
+   "options": [
+    "радиус α-частицы в 2 раза больше",
+    "радиусы одинаковы",
+    "радиус дейтрона в 2 раза больше",
+    "радиус α-частицы в 4 раза больше"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(qvB=\\frac{mv^2}{r}\\Rightarrow r=\\frac{mv}{qB}\\). Отношение \\(\\frac{m}{q}\\) у дейтрона \\(\\frac{2m_p}{e}\\), у α-частицы \\(\\frac{4m_p}{2e}=\\frac{2m_p}{e}\\) — одинаковое, поэтому радиусы равны.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Трансформатор",
+   "text": "Первичная обмотка трансформатора содержит 200 витков, вторичная — 1000 витков (см. рисунок). На первичную обмотку подано переменное напряжение 220 В. Каково напряжение на вторичной обмотке на холостом ходу?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" width=\"360\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"100\" y=\"40\" width=\"160\" height=\"140\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"124\" y=\"64\" width=\"112\" height=\"92\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><ellipse cx=\"112\" cy=\"93.3\" rx=\"19\" ry=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"112\" cy=\"110\" rx=\"19\" ry=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"112\" cy=\"126.7\" rx=\"19\" ry=\"8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"55.9\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"63.6\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"71.3\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"79.1\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"86.8\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"94.5\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"102.3\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"110\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"117.7\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"125.5\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"133.2\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"140.9\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"148.7\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"156.4\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><ellipse cx=\"248\" cy=\"164.1\" rx=\"19\" ry=\"3.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/><line x1=\"93\" y1=\"93.3\" x2=\"40\" y2=\"93.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"37\" cy=\"93.3\" r=\"3.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"93\" y1=\"126.7\" x2=\"40\" y2=\"126.7\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"37\" cy=\"126.7\" r=\"3.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"267\" y1=\"55.9\" x2=\"320\" y2=\"55.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"55.9\" r=\"3.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"267\" y1=\"164.1\" x2=\"320\" y2=\"164.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"164.1\" r=\"3.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"20\" y=\"115\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">U<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">1</tspan></text><text x=\"328\" y=\"115\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\">U<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">2</tspan></text><text x=\"112\" y=\"30\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">N<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">1</tspan></text><text x=\"248\" y=\"205\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">N<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">2</tspan></text></svg>",
+   "options": [
+    "1100 В",
+    "44 В",
+    "220 В",
+    "5500 В"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(\\frac{U_2}{U_1}=\\frac{N_2}{N_1}\\Rightarrow U_2=\\frac{220\\cdot1000}{200}=1100\\) В.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Электромагнитные колебания",
+   "text": "В идеальном колебательном контуре ёмкость конденсатора 4 мкФ, максимальное напряжение на нём 50 В. Чему равна максимальная энергия магнитного поля катушки?",
+   "options": [
+    "10 мДж",
+    "0,1 мДж",
+    "2,5 мДж",
+    "5 мДж"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "По закону сохранения энергии \\(W_{\\text{м}\\,\\max}=W_{\\text{э}\\,\\max}=\\frac{CU^2}{2}=\\frac{4\\cdot10^{-6}\\cdot50^2}{2}=5\\cdot10^{-3}\\) Дж = 5 мДж.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Звуковые волны",
+   "text": "Ультразвуковой сигнал эхолота, отразившись от дна, вернулся к кораблю через 0,4 с после посылки. Скорость звука в воде 1500 м/с. Какова глубина моря?",
+   "options": [
+    "600 м",
+    "300 м",
+    "150 м",
+    "3750 м"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Сигнал проходит путь \\(2h\\): \\(h=\\frac{vt}{2}=\\frac{1500\\cdot0{,}4}{2}=300\\) м."
+  },
+  {
+   "type": "single",
+   "topic": "Полное внутреннее отражение",
+   "text": "Показатель преломления прозрачного вещества равен 2. Чему равен предельный угол полного внутреннего отражения на границе этого вещества с воздухом?",
+   "options": [
+    "60°",
+    "45°",
+    "30°",
+    "90°"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(\\sin\\alpha_0=\\frac{1}{n}=\\frac{1}{2}\\Rightarrow\\alpha_0=30^\\circ\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Линзы",
+   "text": "Предмет расположен на расстоянии 20 см от рассеивающей линзы, модуль фокусного расстояния которой 20 см (см. рисунок). Каким будет изображение и где оно находится?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 170\" width=\"430\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"10\" y1=\"90\" x2=\"420\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"260\" y1=\"20\" x2=\"260\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"260,22 256.5,13 263.5,13\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"260,158 263.5,167 256.5,167\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"140\" cy=\"90\" r=\"2.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"132\" y=\"110\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">F</text><circle cx=\"380\" cy=\"90\" r=\"2.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"388\" y=\"110\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">F</text><line x1=\"140\" y1=\"90\" x2=\"140\" y2=\"51\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"140,45 143.5,54 136.5,54\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"140\" y1=\"116\" x2=\"140\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"260\" y1=\"140\" x2=\"260\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"200\" y1=\"150\" x2=\"146\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"140,150 149,146.5 149,153.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"200\" y1=\"150\" x2=\"254\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"260,150 251,153.5 251,146.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"200\" y=\"144\" text-anchor=\"middle\" fill=\"currentColor\">20 см</text></svg>",
+   "options": [
+    "мнимое, на расстоянии 10 см от линзы",
+    "действительное, на расстоянии 10 см от линзы",
+    "мнимое, на расстоянии 20 см от линзы",
+    "изображения не будет (лучи идут параллельно)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Для рассеивающей линзы \\(F=-20\\) см: \\(\\frac{1}{f}=\\frac{1}{F}-\\frac{1}{d}=-\\frac{1}{20}-\\frac{1}{20}=-\\frac{1}{10}\\Rightarrow f=-10\\) см. Изображение мнимое, на расстоянии 10 см от линзы (рассеивающая линза всегда даёт мнимое изображение).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Кванты света",
+   "text": "Импульс фотона равен \\(1{,}32\\cdot10^{-27}\\) кг·м/с. Чему равна длина волны света? \\(h=6{,}6\\cdot10^{-34}\\) Дж·с.",
+   "options": [
+    "250 нм",
+    "1000 нм",
+    "50 нм",
+    "500 нм"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(p=\\frac{h}{\\lambda}\\Rightarrow\\lambda=\\frac{h}{p}=\\frac{6{,}6\\cdot10^{-34}}{1{,}32\\cdot10^{-27}}=5\\cdot10^{-7}\\) м = 500 нм.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Состав атомного ядра",
+   "text": "Чем отличаются друг от друга ядра изотопов одного химического элемента?",
+   "options": [
+    "числом протонов",
+    "числом нейтронов",
+    "зарядом ядра",
+    "числом электронов в ядре"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "У изотопов одинаковый заряд ядра (число протонов \\(Z\\)), но разное число нейтронов, а значит, разное массовое число."
+  },
+  {
+   "type": "single",
+   "topic": "Радиоактивность",
+   "text": "Ядро тория \\({}^{232}_{90}\\text{Th}\\) испытывает последовательно три \\(\\alpha\\)-распада и два \\(\\beta^-\\)-распада. Какое ядро образуется в результате?",
+   "options": [
+    "\\(A=220\\), \\(Z=86\\)",
+    "\\(A=220\\), \\(Z=84\\)",
+    "\\(A=226\\), \\(Z=86\\)",
+    "\\(A=232\\), \\(Z=84\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Каждый \\(\\alpha\\)-распад: \\(A-4\\), \\(Z-2\\); каждый \\(\\beta^-\\)-распад: \\(Z+1\\). \\(A=232-12=220\\), \\(Z=90-6+2=86\\) (это изотоп радона).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Динамика движения по окружности",
+   "text": "Монета лежит на горизонтальном вращающемся диске на расстоянии 25 см от оси. Коэффициент трения между монетой и диском 0,4. При какой наибольшей угловой скорости диска монета ещё не будет скользить?",
+   "options": [
+    "16 рад/с",
+    "2 рад/с",
+    "4 рад/с",
+    "1 рад/с"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Трение покоя создаёт центростремительное ускорение: \\(\\mu mg\\ge m\\omega^2r\\Rightarrow\\omega\\le\\sqrt{\\frac{\\mu g}{r}}=\\sqrt{\\frac{0{,}4\\cdot10}{0{,}25}}=4\\) рад/с."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Кванты света",
+   "text": "Чему равна энергия одного фотона падающего света?",
+   "options": [
+    "\\(1{,}67\\cdot10^{-27}\\) Дж",
+    "\\(5\\cdot10^{-18}\\) Дж",
+    "\\(2{,}5\\cdot10^{-19}\\) Дж",
+    "\\(5\\cdot10^{-19}\\) Дж"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(E=\\frac{hc}{\\lambda}=\\frac{6{,}6\\cdot10^{-34}\\cdot3\\cdot10^8}{3{,}96\\cdot10^{-7}}=5\\cdot10^{-19}\\) Дж.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Фотоэффект",
+   "text": "Чему равна максимальная кинетическая энергия фотоэлектронов?",
+   "options": [
+    "\\(1{,}25\\cdot10^{-19}\\) Дж",
+    "\\(3\\cdot10^{-19}\\) Дж",
+    "\\(2\\cdot10^{-19}\\) Дж",
+    "\\(2\\cdot10^{-18}\\) Дж"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(E_{\\text{к}}=eU_{\\text{з}}=1{,}6\\cdot10^{-19}\\cdot1{,}25=2\\cdot10^{-19}\\) Дж.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Фотоэффект",
+   "text": "Чему равна работа выхода электронов из материала катода?",
+   "options": [
+    "\\(7\\cdot10^{-19}\\) Дж",
+    "\\(2\\cdot10^{-19}\\) Дж",
+    "\\(5\\cdot10^{-19}\\) Дж",
+    "\\(3\\cdot10^{-19}\\) Дж"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(A=h\\nu-eU_{\\text{з}}=5\\cdot10^{-19}-2\\cdot10^{-19}=3\\cdot10^{-19}\\) Дж.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Фотоэффект",
+   "text": "Чему равна красная граница фотоэффекта для материала катода?",
+   "options": [
+    "990 нм",
+    "660 нм",
+    "283 нм",
+    "396 нм"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(\\lambda_{\\text{кр}}=\\frac{hc}{A}=\\frac{1{,}98\\cdot10^{-25}}{3\\cdot10^{-19}}=6{,}6\\cdot10^{-7}\\) м = 660 нм.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Фотоэффект",
+   "text": "Катод осветили светом с длиной волны 264 нм. Какой стала максимальная кинетическая энергия фотоэлектронов?",
+   "options": [
+    "\\(7{,}5\\cdot10^{-19}\\) Дж",
+    "\\(4{,}5\\cdot10^{-19}\\) Дж",
+    "\\(3\\cdot10^{-19}\\) Дж",
+    "\\(2\\cdot10^{-19}\\) Дж"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(E=\\frac{hc}{\\lambda}=\\frac{1{,}98\\cdot10^{-25}}{2{,}64\\cdot10^{-7}}=7{,}5\\cdot10^{-19}\\) Дж; \\(E_{\\text{к}}=E-A=7{,}5\\cdot10^{-19}-3\\cdot10^{-19}=4{,}5\\cdot10^{-19}\\) Дж.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Состав атомного ядра",
+   "text": "Дано ядро железа \\({}^{56}_{26}\\text{Fe}\\). Установите соответствие между характеристикой ядра и её значением.",
+   "items": [
+    "число протонов в ядре",
+    "число нейтронов в ядре"
+   ],
+   "options": [
+    "26",
+    "82",
+    "30",
+    "56"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Число протонов равно зарядовому числу \\(Z=26\\), число нейтронов \\(N=A-Z=56-26=30\\); 56 — число нуклонов.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Электромагнитные колебания",
+   "text": "Установите соответствие между физической величиной и формулой для её вычисления.",
+   "items": [
+    "энергия электрического поля заряженного конденсатора",
+    "энергия магнитного поля катушки с током"
+   ],
+   "options": [
+    "\\(\\frac{LI^2}{2}\\)",
+    "\\(LI\\)",
+    "\\(\\frac{CU^2}{2}\\)",
+    "\\(CU\\)"
+   ],
+   "answer": [
+    2,
+    0
+   ],
+   "explanation": "Энергия конденсатора \\(W=\\frac{CU^2}{2}\\), энергия магнитного поля катушки \\(W=\\frac{LI^2}{2}\\). \\(CU\\) — заряд конденсатора, \\(LI\\) — магнитный поток через катушку.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Единицы физических величин",
+   "text": "Установите соответствие между физической величиной и её единицей в СИ.",
+   "items": [
+    "электрический заряд",
+    "электрическое сопротивление"
+   ],
+   "options": [
+    "А",
+    "В",
+    "Ом",
+    "Кл"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "Заряд \\(q=It\\) измеряется в кулонах (1 Кл = 1 А·с), сопротивление \\(R=\\frac{U}{I}\\) — в омах (1 Ом = 1 В/А). Ампер — единица силы тока, вольт — напряжения.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Сила Лоренца",
+   "text": "Заряженная частица движется по окружности в однородном магнитном поле перпендикулярно линиям индукции. Скорость частицы увеличили в 2 раза. Установите соответствие между физической величиной и её изменением.",
+   "items": [
+    "радиус окружности",
+    "период обращения частицы"
+   ],
+   "options": [
+    "уменьшится в 2 раза",
+    "увеличится в 2 раза",
+    "не изменится",
+    "увеличится в 4 раза"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "\\(qvB=\\frac{mv^2}{r}\\Rightarrow r=\\frac{mv}{qB}\\) — радиус пропорционален скорости. Период \\(T=\\frac{2\\pi r}{v}=\\frac{2\\pi m}{qB}\\) от скорости не зависит.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Динамика движения по окружности",
+   "text": "Тело массой 2 кг равномерно движется по окружности радиусом 0,5 м со скоростью 2 м/с. Установите соответствие между физической величиной и её значением.",
+   "items": [
+    "центростремительное ускорение тела",
+    "равнодействующая сил, действующих на тело"
+   ],
+   "options": [
+    "16 Н",
+    "4 Н",
+    "4 м/с²",
+    "8 м/с²"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "\\(a=\\frac{v^2}{R}=\\frac{2^2}{0{,}5}=8\\) м/с²; по второму закону Ньютона \\(F=ma=2\\cdot8=16\\) Н.",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Кинематика",
+   "text": "Движение двух тел вдоль оси \\(Ox\\) описывается уравнениями \\(x_1=10+2t\\) и \\(x_2=40-4t\\) (в СИ). Выберите все верные утверждения.",
+   "options": [
+    "В начальный момент расстояние между телами 50 м.",
+    "Тела движутся в одном направлении.",
+    "Второе тело движется против направления оси \\(Ox\\).",
+    "Тела встретятся в точке с координатой \\(x=25\\) м.",
+    "Тела встретятся в момент \\(t=5\\) с.",
+    "Скорость одного тела относительно другого по модулю равна 6 м/с."
+   ],
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "explanation": "\\(10+2t=40-4t\\Rightarrow t=5\\) с, \\(x=20\\) м; скорости 2 м/с и \\(-4\\) м/с противоположны, относительная скорость 6 м/с; начальное расстояние 30 м."
+  },
+  {
+   "type": "multi",
+   "topic": "Плавание тел",
+   "text": "Плоская льдина площадью 2 м² и толщиной 30 см плавает в пресной воде. Плотность льда 900 кг/м³, воды 1000 кг/м³. Выберите все верные утверждения.",
+   "options": [
+    "На льдину действует выталкивающая сила 5400 Н.",
+    "Льдина выступает над водой на 3 см.",
+    "Когда льдина полностью растает, уровень воды в водоёме поднимется.",
+    "Льдина удержит человека массой 80 кг так, что лёд не погрузится полностью.",
+    "Масса льдины 540 кг.",
+    "Льдина выступает над водой на 10 см."
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "explanation": "\\(m=\\rho Sd=540\\) кг; \\(F_A=mg=5400\\) Н; над водой выступает 10 % толщины — 3 см. Дополнительный груз не более \\((1000-900)\\cdot0{,}6=60\\) кг \\(<80\\) кг. Растаявший лёд занимает ровно вытесненный им объём."
+  },
+  {
+   "type": "multi",
+   "topic": "Газовые законы",
+   "text": "Из баллона с идеальным газом выпустили половину газа, температура газа в баллоне при этом осталась прежней. Выберите все верные утверждения.",
+   "options": [
+    "Плотность газа в баллоне не изменилась.",
+    "Средняя квадратичная скорость молекул уменьшилась в \\(\\sqrt{2}\\) раз.",
+    "Давление газа в баллоне не изменилось.",
+    "Средняя кинетическая энергия молекул не изменилась.",
+    "Давление газа в баллоне уменьшилось в 2 раза.",
+    "Концентрация молекул газа уменьшилась в 2 раза."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "\\(p=nkT\\): при \\(T=\\mathrm{const}\\) и уменьшении \\(n\\) вдвое давление уменьшается вдвое; плотность тоже вдвое меньше. Средняя энергия и скорость молекул зависят только от \\(T\\)."
+  },
+  {
+   "type": "multi",
+   "topic": "Влажность воздуха",
+   "text": "Парциальное давление водяного пара в комнате 1,4 кПа, а давление насыщенного пара при температуре комнаты 2,33 кПа. Выберите все верные утверждения.",
+   "options": [
+    "Относительная влажность воздуха ≈ 60 %.",
+    "Если воздух нагреть при неизменной массе пара, относительная влажность увеличится.",
+    "Водяной пар в комнате ненасыщенный.",
+    "Влажный термометр психрометра показывает более высокую температуру, чем сухой.",
+    "При достаточном охлаждении воздуха может выпасть роса.",
+    "Относительная влажность воздуха ≈ 166 %."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "\\(\\varphi=\\frac{p}{p_{\\text{н}}}=\\frac{1{,}4}{2{,}33}\\approx0{,}60\\) = 60 %, пар ненасыщенный; при охлаждении \\(p_{\\text{н}}\\) уменьшается и пар может стать насыщенным (точка росы). При нагревании \\(p_{\\text{н}}\\) растёт, \\(\\varphi\\) падает; влажный термометр охлаждается за счёт испарения."
+  },
+  {
+   "type": "multi",
+   "topic": "Электромагнитные колебания и волны",
+   "text": "Входной колебательный контур радиоприёмника состоит из катушки индуктивностью 2 мкГн и конденсатора ёмкостью 50 пФ. Принять \\(\\pi=3{,}14\\), \\(c=3\\cdot10^8\\) м/с. Выберите все верные утверждения.",
+   "options": [
+    "Скорость электромагнитных волн в вакууме зависит от их частоты.",
+    "В контуре энергия электрического поля конденсатора периодически превращается в энергию магнитного поля катушки.",
+    "Если ёмкость конденсатора увеличить в 4 раза, длина принимаемой волны увеличится в 4 раза.",
+    "Период собственных колебаний контура \\(\\approx6{,}28\\cdot10^{-8}\\) с.",
+    "Электромагнитные волны являются продольными.",
+    "Контур настроен на волну длиной ≈ 18,8 м."
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": "\\(T=2\\pi\\sqrt{LC}=6{,}28\\cdot\\sqrt{10^{-16}}=6{,}28\\cdot10^{-8}\\) с; \\(\\lambda=cT\\approx18{,}8\\) м. \\(\\lambda\\sim\\sqrt{C}\\) — при увеличении \\(C\\) в 4 раза \\(\\lambda\\) растёт вдвое. Электромагнитные волны поперечные, в вакууме все они распространяются со скоростью \\(c\\)."
+  }
+ ]
+}

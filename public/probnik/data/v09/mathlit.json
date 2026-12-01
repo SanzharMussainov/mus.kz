@@ -1,0 +1,180 @@
+{
+ "subject": "mathlit",
+ "variant": 9,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Удержания из зарплаты",
+   "text": "В задачах используются упрощённые правила расчёта. Из начисленной зарплаты удерживают:\n• обязательные пенсионные взносы (ОПВ) — 10 % от начисленной суммы;\n• индивидуальный подоходный налог (ИПН) — 10 % от суммы, которая остаётся после вычета из начисленной зарплаты ОПВ и налогового вычета 30 000 ₸.\nРаботник получает на руки начисленную сумму за вычетом ОПВ и ИПН."
+  },
+  {
+   "id": "c2",
+   "title": "Билеты на поезд",
+   "text": "Стоимость билетов на поезд между двумя городами:\n\nПоезд | Тип места | Цена билета | Отправление | Время в пути\n№ 1 | плацкарт | 7 200 ₸ | 19:30 | 18 ч\n№ 1 | купе | 12 600 ₸ | 19:30 | 18 ч\n№ 2 (скоростной) | сидячее | 15 000 ₸ | 07:45 | 12 ч\n\nДети от 5 до 10 лет оплачивают 50 % стоимости билета, дети до 5 лет едут бесплатно без отдельного места."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Налоги",
+   "text": "Начисленная зарплата Данияра — 400 000 ₸. Сколько составит ИПН?",
+   "options": [
+    "36 000 ₸",
+    "40 000 ₸",
+    "33 000 ₸",
+    "37 000 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "ОПВ: 40 000 ₸. Облагаемая сумма 400 000 − 40 000 − 30 000 = 330 000 ₸, ИПН = 33 000 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Налоги",
+   "text": "Сколько тенге Данияр получит на руки при начисленной зарплате 400 000 ₸?",
+   "options": [
+    "320 000 ₸",
+    "324 000 ₸",
+    "327 000 ₸",
+    "330 000 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "400 000 − 40 000 (ОПВ) − 33 000 (ИПН) = 327 000 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Налоги",
+   "text": "Айдана получила на руки 246 000 ₸. Какова её начисленная зарплата?",
+   "options": [
+    "303 704 ₸",
+    "295 200 ₸",
+    "307 500 ₸",
+    "300 000 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Пусть начислено \\(S\\) ₸. На руки: \\(S - 0{,}1S - 0{,}1(0{,}9S - 30\\,000) = 0{,}81S + 3\\,000\\). Из \\(0{,}81S + 3\\,000 = 246\\,000\\) получаем \\(S = 300\\,000\\) ₸."
+  },
+  {
+   "type": "single",
+   "context": "c2",
+   "topic": "Расчёт стоимости",
+   "text": "Двое взрослых, ребёнок 7 лет и ребёнок 3 лет (без отдельного места) едут в купе. Сколько стоят их билеты?",
+   "options": [
+    "31 500 ₸",
+    "37 800 ₸",
+    "50 400 ₸",
+    "44 100 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Взрослые: 2 · 12 600 = 25 200 ₸, ребёнок 7 лет: 6 300 ₸, ребёнок 3 лет — бесплатно. Итого 31 500 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c2",
+   "topic": "Проценты",
+   "text": "Сколько процентов от цены билета в купе составляет цена билета в плацкарт? Ответ округлите до целых.",
+   "options": [
+    "43 %",
+    "57 %",
+    "75 %",
+    "54 %"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "7 200 : 12 600 ≈ 0,571, то есть примерно 57 %."
+  },
+  {
+   "type": "single",
+   "context": "c2",
+   "topic": "Расписание",
+   "text": "Поезд № 1 отправился вечером 10 марта, а скоростной поезд № 2 — утром 11 марта. Какой поезд прибудет раньше и на сколько?",
+   "options": [
+    "№ 2, на 6 ч 15 мин раньше",
+    "№ 1, на 5 ч 45 мин раньше",
+    "№ 1, на 6 ч 15 мин раньше",
+    "№ 2, на 5 ч 45 мин раньше"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Поезд № 1 прибудет 11 марта в 13:30 (19:30 + 18 ч), поезд № 2 — 11 марта в 19:45 (07:45 + 12 ч). Поезд № 1 прибудет на 6 ч 15 мин раньше."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Чтение диаграмм",
+   "text": "240 учеников 11-х классов выбрали профильное направление. На круговой диаграмме показано, какую часть учеников составляет каждое направление. Сколько учеников выбрали направление «Информатика»?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 260\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><path d=\"M215,130 L215,38 A92,92 0 0 1 302.5,158.4 Z\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.3\"/><path d=\"M215,130 L302.5,158.4 A92,92 0 0 1 186.6,217.5 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.3\"/><path d=\"M215,130 L186.6,217.5 A92,92 0 0 1 127.5,158.4 Z\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.3\"/><path d=\"M215,130 L127.5,158.4 A92,92 0 0 1 160.9,55.6 Z\" fill=\"currentColor\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1.3\"/><path d=\"M215,130 L160.9,55.6 A92,92 0 0 1 215,38 Z\" fill=\"currentColor\" fill-opacity=\"0.04\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"284.6\" y1=\"79.5\" x2=\"302.4\" y2=\"66.5\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"302.4\" y1=\"66.5\" x2=\"314.4\" y2=\"66.5\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"317.4\" y=\"55.5\" fill=\"currentColor\" font-size=\"13\">Физика и</text><text x=\"317.4\" y=\"71.5\" fill=\"currentColor\" font-size=\"13\">математика</text><text x=\"317.4\" y=\"87.5\" fill=\"currentColor\" font-size=\"13\">30 %</text><line x1=\"254\" y1=\"206.6\" x2=\"264\" y2=\"226.2\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"264\" y1=\"226.2\" x2=\"276\" y2=\"226.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"279\" y=\"215.2\" fill=\"currentColor\" font-size=\"13\">Химия и</text><text x=\"279\" y=\"231.2\" fill=\"currentColor\" font-size=\"13\">биология</text><text x=\"279\" y=\"247.2\" fill=\"currentColor\" font-size=\"13\">25 %</text><line x1=\"154.2\" y1=\"190.8\" x2=\"138.6\" y2=\"206.4\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"138.6\" y1=\"206.4\" x2=\"126.6\" y2=\"206.4\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"123.6\" y=\"211.4\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">Информатика</text><line x1=\"133.2\" y1=\"103.4\" x2=\"112.3\" y2=\"96.6\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"112.3\" y1=\"96.6\" x2=\"100.3\" y2=\"96.6\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"97.3\" y=\"85.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">История</text><text x=\"97.3\" y=\"101.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">и право</text><text x=\"97.3\" y=\"117.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">20 %</text><line x1=\"188.4\" y1=\"48.2\" x2=\"181.6\" y2=\"27.3\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"181.6\" y1=\"27.3\" x2=\"169.6\" y2=\"27.3\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"166.6\" y=\"24.3\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">География</text><text x=\"166.6\" y=\"40.3\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">10 %</text></g></svg>",
+   "options": [
+    "15",
+    "36",
+    "24",
+    "48"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "На «Информатику» приходится 100 − (30 + 25 + 20 + 10) = 15 % учеников: 240 · 0,15 = 36."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Сложные проценты",
+   "text": "На графике показана рыночная стоимость автомобиля (в млн ₸) в момент покупки (\\(t = 0\\)) и через 1 и 2 года после неё. Каждый год стоимость уменьшается на одно и то же число процентов. Какой будет стоимость автомобиля через 3 года после покупки?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"46\" y1=\"30\" x2=\"46\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"46\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">0</text><line x1=\"146\" y1=\"30\" x2=\"146\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"146\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">1</text><line x1=\"246\" y1=\"30\" x2=\"246\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"246\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">2</text><line x1=\"346\" y1=\"30\" x2=\"346\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"346\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">3</text><line x1=\"46\" y1=\"244\" x2=\"346\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"249\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"46\" y1=\"220.2\" x2=\"346\" y2=\"220.2\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"225.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">1</text><line x1=\"46\" y1=\"196.4\" x2=\"346\" y2=\"196.4\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"201.4\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">2</text><line x1=\"46\" y1=\"172.7\" x2=\"346\" y2=\"172.7\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"177.7\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">3</text><line x1=\"46\" y1=\"148.9\" x2=\"346\" y2=\"148.9\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"153.9\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">4</text><line x1=\"46\" y1=\"125.1\" x2=\"346\" y2=\"125.1\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"130.1\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">5</text><line x1=\"46\" y1=\"101.3\" x2=\"346\" y2=\"101.3\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"106.3\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">6</text><line x1=\"46\" y1=\"77.6\" x2=\"346\" y2=\"77.6\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"82.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">7</text><line x1=\"46\" y1=\"53.8\" x2=\"346\" y2=\"53.8\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"58.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">8</text><line x1=\"46\" y1=\"30\" x2=\"346\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"35\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">9</text><line x1=\"46\" y1=\"244\" x2=\"346\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"46\" y1=\"244\" x2=\"46\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"46,18 42,26 50,26\" fill=\"currentColor\"/><text x=\"54\" y=\"14\" fill=\"currentColor\" font-size=\"13\">Стоимость, млн ₸</text><text x=\"376\" y=\"238\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">t, лет</text><polyline points=\"46,53.8 146,82.3 246,106.6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"53.8\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"146\" cy=\"82.3\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"246\" cy=\"106.6\" r=\"3.2\" fill=\"currentColor\"/><text x=\"62\" y=\"45.8\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">8</text><text x=\"146\" y=\"72.3\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">6,8</text><text x=\"246\" y=\"96.6\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">5,78</text></g></svg>",
+   "options": [
+    "4 913 000 ₸",
+    "4 760 000 ₸",
+    "4 400 000 ₸",
+    "4 624 000 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "За год стоимость уменьшилась с 8 до 6,8 млн ₸, то есть стала 6,8 : 8 = 0,85 от прежней (уменьшение на 15 %); так же и за второй год: 6,8 · 0,85 = 5,78. Через 3 года: 5 780 000 · 0,85 = 4 913 000 ₸."
+  },
+  {
+   "type": "single",
+   "topic": "Вероятность",
+   "text": "В классе 12 мальчиков и 18 девочек. Случайным образом выбирают двух дежурных. Какова вероятность, что оба дежурных — девочки?",
+   "options": [
+    "\\(\\frac{9}{25}\\)",
+    "\\(\\frac{51}{145}\\)",
+    "\\(\\frac{3}{5}\\)",
+    "\\(\\frac{17}{29}\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Первая — девочка с вероятностью \\(\\frac{18}{30}\\), вторая (из оставшихся 29 человек) — \\(\\frac{17}{29}\\). \\(\\frac{18}{30} \\cdot \\frac{17}{29} = \\frac{51}{145}\\)."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Периметр",
+   "text": "Участок, план которого показан на рисунке, нужно обнести забором. Все углы участка прямые, длины двух его сторон указаны на рисунке. Сколько метров забора понадобится?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 270\" width=\"400\"><g font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"70,235 370,235 370,160 295,160 295,110 195,110 195,35 70,35\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"70\" y1=\"247\" x2=\"370\" y2=\"247\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"239\" x2=\"70\" y2=\"252\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"370\" y1=\"239\" x2=\"370\" y2=\"252\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"70,247 77,250 77,244\" fill=\"currentColor\"/><polygon points=\"370,247 363,250 363,244\" fill=\"currentColor\"/><text x=\"220\" y=\"264\" fill=\"currentColor\" text-anchor=\"middle\">60 м</text><line x1=\"58\" y1=\"235\" x2=\"58\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"66\" y1=\"235\" x2=\"53\" y2=\"235\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"66\" y1=\"35\" x2=\"53\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"58,235 55,228 61,228\" fill=\"currentColor\"/><polygon points=\"58,35 55,42 61,42\" fill=\"currentColor\"/><text x=\"52\" y=\"140\" fill=\"currentColor\" text-anchor=\"end\">40 м</text></g></svg>",
+   "options": [
+    "100 м",
+    "170 м",
+    "2 400 м",
+    "200 м"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Горизонтальные ступеньки вместе равны нижней стороне 60 м, а вертикальные — левой стороне 40 м. Поэтому периметр такой же, как у прямоугольника 60 м × 40 м: 2 · (60 + 40) = 200 м."
+  }
+ ]
+}

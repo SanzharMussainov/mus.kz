@@ -1,0 +1,178 @@
+{
+ "subject": "mathlit",
+ "variant": 2,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Коммунальные платежи",
+   "text": "Семья Ахметовых оплачивает коммунальные услуги по счётчикам. Показания счётчиков в октябре и тарифы:\n\nУслуга | На 1 октября | На 31 октября | Тариф\nЭлектроэнергия | 12 480 кВт·ч | 12 735 кВт·ч | 25 ₸ за 1 кВт·ч\nХолодная вода | 341 м³ | 352 м³ | 120 ₸ за 1 м³\nГорячая вода | 198 м³ | 204 м³ | 450 ₸ за 1 м³\nГаз | 1 520 м³ | 1 568 м³ | 30 ₸ за 1 м³\n\nКроме того, за вывоз мусора начисляется фиксированная плата 600 ₸ в месяц."
+  },
+  {
+   "id": "c2",
+   "title": "Посещаемость бассейна",
+   "text": "На диаграмме показано число посетителей бассейна за каждый день одной недели.\n\nБилет в будние дни (пн–пт) стоит 1 500 ₸, в выходные (сб, вс) — 2 000 ₸.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 270\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"44\" y1=\"240\" x2=\"48\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"245\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"48\" y1=\"205.7\" x2=\"428\" y2=\"205.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"205.7\" x2=\"48\" y2=\"205.7\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"210.7\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">40</text><line x1=\"48\" y1=\"171.3\" x2=\"428\" y2=\"171.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"171.3\" x2=\"48\" y2=\"171.3\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"176.3\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">80</text><line x1=\"48\" y1=\"137\" x2=\"428\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"137\" x2=\"48\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"142\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">120</text><line x1=\"48\" y1=\"102.7\" x2=\"428\" y2=\"102.7\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"102.7\" x2=\"48\" y2=\"102.7\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"107.7\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">160</text><line x1=\"48\" y1=\"68.3\" x2=\"428\" y2=\"68.3\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"68.3\" x2=\"48\" y2=\"68.3\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"73.3\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">200</text><line x1=\"48\" y1=\"34\" x2=\"428\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"34\" x2=\"48\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"39\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">240</text><line x1=\"48\" y1=\"240\" x2=\"428\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"240\" x2=\"48\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"8\" y=\"16\" fill=\"currentColor\" font-size=\"13\">Число посетителей</text><rect x=\"58.9\" y=\"137\" width=\"32.6\" height=\"103\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"75.1\" y=\"132\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">120</text><text x=\"75.1\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Пн</text><rect x=\"113.1\" y=\"157.6\" width=\"32.6\" height=\"82.4\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"129.4\" y=\"152.6\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">96</text><text x=\"129.4\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Вт</text><rect x=\"167.4\" y=\"119.8\" width=\"32.6\" height=\"120.2\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"183.7\" y=\"114.8\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">140</text><text x=\"183.7\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Ср</text><rect x=\"221.7\" y=\"145.6\" width=\"32.6\" height=\"94.4\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"238\" y=\"140.6\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">110</text><text x=\"238\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Чт</text><rect x=\"276\" y=\"111.2\" width=\"32.6\" height=\"128.8\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"292.3\" y=\"106.2\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">150</text><text x=\"292.3\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Пт</text><rect x=\"330.3\" y=\"59.8\" width=\"32.6\" height=\"180.2\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"346.6\" y=\"54.8\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">210</text><text x=\"346.6\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Сб</text><rect x=\"384.6\" y=\"83.8\" width=\"32.6\" height=\"156.2\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"400.9\" y=\"78.8\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">182</text><text x=\"400.9\" y=\"257\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Вс</text></g></svg>"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Коммунальные платежи",
+   "text": "Сколько тенге начислено семье за электроэнергию в октябре?",
+   "options": [
+    "6 125 ₸",
+    "7 650 ₸",
+    "5 100 ₸",
+    "6 375 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Расход 12 735 − 12 480 = 255 кВт·ч, плата 255 · 25 = 6 375 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Коммунальные платежи",
+   "text": "Какова общая сумма к оплате за октябрь (все услуги и вывоз мусора)?",
+   "options": [
+    "11 835 ₸",
+    "10 455 ₸",
+    "12 435 ₸",
+    "14 085 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Электроэнергия 6 375 ₸, холодная вода 11 · 120 = 1 320 ₸, горячая вода 6 · 450 = 2 700 ₸, газ 48 · 30 = 1 440 ₸, мусор 600 ₸. Итого 12 435 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Проценты",
+   "text": "С 1 ноября тариф на электроэнергию повышается на 12 %. Сколько тенге семья заплатит за электроэнергию в ноябре, если расход будет таким же, как в октябре?",
+   "options": [
+    "6 387 ₸",
+    "7 650 ₸",
+    "7 140 ₸",
+    "765 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Новый тариф 25 · 1,12 = 28 ₸ за 1 кВт·ч, плата 255 · 28 = 7 140 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Проценты",
+   "text": "На сколько процентов посетителей в субботу было больше, чем в понедельник?",
+   "options": [
+    "на 90 %",
+    "на 75 %",
+    "на 43 %",
+    "на 175 %"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Разница 210 − 120 = 90 человек, что составляет \\(\\frac{90}{120} = 0{,}75\\), то есть 75 % от числа посетителей в понедельник."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Статистика",
+   "text": "Найдите среднее число посетителей бассейна в день за эту неделю.",
+   "options": [
+    "144",
+    "140",
+    "150",
+    "168"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Всего за неделю 120 + 96 + 140 + 110 + 150 + 210 + 182 = 1 008 посетителей, 1 008 : 7 = 144."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Чтение диаграмм",
+   "text": "Какую выручку от продажи билетов получил бассейн за эту неделю?",
+   "options": [
+    "1 512 000 ₸",
+    "2 016 000 ₸",
+    "1 783 000 ₸",
+    "1 708 000 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Будни: 616 · 1 500 = 924 000 ₸, выходные: 392 · 2 000 = 784 000 ₸, всего 1 708 000 ₸."
+  },
+  {
+   "type": "single",
+   "topic": "Масштаб",
+   "text": "На карте масштаба 1 : 250 000 расстояние между двумя сёлами равно 6,4 см. Каково расстояние между сёлами на местности?",
+   "options": [
+    "1,6 км",
+    "160 км",
+    "64 км",
+    "16 км"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "1 см на карте соответствует 250 000 см = 2,5 км, поэтому 6,4 · 2,5 = 16 км."
+  },
+  {
+   "type": "single",
+   "topic": "Наценки и скидки",
+   "text": "Магазин закупил товар по 8 000 ₸ за штуку, сделал наценку 40 %, а на распродаже снизил новую цену на 25 %. Какую прибыль получает магазин с одной единицы товара, проданной на распродаже?",
+   "options": [
+    "1 200 ₸",
+    "400 ₸",
+    "3 200 ₸",
+    "2 800 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Цена с наценкой 8 000 · 1,4 = 11 200 ₸, после скидки 11 200 · 0,75 = 8 400 ₸. Прибыль 8 400 − 8 000 = 400 ₸."
+  },
+  {
+   "type": "single",
+   "topic": "Вероятность",
+   "text": "В коробке 5 красных, 7 синих и 8 зелёных ручек. Из коробки наугад берут одну ручку. Какова вероятность, что она не синяя?",
+   "options": [
+    "0,65",
+    "0,35",
+    "0,7",
+    "0,25"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Не синих ручек 5 + 8 = 13 из 20, вероятность \\(\\frac{13}{20} = 0{,}65\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Логические задачи",
+   "text": "Электронные часы показывают время от 00:00 до 23:59. Сколько раз за сутки на табло все четыре цифры одинаковые?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Подходят только 00:00, 11:11 и 22:22 — 33:33 и далее не бывает. Всего 3 раза."
+  }
+ ]
+}

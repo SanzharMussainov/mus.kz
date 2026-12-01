@@ -1,0 +1,686 @@
+{
+ "subject": "informatics",
+ "variant": 9,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Проверка надёжности пароля",
+   "text": "Ученик написал на Python функцию check(p), которая оценивает надёжность пароля p по трём признакам: длина не меньше 8 символов, наличие цифр и наличие заглавных букв. За каждый выполненный признак начисляется 1 балл. Текст программы приведён в заданиях 26–30. Метод isdigit() возвращает True для цифры, isupper() — для заглавной буквы."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Устройство компьютера",
+   "text": "Как называется основная плата компьютера, к которой подключаются процессор, оперативная память и другие устройства?",
+   "options": [
+    "Видеокарта",
+    "Материнская плата",
+    "Сетевая карта",
+    "Звуковая карта"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Материнская (системная) плата объединяет все узлы компьютера: на ней размещаются разъёмы для процессора, памяти и плат расширения."
+  },
+  {
+   "type": "single",
+   "topic": "Передача информации",
+   "text": "Файл размером 6 Мбайт передаётся по каналу связи со скоростью \\(2^{19}\\) бит/с. Сколько секунд займёт передача?",
+   "options": [
+    "12",
+    "48",
+    "96",
+    "3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "6 Мбайт = \\(6 \\cdot 2^{23}\\) бит. Время \\(t = \\frac{6 \\cdot 2^{23}}{2^{19}} = 6 \\cdot 2^4 = 96\\) с."
+  },
+  {
+   "type": "single",
+   "topic": "Алгоритмы на графах: кратчайший путь",
+   "text": "На схеме изображены дороги между пунктами A, B, C, D, E, F и их протяжённость в километрах. Турист должен пройти из A в F, обязательно побывав в пункте E. Какова наименьшая длина такого маршрута?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 320\" width=\"430\"><line x1=\"51.1\" y1=\"149.9\" x2=\"148.9\" y2=\"60.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"107.4\" y=\"118.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text><line x1=\"51.1\" y1=\"170.1\" x2=\"148.9\" y2=\"259.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"92.6\" y=\"228.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"160\" y1=\"65\" x2=\"160\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"171\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"170.6\" y1=\"60.6\" x2=\"259.4\" y2=\"149.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.2\" y=\"117.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"170.6\" y1=\"259.4\" x2=\"259.4\" y2=\"170.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"222.8\" y=\"227.8\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">6</text><line x1=\"175\" y1=\"50\" x2=\"375\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"275\" y=\"66\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">9</text><line x1=\"281.1\" y1=\"149.9\" x2=\"378.9\" y2=\"60.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"337.4\" y=\"118.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"281.1\" y1=\"170.1\" x2=\"378.9\" y2=\"259.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"322.6\" y=\"228.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text><line x1=\"175\" y1=\"270\" x2=\"375\" y2=\"270\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"275\" y=\"264\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">12</text><line x1=\"390\" y1=\"65\" x2=\"390\" y2=\"255\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"379\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4</text><circle cx=\"40\" cy=\"160\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"160\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">A</text><circle cx=\"160\" cy=\"50\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"55\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">B</text><circle cx=\"160\" cy=\"270\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"160\" cy=\"270\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"160\" y=\"275\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">C</text><circle cx=\"270\" cy=\"160\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"270\" cy=\"160\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"270\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">D</text><circle cx=\"390\" cy=\"50\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"390\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"390\" y=\"55\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">E</text><circle cx=\"390\" cy=\"270\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"390\" cy=\"270\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"390\" y=\"275\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">F</text></svg>",
+   "options": [
+    "16",
+    "15",
+    "13",
+    "14"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Кратчайший путь из A в E: A → C → B → D → E = 3 + 1 + 4 + 3 = 11 км, затем E → F = 4 км; всего 15 км. Без захода в E можно было бы пройти за 13 км (A → C → B → D → F).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Переведите число \\(\\mathrm{2F}_{16}\\) в десятичную систему счисления.",
+   "options": [
+    "47",
+    "37",
+    "45",
+    "217"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(\\mathrm{2F}_{16} = 2 \\cdot 16 + 15 = 47\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Запишите число \\(100_{10}\\) в восьмеричной системе счисления.",
+   "options": [
+    "\\(144_8\\)",
+    "\\(64_8\\)",
+    "\\(124_8\\)",
+    "\\(1100100_8\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "100 = 1 · 64 + 4 · 8 + 4, поэтому \\(100_{10} = 144_8\\)."
+  },
+  {
+   "type": "single",
+   "topic": "HTML",
+   "text": "Какой тег HTML задаёт строку таблицы?",
+   "options": [
+    "<td>",
+    "<th>",
+    "<table>",
+    "<tr>"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "<tr> (table row) — строка таблицы; <td> — обычная ячейка, <th> — ячейка-заголовок, <table> — сама таблица."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: протоколы",
+   "text": "Какой протокол обеспечивает адресацию компьютеров и доставку (маршрутизацию) пакетов данных в Интернете?",
+   "options": [
+    "HTTP",
+    "FTP",
+    "IP",
+    "SMTP"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "IP (Internet Protocol) отвечает за адресацию узлов и передачу пакетов между сетями; остальные протоколы работают на прикладном уровне."
+  },
+  {
+   "type": "single",
+   "topic": "Информационная безопасность",
+   "text": "Какой из паролей наиболее надёжный?",
+   "options": [
+    "12345678",
+    "Aigerim2008",
+    "password",
+    "kT7#qL9!mZ2v"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Надёжный пароль длинный и содержит буквы разного регистра, цифры и специальные символы, не содержит слов, имён и дат."
+  },
+  {
+   "type": "single",
+   "topic": "Логические высказывания",
+   "text": "Для какого числа X ЛОЖНО высказывание (X > 2) → (X > 5)?",
+   "options": [
+    "1",
+    "6",
+    "9",
+    "4"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Импликация ложна, только если посылка истинна, а следствие ложно: X > 2 и X ≤ 5. Из предложенных чисел подходит 4."
+  },
+  {
+   "type": "single",
+   "topic": "Python: арифметика",
+   "text": "Что выведет команда Python с двумя видами деления?",
+   "code": "print(10 / 4 + 10 // 4)",
+   "options": [
+    "4",
+    "5",
+    "4.5",
+    "4.0"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "10 / 4 = 2.5 (вещественное деление), 10 // 4 = 2 (целочисленное). 2.5 + 2 = 4.5."
+  },
+  {
+   "type": "single",
+   "topic": "Python: строки",
+   "text": "Что выведет программа со срезом s[::2]?",
+   "code": "s = \"абвгдеж\"\nprint(s[::2])",
+   "options": [
+    "бге",
+    "абвг",
+    "авдж",
+    "жедгвба"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Срез с шагом 2 берёт символы с индексами 0, 2, 4, 6: «а», «в», «д», «ж»."
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование изображения",
+   "text": "Изображение размером 640 × 480 пикселей закодировано так, что на каждый пиксель приходится 12 бит. Каков объём изображения без сжатия?",
+   "options": [
+    "3600 Кбайт",
+    "450 Кбайт",
+    "300 Кбайт",
+    "900 Кбайт"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "640 · 480 · 12 бит = 3 686 400 бит = 460 800 байт = 450 Кбайт."
+  },
+  {
+   "type": "single",
+   "topic": "Python: условия",
+   "text": "Что выведет программа, сравнивающая три числа?",
+   "code": "a, b, c = 4, 9, 6\nm = a\nif b > m:\n    m = b\nif c > m:\n    m = c\nprint(m)",
+   "options": [
+    "9",
+    "4",
+    "6",
+    "19"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Программа находит наибольшее из трёх чисел: m становится 9, а 6 < 9, поэтому выводится 9."
+  },
+  {
+   "type": "single",
+   "topic": "Электронные таблицы",
+   "text": "Сколько ячеек входит в диапазон B2:D5?",
+   "options": [
+    "4",
+    "7",
+    "9",
+    "12"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Диапазон охватывает столбцы B, C, D (3 столбца) и строки 2–5 (4 строки): 3 · 4 = 12 ячеек."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: URL",
+   "text": "Доступ к файлу index.htm на сервере bilim.kz осуществляется по протоколу http. Фрагменты адреса обозначены буквами:\nА) .kz  Б) http  В) /  Г) ://  Д) index.htm  Е) bilim\nВ какой последовательности нужно записать буквы, чтобы получить адрес файла?",
+   "options": [
+    "БГЕВАД",
+    "ЕАБГВД",
+    "БГЕАВД",
+    "БГАВЕД"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Адрес строится как протокол://сервер/файл: http + :// + bilim + .kz + / + index.htm."
+  },
+  {
+   "type": "single",
+   "topic": "Файловая система: маски файлов",
+   "text": "На рисунке показана структура каталогов на диске C:. Сколько файлов в каталоге Проекты и во всех вложенных в него каталогах удовлетворяют маске «*a?.txt»? (Символ «*» обозначает любую последовательность символов, в том числе пустую, символ «?» — ровно один любой символ.)",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 358\" width=\"240\"><polygon points=\"16,16 21,16 23,18 31,18 31,28 16,28\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"37\" y=\"27\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">C:\\</text><line x1=\"23\" y1=\"29\" x2=\"23\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"23\" y1=\"46\" x2=\"40\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"42,40 47,40 49,42 57,42 57,52 42,52\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"63\" y=\"51\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">Проекты</text><line x1=\"49\" y1=\"53\" x2=\"49\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"49\" y1=\"70\" x2=\"66\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"68,64 73,64 75,66 83,66 83,76 68,76\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"89\" y=\"75\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">Сайт</text><line x1=\"75\" y1=\"77\" x2=\"75\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"94\" x2=\"92\" y2=\"94\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"96,87 103,87 107,91 107,101 96,101\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"99\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">index.html</text><line x1=\"75\" y1=\"77\" x2=\"75\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"118\" x2=\"92\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"96,111 103,111 107,115 107,125 96,125\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"123\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">data1.txt</text><line x1=\"75\" y1=\"77\" x2=\"75\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"142\" x2=\"92\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"96,135 103,135 107,139 107,149 96,149\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"147\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">plan.txt</text><line x1=\"49\" y1=\"53\" x2=\"49\" y2=\"166\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"49\" y1=\"166\" x2=\"66\" y2=\"166\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"68,160 73,160 75,162 83,162 83,172 68,172\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"89\" y=\"171\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">Игра</text><line x1=\"75\" y1=\"173\" x2=\"75\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"190\" x2=\"92\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"96,183 103,183 107,187 107,197 96,197\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"195\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">game.py</text><line x1=\"75\" y1=\"173\" x2=\"75\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"214\" x2=\"92\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"96,207 103,207 107,211 107,221 96,221\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"219\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">save.txt</text><line x1=\"75\" y1=\"173\" x2=\"75\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"238\" x2=\"92\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"96,231 103,231 107,235 107,245 96,245\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"115\" y=\"243\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">map2.txt</text><line x1=\"23\" y1=\"29\" x2=\"23\" y2=\"262\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"23\" y1=\"262\" x2=\"40\" y2=\"262\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"42,256 47,256 49,258 57,258 57,268 42,268\" fill=\"currentColor\" fill-opacity=\"0.18\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"63\" y=\"267\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">Документы</text><line x1=\"49\" y1=\"269\" x2=\"49\" y2=\"286\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"49\" y1=\"286\" x2=\"66\" y2=\"286\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"70,279 77,279 81,283 81,293 70,293\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"89\" y=\"291\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">data.txt</text><line x1=\"49\" y1=\"269\" x2=\"49\" y2=\"310\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"49\" y1=\"310\" x2=\"66\" y2=\"310\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"70,303 77,303 81,307 81,317 70,317\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"89\" y=\"315\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">tema7.txt</text><line x1=\"49\" y1=\"269\" x2=\"49\" y2=\"334\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"49\" y1=\"334\" x2=\"66\" y2=\"334\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"70,327 77,327 81,331 81,341 70,341\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-linejoin=\"round\"/><text x=\"89\" y=\"339\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">dan.txt</text></svg>",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Имя файла должно оканчиваться на «a», за которой стоит ровно один символ, и иметь расширение .txt. В каталоге Проекты подходят data1.txt и plan.txt; save.txt и map2.txt не подходят. Файлы tema7.txt и dan.txt тоже подходят, но они находятся в каталоге Документы.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Алгоритмы: блок-схема",
+   "text": "Дана блок-схема алгоритма (mod — остаток от деления, div — целая часть от деления). Какое число будет выведено в результате его выполнения?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 356\" width=\"440\"><rect x=\"95\" y=\"5\" width=\"110\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"25\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Начало</text><polyline points=\"150,35 150,53\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,53 153.6,45 146.4,45\" fill=\"currentColor\"/><rect x=\"95\" y=\"53\" width=\"110\" height=\"50\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"74\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">n := 2026</text><text x=\"150\" y=\"92\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">k := 0</text><polyline points=\"150,103 150,116\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,116 153.6,108 146.4,108\" fill=\"currentColor\"/><polygon points=\"150,116 205,144 150,172 95,144\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"149\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">n &gt; 0</text><text x=\"164\" y=\"186\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">да</text><polyline points=\"150,172 150,196\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,196 153.6,188 146.4,188\" fill=\"currentColor\"/><polygon points=\"150,196 225,224 150,252 75,224\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"150\" y=\"229\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">n mod 2 = 1</text><text x=\"242\" y=\"216\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">да</text><polyline points=\"225,224 285,224 285,254\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"285,254 288.6,246 281.4,246\" fill=\"currentColor\"/><rect x=\"235\" y=\"254\" width=\"100\" height=\"28\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"285\" y=\"273\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">k := k + 1</text><polyline points=\"285,282 285,296 150,296\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,296 158,299.6 158,292.4\" fill=\"currentColor\"/><text x=\"158\" y=\"272\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">нет</text><polyline points=\"150,252 150,306\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,306 153.6,298 146.4,298\" fill=\"currentColor\"/><rect x=\"90\" y=\"306\" width=\"120\" height=\"28\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"325\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">n := n div 2</text><polyline points=\"150,334 150,346 14,346 14,110 150,110\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"150,110 142,106.4 142,113.6\" fill=\"currentColor\"/><polyline points=\"205,144 385,144 385,194\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"385,194 388.6,186 381.4,186\" fill=\"currentColor\"/><text x=\"222\" y=\"136\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">нет</text><polygon points=\"350,194 440,194 420,226 330,226\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"385\" y=\"215\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">вывод k</text><polyline points=\"385,226 385,252\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"385,252 388.6,244 381.4,244\" fill=\"currentColor\"/><rect x=\"340\" y=\"252\" width=\"90\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"385\" y=\"272\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Конец</text></svg>",
+   "options": [
+    "7",
+    "11",
+    "8",
+    "3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Алгоритм выписывает двоичные цифры числа n (остатки от деления на 2) и считает единицы. \\(2026 = 11111101010_2\\) — в записи 8 единиц.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование звука",
+   "text": "Звук записан в режиме моно с частотой дискретизации 8 кГц и глубиной кодирования 8 бит. Сколько байт займёт запись длительностью 1 минута без сжатия?",
+   "options": [
+    "60 000",
+    "480 000",
+    "3 840 000",
+    "960 000"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "8000 отсчётов в секунду по 1 байту, 60 секунд: 8000 · 1 · 60 = 480 000 байт."
+  },
+  {
+   "type": "single",
+   "topic": "Python: цикл while и break",
+   "text": "Что выведет программа с бесконечным циклом и оператором break?",
+   "code": "s = 0\nk = 0\nwhile True:\n    k += 1\n    s += k\n    if s > 20:\n        break\nprint(k, s)",
+   "options": [
+    "5 15",
+    "6 15",
+    "7 28",
+    "6 21"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "s принимает значения 1, 3, 6, 10, 15, 21. Когда k = 6, s = 21 > 20 и цикл прерывается."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: маска",
+   "text": "Маска подсети 255.255.255.192. Сколько IP-адресов в такой подсети можно назначить узлам (адрес сети и широковещательный адрес не используются)?",
+   "options": [
+    "62",
+    "64",
+    "192",
+    "63"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(192 = 11000000_2\\), под номер узла остаётся 6 бит: \\(2^6 = 64\\) адреса, из них 2 служебных. 64 − 2 = 62."
+  },
+  {
+   "type": "single",
+   "topic": "Python: списки",
+   "text": "Что выведет программа, изменяющая элементы списка в цикле?",
+   "code": "a = [1, 2, 3, 4, 5, 6]\nfor i in range(1, len(a)):\n    a[i] = a[i] + a[i - 1]\nprint(a[4])",
+   "options": [
+    "9",
+    "5",
+    "10",
+    "15"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Каждый элемент заменяется суммой себя и уже изменённого предыдущего: [1, 3, 6, 10, 15, 21]. a[4] = 15."
+  },
+  {
+   "type": "single",
+   "topic": "Python: функции",
+   "text": "Что выведет программа с функцией, возвращающей два значения?",
+   "code": "def calc(a, b):\n    return a * b, a + b\n\nx, y = calc(3, 7)\nprint(x - y)",
+   "options": [
+    "10",
+    "11",
+    "31",
+    "-11"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "calc(3, 7) возвращает пару (21, 10): x = 21, y = 10. 21 − 10 = 11."
+  },
+  {
+   "type": "single",
+   "topic": "Логика: число решений",
+   "text": "Сколько существует наборов значений логических переменных x, y, z, w, при которых выражение \\((x \\lor y) \\to (z \\land \\lnot w)\\) истинно?",
+   "options": [
+    "4",
+    "7",
+    "9",
+    "3"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Если \\(x \\lor y = 0\\) (1 набор x, y), импликация истинна при любых z, w — 4 набора. Если \\(x \\lor y = 1\\) (3 набора), нужно z = 1, w = 0 — ещё 3 набора. Всего 7."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "В системе счисления с некоторым основанием число \\(23_{10}\\) записывается как 25. Каково основание этой системы?",
+   "options": [
+    "8",
+    "7",
+    "11",
+    "9"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "2 · b + 5 = 23, откуда b = 9."
+  },
+  {
+   "type": "single",
+   "topic": "Python: строки и списки",
+   "text": "Что выведет программа, работающая со списком слов?",
+   "code": "s = \"один два три четыре\"\nw = s.split()\nr = \"\"\nfor x in w:\n    r += x[-1]\nprint(r.upper())",
+   "options": [
+    "НАИЕ",
+    "ОДТЧ",
+    "ДВРЕ",
+    "ЕИАН"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "split() делит строку на слова. Из каждого слова берётся последняя буква: н, а, и, е. upper() переводит результат в верхний регистр."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: трассировка",
+   "text": "Что выведет программа?",
+   "code": "def check(p):\n    digits = 0\n    upper = 0\n    for ch in p:\n        if ch.isdigit():\n            digits += 1\n        elif ch.isupper():\n            upper += 1\n    score = 0\n    if len(p) >= 8:\n        score += 1\n    if digits > 0:\n        score += 1\n    if upper > 0:\n        score += 1\n    return score\n\nprint(check(\"Astana2026\"))",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "«Astana2026»: длина 10 ≥ 8, есть цифры, есть заглавная буква A — все три признака, результат 3."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: функции",
+   "text": "Какое значение вернёт вызов check(\"qwerty\")?",
+   "code": "def check(p):\n    digits = 0\n    upper = 0\n    for ch in p:\n        if ch.isdigit():\n            digits += 1\n        elif ch.isupper():\n            upper += 1\n    score = 0\n    if len(p) >= 8:\n        score += 1\n    if digits > 0:\n        score += 1\n    if upper > 0:\n        score += 1\n    return score",
+   "options": [
+    "1",
+    "6",
+    "0",
+    "3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Длина 6 < 8, цифр нет, заглавных букв нет — ни один признак не выполнен, результат 0."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: трассировка",
+   "text": "Чему будет равно значение переменной digits перед командой return при вызове check(\"A1b2C3\")?",
+   "code": "def check(p):\n    digits = 0\n    upper = 0\n    for ch in p:\n        if ch.isdigit():\n            digits += 1\n        elif ch.isupper():\n            upper += 1\n    score = 0\n    if len(p) >= 8:\n        score += 1\n    if digits > 0:\n        score += 1\n    if upper > 0:\n        score += 1\n    return score",
+   "options": [
+    "2",
+    "6",
+    "3",
+    "4"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В строке «A1b2C3» три цифры: 1, 2, 3. Буквы A и C увеличивают upper, а «b» не учитывается."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: функции",
+   "text": "При каком аргументе функция check вернёт значение 2?",
+   "code": "def check(p):\n    digits = 0\n    upper = 0\n    for ch in p:\n        if ch.isdigit():\n            digits += 1\n        elif ch.isupper():\n            upper += 1\n    score = 0\n    if len(p) >= 8:\n        score += 1\n    if digits > 0:\n        score += 1\n    if upper > 0:\n        score += 1\n    return score",
+   "options": [
+    "\"parol123\"",
+    "\"Parol\"",
+    "\"qwertyui\"",
+    "\"Kz2026KZ\""
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "«parol123»: длина 8 и есть цифры, но нет заглавных — 2 балла. «Parol» и «qwertyui» дают по 1 баллу, «Kz2026KZ» — 3."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: функции",
+   "text": "Что выведет команда print(check(\"ALMATY\") + check(\"almaty2025\"))?",
+   "code": "def check(p):\n    digits = 0\n    upper = 0\n    for ch in p:\n        if ch.isdigit():\n            digits += 1\n        elif ch.isupper():\n            upper += 1\n    score = 0\n    if len(p) >= 8:\n        score += 1\n    if digits > 0:\n        score += 1\n    if upper > 0:\n        score += 1\n    return score",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "check(\"ALMATY\") = 1 (только заглавные буквы, длина 6). check(\"almaty2025\") = 2 (длина 10 и цифры). 1 + 2 = 3."
+  },
+  {
+   "type": "match",
+   "topic": "Единицы измерения информации",
+   "text": "Установите соответствие между величинами, равными друг другу.",
+   "items": [
+    "\\(2^{23}\\) бит",
+    "\\(2^{20}\\) Кбайт"
+   ],
+   "options": [
+    "8 Мбайт",
+    "1 Мбайт",
+    "1 Гбайт",
+    "1 Тбайт"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "\\(2^{23}\\) бит = \\(2^{20}\\) байт = 1 Мбайт, так как 1 байт = \\(2^3\\) бит. \\(2^{20}\\) Кбайт = \\(2^{10}\\) Мбайт = 1 Гбайт.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Устройство компьютера",
+   "text": "Установите соответствие между устройством и его типом.",
+   "items": [
+    "Микрофон",
+    "Плоттер"
+   ],
+   "options": [
+    "устройство вывода",
+    "устройство обработки информации",
+    "устройство долговременного хранения информации",
+    "устройство ввода"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Микрофон преобразует звук в сигнал и передаёт его в компьютер — это устройство ввода. Плоттер выводит чертежи и схемы на бумагу — это устройство вывода.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Python: строки",
+   "text": "Установите соответствие между выражением Python и его значением.",
+   "items": [
+    "len(\"a,b,c\".split(\",\"))",
+    "\"python\"[-2:]"
+   ],
+   "options": [
+    "3",
+    "5",
+    "py",
+    "on"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "split(\",\") делит строку по запятым на список ['a', 'b', 'c'] из 3 элементов. Срез [-2:] берёт два последних символа строки: \"on\".",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Компьютерные сети: маска",
+   "text": "Установите соответствие между IP-адресом узла с маской сети и адресом сети.",
+   "items": [
+    "IP-адрес 10.8.37.130, маска 255.255.255.128",
+    "IP-адрес 10.8.37.130, маска 255.255.255.0"
+   ],
+   "options": [
+    "10.8.0.0",
+    "10.8.37.0",
+    "10.8.37.128",
+    "10.8.37.255"
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Адрес сети — поразрядная конъюнкция адреса и маски. \\(130 = 10000010_2\\), \\(128 = 10000000_2\\), их конъюнкция 128: сеть 10.8.37.128. При маске 255.255.255.0 последний байт обнуляется: 10.8.37.0.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Современные IT: 3D-моделирование",
+   "text": "Установите соответствие между операцией трёхмерного моделирования и её описанием.",
+   "items": [
+    "Экструзия (выдавливание)",
+    "Текстурирование"
+   ],
+   "options": [
+    "вытягивание плоского контура или грани в объёмную фигуру",
+    "наложение изображения на поверхность модели, чтобы придать ей реалистичный вид",
+    "вращение плоского профиля вокруг оси для получения тела вращения",
+    "получение итогового изображения сцены с учётом освещения"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Экструзия превращает плоскую фигуру в объёмную, «выдавливая» её на заданную высоту. Текстурирование — наложение изображения (текстуры) на поверхность. Вращение профиля создаёт тело вращения, а получение изображения сцены — это рендеринг.",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Системы счисления",
+   "text": "Укажите все числа, в двоичной записи которых ровно три единицы.",
+   "options": [
+    "\\(24_8\\)",
+    "\\(\\mathrm{F}_{16}\\)",
+    "\\(32_{10}\\)",
+    "\\(34_8\\)",
+    "\\(13_{10}\\)",
+    "\\(\\mathrm{B}_{16}\\)"
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "\\(\\mathrm{B}_{16} = 1011_2\\), \\(34_8 = 11100_2\\), \\(13 = 1101_2\\) — по три единицы. \\(24_8 = 10100_2\\) (две), \\(\\mathrm{F}_{16} = 1111_2\\) (четыре), \\(32 = 100000_2\\) (одна)."
+  },
+  {
+   "type": "multi",
+   "topic": "Логические выражения",
+   "text": "Укажите все выражения, которые истинны при A = 1, B = 0, C = 0.",
+   "options": [
+    "\\(\\lnot A \\lor B\\)",
+    "\\(A \\to (B \\lor C)\\)",
+    "\\((A \\lor B) \\land (B \\lor C)\\)",
+    "\\(\\lnot (B \\lor C)\\)",
+    "\\(A \\land \\lnot B\\)",
+    "\\((A \\equiv B) \\lor \\lnot C\\)"
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "\\(A \\land \\lnot B = 1 \\land 1 = 1\\); \\(\\lnot C = 1\\), поэтому дизъюнкция истинна; \\(B \\lor C = 0\\), его отрицание 1. \\(A \\to (B \\lor C) = 1 \\to 0 = 0\\), \\(\\lnot A \\lor B = 0\\), \\(B \\lor C = 0\\) обнуляет конъюнкцию."
+  },
+  {
+   "type": "multi",
+   "topic": "Базы данных: SQL",
+   "text": "Таблица Товары содержит поля Название, Категория, Цена, Остаток:\nНоутбук | Техника | 350000 | 4\nМышь | Техника | 5000 | 30\nТетрадь | Канцтовары | 300 | 200\nРюкзак | Аксессуары | 15000 | 12\nМонитор | Техника | 90000 | 0\nРучка | Канцтовары | 150 | 500\nУкажите все запросы, результат которых содержит запись о товаре «Ноутбук».",
+   "options": [
+    "SELECT * FROM Товары WHERE Категория <> 'Техника'",
+    "SELECT * FROM Товары WHERE Остаток < 10",
+    "SELECT * FROM Товары WHERE Категория = 'Техника' AND Остаток > 0",
+    "SELECT * FROM Товары WHERE Цена > 100000",
+    "SELECT * FROM Товары WHERE Остаток = 0",
+    "SELECT * FROM Товары WHERE Цена < 100000"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": "Ноутбук: категория «Техника», цена 350 000 > 100 000, остаток 4 (больше 0 и меньше 10). Под остальные условия (цена < 100 000, категория не «Техника», остаток 0) он не подходит."
+  },
+  {
+   "type": "multi",
+   "topic": "Информационная безопасность",
+   "text": "Укажите все верные утверждения о защите информации.",
+   "options": [
+    "Вложения в письмах от незнакомых отправителей безопасно открывать сразу",
+    "Антивирусные базы необходимо регулярно обновлять",
+    "Резервную копию важных файлов лучше хранить на отдельном носителе",
+    "Если установлен антивирус, резервное копирование не нужно",
+    "Вредоносные программы могут распространяться через флеш-накопители",
+    "Обновления операционной системы ухудшают защиту, поэтому их лучше отключать"
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "explanation": "Отдельная резервная копия спасает данные при сбое, свежие базы позволяют обнаружить новые вирусы, а флеш-накопители — частый путь заражения. Антивирус не заменяет резервных копий, а обновления ОС закрывают уязвимости."
+  },
+  {
+   "type": "multi",
+   "topic": "Python: функции и строки",
+   "text": "Дана функция f. Укажите все выражения, значение которых равно True.",
+   "code": "def f(s):\n    res = \"\"\n    for i in range(len(s)):\n        if i % 2 == 0:\n            res += s[i].upper()\n        else:\n            res += s[i]\n    return res",
+   "options": [
+    "f(\"abc\") == \"AbC\"",
+    "f(\"data\") == \"DATA\"",
+    "f(\"python\") == \"PyThOn\"",
+    "f(\"ent\") == \"eNt\"",
+    "f(\"ok\") == \"OK\"",
+    "f(\"kazakh\")[1] == \"A\""
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Функция переводит в верхний регистр символы с чётными индексами (0, 2, 4, …), остальные не меняет: f(\"python\") = \"PyThOn\", f(\"abc\") = \"AbC\", f(\"ent\") = \"EnT\", f(\"ok\") = \"Ok\", f(\"data\") = \"DaTa\"."
+  }
+ ]
+}

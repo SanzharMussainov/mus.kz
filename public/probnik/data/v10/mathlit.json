@@ -1,0 +1,179 @@
+{
+ "subject": "mathlit",
+ "variant": 10,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Покупка в интернет-магазине",
+   "text": "Тимур хочет купить беспроводные наушники и чехол для телефона. Цены в трёх интернет-магазинах:\n\nМагазин | Наушники | Чехол | Доставка\n«А» | 18 500 ₸ | 3 200 ₸ | бесплатно\n«Б» | 17 900 ₸ | 3 900 ₸ | 1 500 ₸ за заказ\n«В» | 19 900 ₸, скидка 15 % | 2 990 ₸ | 990 ₸, бесплатно при сумме заказа от 15 000 ₸\n\nСумма заказа считается с учётом скидки."
+  },
+  {
+   "id": "c2",
+   "title": "Расход электроэнергии",
+   "text": "Семья подсчитала, сколько электроэнергии расходуют домашние приборы. Мощность приборов показана на диаграмме, а время их работы в сутки — в таблице:\n\nПрибор | Время работы в сутки\nХолодильник | 24 ч\nСтиральная машина | 0,5 ч\nЭлектрочайник | 0,25 ч\nТелевизор | 5 ч\nОсвещение (все лампы) | 4 ч\n\nРасход энергии (кВт·ч) = мощность (кВт) × время работы (ч). Тариф — 25 ₸ за 1 кВт·ч.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 250\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><text x=\"150\" y=\"18\" fill=\"currentColor\" font-size=\"13\">Мощность, кВт</text><line x1=\"150\" y1=\"28\" x2=\"150\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"150\" y=\"232\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">0</text><line x1=\"200\" y1=\"28\" x2=\"200\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"200\" y=\"232\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">0,5</text><line x1=\"250\" y1=\"28\" x2=\"250\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"250\" y=\"232\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">1</text><line x1=\"300\" y1=\"28\" x2=\"300\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"300\" y=\"232\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">1,5</text><line x1=\"350\" y1=\"28\" x2=\"350\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"350\" y=\"232\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">2</text><line x1=\"400\" y1=\"28\" x2=\"400\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><text x=\"400\" y=\"232\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">2,5</text><line x1=\"150\" y1=\"28\" x2=\"150\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"214\" x2=\"410\" y2=\"214\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"150\" y=\"42\" width=\"15\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"142\" y=\"57\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">Холодильник</text><text x=\"171\" y=\"57\" fill=\"currentColor\" font-size=\"13\">0,15</text><rect x=\"150\" y=\"78\" width=\"200\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"142\" y=\"93\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">Стиральная машина</text><text x=\"356\" y=\"93\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"150\" y=\"114\" width=\"200\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"142\" y=\"129\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">Электрочайник</text><text x=\"356\" y=\"129\" fill=\"currentColor\" font-size=\"13\">2</text><rect x=\"150\" y=\"150\" width=\"10\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"142\" y=\"165\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">Телевизор</text><text x=\"166\" y=\"165\" fill=\"currentColor\" font-size=\"13\">0,1</text><rect x=\"150\" y=\"186\" width=\"10\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"142\" y=\"201\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">Освещение</text><text x=\"166\" y=\"201\" fill=\"currentColor\" font-size=\"13\">0,1</text></g></svg>"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Скидки",
+   "text": "Сколько стоят наушники в магазине «В» с учётом скидки?",
+   "options": [
+    "16 915 ₸",
+    "2 985 ₸",
+    "17 910 ₸",
+    "4 975 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Скидка 19 900 · 0,15 = 2 985 ₸, цена 19 900 − 2 985 = 16 915 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Выбор выгодного варианта",
+   "text": "Тимур покупает наушники и чехол в одном магазине с доставкой. В каком магазине покупка обойдётся дешевле всего и сколько он заплатит?",
+   "options": [
+    "в «А», 21 700 ₸",
+    "в «Б», 23 300 ₸",
+    "в «В», 19 905 ₸",
+    "в «В», 20 895 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "«А»: 21 700 ₸; «Б»: 17 900 + 3 900 + 1 500 = 23 300 ₸; «В»: 16 915 + 2 990 = 19 905 ₸, доставка бесплатна, так как заказ больше 15 000 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Единицы измерения",
+   "text": "Сколько электроэнергии расходует холодильник за сутки?",
+   "options": [
+    "0,15 кВт·ч",
+    "36 кВт·ч",
+    "3,6 кВт·ч",
+    "6 кВт·ч"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "0,15 кВт · 24 ч = 3,6 кВт·ч."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Чтение диаграмм",
+   "text": "Какой прибор, кроме холодильника, расходует за сутки больше всего электроэнергии?",
+   "options": [
+    "электрочайник",
+    "стиральная машина",
+    "телевизор",
+    "освещение"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "За сутки: стиральная машина 1 кВт·ч, чайник 0,5 кВт·ч, телевизор 0,5 кВт·ч, освещение 0,4 кВт·ч."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Коммунальные платежи",
+   "text": "Сколько тенге семья заплатит за электроэнергию, потребляемую этими приборами, за 30 дней?",
+   "options": [
+    "2 700 ₸",
+    "150 ₸",
+    "45 000 ₸",
+    "4 500 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "За сутки 3,6 + 1 + 0,5 + 0,5 + 0,4 = 6 кВт·ч, за 30 дней 180 кВт·ч, стоимость 180 · 25 = 4 500 ₸."
+  },
+  {
+   "type": "single",
+   "topic": "Проценты",
+   "text": "Цена товара выросла на 25 %. На сколько процентов нужно снизить новую цену, чтобы она стала равна первоначальной?",
+   "options": [
+    "на 20 %",
+    "на 25 %",
+    "на 15 %",
+    "на 12,5 %"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Новая цена равна 1,25 от старой. Чтобы вернуться, её нужно умножить на 1 : 1,25 = 0,8, то есть снизить на 20 %."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Чтение графиков",
+   "text": "На графике показано, сколько велосипедов продал магазин в каждом месяце с января по июнь. На сколько процентов число велосипедов, проданных в апреле, больше, чем в марте?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 280\" width=\"420\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"76\" y1=\"30\" x2=\"76\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"76\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Янв</text><line x1=\"136\" y1=\"30\" x2=\"136\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"136\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Фев</text><line x1=\"196\" y1=\"30\" x2=\"196\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"196\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Мар</text><line x1=\"256\" y1=\"30\" x2=\"256\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"256\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Апр</text><line x1=\"316\" y1=\"30\" x2=\"316\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"316\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Май</text><line x1=\"376\" y1=\"30\" x2=\"376\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"376\" y=\"262\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Июн</text><line x1=\"46\" y1=\"244\" x2=\"406\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"249\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"46\" y1=\"217.2\" x2=\"406\" y2=\"217.2\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"222.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">20</text><line x1=\"46\" y1=\"190.5\" x2=\"406\" y2=\"190.5\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"195.5\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">40</text><line x1=\"46\" y1=\"163.8\" x2=\"406\" y2=\"163.8\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"168.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">60</text><line x1=\"46\" y1=\"137\" x2=\"406\" y2=\"137\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"142\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">80</text><line x1=\"46\" y1=\"110.2\" x2=\"406\" y2=\"110.2\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"115.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">100</text><line x1=\"46\" y1=\"83.5\" x2=\"406\" y2=\"83.5\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"88.5\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">120</text><line x1=\"46\" y1=\"56.8\" x2=\"406\" y2=\"56.8\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"61.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">140</text><line x1=\"46\" y1=\"30\" x2=\"406\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"40\" y=\"35\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">160</text><line x1=\"46\" y1=\"244\" x2=\"406\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"46\" y1=\"244\" x2=\"46\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"46,18 42,26 50,26\" fill=\"currentColor\"/><text x=\"54\" y=\"14\" fill=\"currentColor\" font-size=\"13\">Продано велосипедов, шт.</text><polyline points=\"76,190.5 136,163.8 196,137 256,83.5 316,56.8 376,110.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"76\" cy=\"190.5\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"136\" cy=\"163.8\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"196\" cy=\"137\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"256\" cy=\"83.5\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"316\" cy=\"56.8\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"376\" cy=\"110.2\" r=\"3.2\" fill=\"currentColor\"/></g></svg>",
+   "options": [
+    "на 40 %",
+    "на 33 %",
+    "на 50 %",
+    "на 150 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "По графику в марте продано 80 велосипедов, в апреле — 120. Разница 40 велосипедов составляет 40 : 80 = 0,5, то есть 50 % от мартовских продаж."
+  },
+  {
+   "type": "single",
+   "topic": "Статистика",
+   "text": "Средний возраст 11 футболистов команды — 22 года. Когда один футболист ушёл из команды, средний возраст оставшихся 10 игроков стал 21 год. Сколько лет ушедшему футболисту?",
+   "options": [
+    "23 года",
+    "31 год",
+    "22 года",
+    "32 года"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Сумма возрастов 11 игроков 11 · 22 = 242, оставшихся 10 игроков 10 · 21 = 210. Ушедшему 242 − 210 = 32 года."
+  },
+  {
+   "type": "single",
+   "topic": "Вероятность",
+   "text": "Монету бросают 3 раза. Какова вероятность, что орёл выпадет ровно 2 раза?",
+   "options": [
+    "\\(\\frac{1}{4}\\)",
+    "\\(\\frac{3}{8}\\)",
+    "\\(\\frac{2}{3}\\)",
+    "\\(\\frac{1}{2}\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Всего 8 равновозможных исходов, ровно два орла — в 3 из них (ООР, ОРО, РОО; О — орёл, Р — решка). Вероятность \\(\\frac{3}{8}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Движение",
+   "text": "Эскалатор поднимает стоящего на нём человека за 60 секунд. По неподвижному эскалатору человек поднимается пешком за 90 секунд. За сколько секунд он поднимется, если будет идти вверх по движущемуся эскалатору?",
+   "options": [
+    "75 с",
+    "30 с",
+    "150 с",
+    "36 с"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "За 1 с эскалатор проходит \\(\\frac{1}{60}\\) длины, человек — \\(\\frac{1}{90}\\) длины, вместе \\(\\frac{1}{60} + \\frac{1}{90} = \\frac{1}{36}\\). Значит, подъём займёт 36 с."
+  }
+ ]
+}

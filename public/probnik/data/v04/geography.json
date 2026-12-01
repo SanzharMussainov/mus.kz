@@ -1,0 +1,675 @@
+{
+ "subject": "geography",
+ "variant": 4,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Описание зарубежной страны",
+   "text": "Государство расположено на нескольких тысячах островов в восточной части Азии, у побережья Тихого океана. Около трёх четвертей территории занимают горы; здесь много действующих вулканов, а сильные землетрясения и цунами случаются регулярно.\n\nКлимат с севера на юг меняется от умеренного до субтропического. Летом с океана дуют влажные ветры, приносящие обильные дожди, а зимой ветер дует с материка.\n\nСтрана бедна полезными ископаемыми и ввозит почти всю нефть, железную руду и уголь. Крупнейшие промышленные центры и порты сосредоточены на побережье. Главой государства является император. Население отличается очень высокой средней продолжительностью жизни и низкой рождаемостью.\n\nНа рисунке — половозрастная пирамида населения этой страны (схема).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" width=\"440\" font-family=\"sans-serif\" font-size=\"14\"><text x=\"184\" y=\"20\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"14\">Мужчины</text><text x=\"256\" y=\"20\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"14\">Женщины</text><rect x=\"104\" y=\"254.2\" width=\"90\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"254.2\" width=\"85.3\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"270.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0–9</text><rect x=\"94.5\" y=\"226.8\" width=\"99.5\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"226.8\" width=\"94.8\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"243\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">10–19</text><rect x=\"85\" y=\"199.5\" width=\"109\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"199.5\" width=\"104.2\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"215.7\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">20–29</text><rect x=\"70.8\" y=\"172.2\" width=\"123.2\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"172.2\" width=\"118.5\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"188.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">30–39</text><rect x=\"44.7\" y=\"144.8\" width=\"149.3\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"144.8\" width=\"144.5\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"161\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">40–49</text><rect x=\"37.6\" y=\"117.5\" width=\"156.4\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"117.5\" width=\"154\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"133.7\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">50–59</text><rect x=\"44.7\" y=\"90.2\" width=\"149.3\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"90.2\" width=\"156.4\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"106.3\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">60–69</text><rect x=\"75.5\" y=\"62.8\" width=\"118.5\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"62.8\" width=\"137.4\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"79\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">70–79</text><rect x=\"132.4\" y=\"35.5\" width=\"61.6\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><rect x=\"246\" y=\"35.5\" width=\"123.2\" height=\"24.3\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"220\" y=\"51.7\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">80+</text><line x1=\"194\" y1=\"280\" x2=\"20\" y2=\"280\" stroke=\"currentColor\"/><line x1=\"246\" y1=\"280\" x2=\"420\" y2=\"280\" stroke=\"currentColor\"/><line x1=\"194\" y1=\"280\" x2=\"194\" y2=\"284\" stroke=\"currentColor\"/><text x=\"194\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"246\" y1=\"280\" x2=\"246\" y2=\"284\" stroke=\"currentColor\"/><text x=\"246\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">0</text><line x1=\"150.5\" y1=\"280\" x2=\"150.5\" y2=\"284\" stroke=\"currentColor\"/><text x=\"150.5\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><line x1=\"289.5\" y1=\"280\" x2=\"289.5\" y2=\"284\" stroke=\"currentColor\"/><text x=\"289.5\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">2</text><line x1=\"107\" y1=\"280\" x2=\"107\" y2=\"284\" stroke=\"currentColor\"/><text x=\"107\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><line x1=\"333\" y1=\"280\" x2=\"333\" y2=\"284\" stroke=\"currentColor\"/><text x=\"333\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">4</text><line x1=\"63.5\" y1=\"280\" x2=\"63.5\" y2=\"284\" stroke=\"currentColor\"/><text x=\"63.5\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6</text><line x1=\"376.5\" y1=\"280\" x2=\"376.5\" y2=\"284\" stroke=\"currentColor\"/><text x=\"376.5\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">6</text><line x1=\"20\" y1=\"280\" x2=\"20\" y2=\"284\" stroke=\"currentColor\"/><text x=\"20\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">8</text><line x1=\"420\" y1=\"280\" x2=\"420\" y2=\"284\" stroke=\"currentColor\"/><text x=\"420\" y=\"297\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"11\">8</text><text x=\"220\" y=\"313\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">доля в населении, %</text></svg>",
+   "rev": 2
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Картография",
+   "text": "Расстояние 3 км на местности изображено на карте отрезком 6 см. Каков масштаб карты?",
+   "options": [
+    "1 : 500 000",
+    "1 : 50 000",
+    "1 : 5 000",
+    "1 : 20 000"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "3 км — это 300 000 см; \\(\\frac{300\\,000}{6} = 50\\,000\\), то есть масштаб 1 : 50 000."
+  },
+  {
+   "type": "single",
+   "topic": "Картография",
+   "text": "Два пункта расположены на экваторе: первый на 20° в.д., второй на 35° в.д. Каково примерное расстояние между ними? (Длина дуги 1° экватора \\(\\approx 111{,}3\\) км.)",
+   "options": [
+    "\\(\\approx 2230\\) км",
+    "\\(\\approx 560\\) км",
+    "\\(\\approx 1670\\) км",
+    "\\(\\approx 3900\\) км"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Разница долгот \\(35^\\circ - 20^\\circ = 15^\\circ\\); \\(15 \\cdot 111{,}3 \\approx 1670\\) км."
+  },
+  {
+   "type": "single",
+   "topic": "Картография",
+   "text": "Турист шёл на северо-запад, а затем повернул на 90° вправо. По какому азимуту он идёт теперь?",
+   "options": [
+    "135°",
+    "225°",
+    "45°",
+    "315°"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Северо-запад — азимут 315°; поворот вправо (по часовой стрелке) увеличивает азимут: \\(315^\\circ + 90^\\circ = 405^\\circ\\), то есть \\(405^\\circ - 360^\\circ = 45^\\circ\\) (северо-восток)."
+  },
+  {
+   "type": "single",
+   "topic": "Картография",
+   "text": "Самолёт вылетел из города, расположенного в часовом поясе UTC+6, в 08:00 по местному времени и находился в полёте 5 ч. Который час по местному времени будет в аэропорту прилёта, расположенном в поясе UTC+1?",
+   "options": [
+    "18:00",
+    "03:00",
+    "13:00",
+    "08:00"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "По времени пункта вылета прилёт в 13:00; пункт прилёта на 5 поясов западнее, поэтому там 13:00 − 5 ч = 08:00."
+  },
+  {
+   "type": "single",
+   "topic": "Картография",
+   "text": "Пункт имеет координаты 40° ю.ш., 20° з.д. Какие координаты у диаметрально противоположной ему точки земного шара (антипода)?",
+   "options": [
+    "40° с.ш., 160° з.д.",
+    "40° с.ш., 160° в.д.",
+    "40° с.ш., 20° в.д.",
+    "50° с.ш., 160° в.д."
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "У антипода широта та же по величине, но в другом полушарии, а долгота равна \\(180^\\circ - 20^\\circ = 160^\\circ\\) с противоположным названием (восточная)."
+  },
+  {
+   "type": "single",
+   "topic": "Литосфера",
+   "text": "Какой процесс относится к экзогенным (внешним)?",
+   "options": [
+    "землетрясение",
+    "выветривание горных пород",
+    "горообразование",
+    "извержение вулкана"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Экзогенные процессы идут за счёт энергии Солнца и силы тяжести (выветривание, работа воды, ветра, ледников); остальные — эндогенные."
+  },
+  {
+   "type": "single",
+   "topic": "Литосфера",
+   "text": "Какая из перечисленных геологических эр самая древняя?",
+   "options": [
+    "архейская",
+    "кайнозойская",
+    "палеозойская",
+    "мезозойская"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Последовательность эр от древних к молодым: архейская — протерозойская — палеозойская — мезозойская — кайнозойская."
+  },
+  {
+   "type": "single",
+   "topic": "Атмосфера",
+   "text": "У подножия холма атмосферное давление 758 мм рт. ст., на его вершине — 740 мм рт. ст. Какова относительная высота холма, если давление уменьшается на 1 мм рт. ст. на каждые 10,5 м подъёма?",
+   "options": [
+    "180 м",
+    "18 м",
+    "199,5 м",
+    "189 м"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Разница давлений \\(758 - 740 = 18\\) мм рт. ст.; \\(18 \\cdot 10{,}5 = 189\\) м."
+  },
+  {
+   "type": "single",
+   "topic": "Атмосфера",
+   "text": "На диаграмме показан газовый состав сухого атмосферного воздуха (по объёму). Какой газ обозначен буквой B?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 -7 300 257\" width=\"300\" font-family=\"sans-serif\" font-size=\"14\"><path d=\"M150,125 L150,25 A100,100 0 1 1 51.8,106.3 Z\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\"/><text x=\"187\" y=\"175.7\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"17\" font-weight=\"bold\">A</text><path d=\"M150,125 L51.8,106.3 A100,100 0 0 1 143.7,25.2 Z\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\"/><text x=\"111.6\" y=\"87.5\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"17\" font-weight=\"bold\">B</text><path d=\"M150,125 L143.7,25.2 A100,100 0 0 1 150,25 Z\" fill=\"currentColor\" fill-opacity=\"0.5\" stroke=\"currentColor\"/><line x1=\"146.9\" y1=\"25\" x2=\"146.6\" y2=\"17.1\" stroke=\"currentColor\"/><text x=\"146.3\" y=\"13.1\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"17\" font-weight=\"bold\">C</text></svg>",
+   "options": [
+    "азот",
+    "углекислый газ",
+    "кислород",
+    "аргон"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Азот составляет около 78 % объёма сухого воздуха (A), кислород — около 21 % (B); на аргон, углекислый газ и другие газы приходится около 1 % (C).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Атмосфера",
+   "text": "На графике — результаты измерения температуры воздуха в 1 ч, 7 ч, 13 ч и 19 ч. Каковы средняя суточная температура и суточная амплитуда по этим данным?",
+   "options": [
+    "−1 °C и 1 °C",
+    "−4 °C и 16 °C",
+    "−1 °C и 11 °C",
+    "+1 °C и 11 °C"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Средняя \\(= \\frac{-4 - 6 + 5 + 1}{4} = -1\\) °C; амплитуда \\(= 5 - (-6) = 11\\) °C.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"420\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"60\" y1=\"225\" x2=\"400\" y2=\"225\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"230\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">−8</text><line x1=\"60\" y1=\"200\" x2=\"400\" y2=\"200\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"205\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">−6</text><line x1=\"60\" y1=\"175\" x2=\"400\" y2=\"175\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"180\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">−4</text><line x1=\"60\" y1=\"150\" x2=\"400\" y2=\"150\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"155\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">−2</text><line x1=\"60\" y1=\"125\" x2=\"400\" y2=\"125\" stroke=\"currentColor\"/><text x=\"54\" y=\"130\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">0</text><line x1=\"60\" y1=\"100\" x2=\"400\" y2=\"100\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"105\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">+2</text><line x1=\"60\" y1=\"75\" x2=\"400\" y2=\"75\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"80\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">+4</text><line x1=\"60\" y1=\"50\" x2=\"400\" y2=\"50\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"55\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">+6</text><line x1=\"60\" y1=\"25\" x2=\"400\" y2=\"25\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"54\" y=\"30\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">+8</text><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"225\" stroke=\"currentColor\"/><line x1=\"60\" y1=\"225\" x2=\"400\" y2=\"225\" stroke=\"currentColor\"/><text x=\"54\" y=\"13\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">t, °C</text><line x1=\"400\" y1=\"225\" x2=\"400\" y2=\"229\" stroke=\"currentColor\"/><text x=\"400\" y=\"243\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">24</text><line x1=\"74.2\" y1=\"175\" x2=\"74.2\" y2=\"225\" stroke=\"currentColor\" stroke-dasharray=\"2 3\" stroke-opacity=\"0.6\"/><line x1=\"74.2\" y1=\"225\" x2=\"74.2\" y2=\"229\" stroke=\"currentColor\"/><text x=\"74.2\" y=\"243\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">1</text><line x1=\"159.2\" y1=\"200\" x2=\"159.2\" y2=\"225\" stroke=\"currentColor\" stroke-dasharray=\"2 3\" stroke-opacity=\"0.6\"/><line x1=\"159.2\" y1=\"225\" x2=\"159.2\" y2=\"229\" stroke=\"currentColor\"/><text x=\"159.2\" y=\"243\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">7</text><line x1=\"244.2\" y1=\"62.5\" x2=\"244.2\" y2=\"225\" stroke=\"currentColor\" stroke-dasharray=\"2 3\" stroke-opacity=\"0.6\"/><line x1=\"244.2\" y1=\"225\" x2=\"244.2\" y2=\"229\" stroke=\"currentColor\"/><text x=\"244.2\" y=\"243\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">13</text><line x1=\"329.2\" y1=\"112.5\" x2=\"329.2\" y2=\"225\" stroke=\"currentColor\" stroke-dasharray=\"2 3\" stroke-opacity=\"0.6\"/><line x1=\"329.2\" y1=\"225\" x2=\"329.2\" y2=\"229\" stroke=\"currentColor\"/><text x=\"329.2\" y=\"243\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"12\">19</text><text x=\"400\" y=\"261\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"12\">время суток, ч</text><polyline points=\"74.2,175 159.2,200 244.2,62.5 329.2,112.5\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2.2\"/><circle cx=\"74.2\" cy=\"175\" r=\"3.5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"82.2\" y=\"167\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\">−4 °C</text><circle cx=\"159.2\" cy=\"200\" r=\"3.5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"167.2\" y=\"218\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\">−6 °C</text><circle cx=\"244.2\" cy=\"62.5\" r=\"3.5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"252.2\" y=\"54.5\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\">+5 °C</text><circle cx=\"329.2\" cy=\"112.5\" r=\"3.5\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"337.2\" y=\"104.5\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"12\">+1 °C</text></svg>",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Климат",
+   "text": "Какому типу климата соответствует климатограмма, изображённая на рисунке?",
+   "options": [
+    "экваториального",
+    "тропического пустынного",
+    "умеренного морского",
+    "субэкваториального"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Температура весь год высокая (+24…+30 °C), осадки выпадают в основном летом (июнь — сентябрь), а зима сухая — это субэкваториальный климат с сезонной сменой воздушных масс.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 310\" width=\"460\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"52\" y1=\"238\" x2=\"405\" y2=\"238\" stroke=\"currentColor\"/><text x=\"46\" y=\"243\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"13\">0</text><text x=\"411\" y=\"243\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">0</text><line x1=\"52\" y1=\"185.5\" x2=\"405\" y2=\"185.5\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"46\" y=\"190.5\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"13\">+10</text><text x=\"411\" y=\"190.5\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">100</text><line x1=\"52\" y1=\"133\" x2=\"405\" y2=\"133\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"46\" y=\"138\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"13\">+20</text><text x=\"411\" y=\"138\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">200</text><line x1=\"52\" y1=\"80.5\" x2=\"405\" y2=\"80.5\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"46\" y=\"85.5\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"13\">+30</text><text x=\"411\" y=\"85.5\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">300</text><line x1=\"52\" y1=\"28\" x2=\"405\" y2=\"28\" stroke=\"currentColor\" stroke-dasharray=\"3 3\" stroke-opacity=\"0.45\"/><text x=\"46\" y=\"33\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"13\">+40</text><text x=\"411\" y=\"33\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">400</text><line x1=\"52\" y1=\"28\" x2=\"52\" y2=\"238\" stroke=\"currentColor\"/><line x1=\"405\" y1=\"28\" x2=\"405\" y2=\"238\" stroke=\"currentColor\"/><line x1=\"52\" y1=\"238\" x2=\"405\" y2=\"238\" stroke=\"currentColor\"/><text x=\"46\" y=\"18\" text-anchor=\"end\" fill=\"currentColor\" font-size=\"13\">°C</text><text x=\"411\" y=\"18\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">мм</text><rect x=\"57.6\" y=\"235.4\" width=\"18.2\" height=\"2.6\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"66.7\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">Я</text><rect x=\"87\" y=\"236.4\" width=\"18.2\" height=\"1.6\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"96.1\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">Ф</text><rect x=\"116.4\" y=\"235.4\" width=\"18.2\" height=\"2.6\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"125.5\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">М</text><rect x=\"145.8\" y=\"230.1\" width=\"18.2\" height=\"7.9\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"155\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">А</text><rect x=\"175.3\" y=\"206.5\" width=\"18.2\" height=\"31.5\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"184.4\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">М</text><rect x=\"204.7\" y=\"91\" width=\"18.2\" height=\"147\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"213.8\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">И</text><rect x=\"234.1\" y=\"54.2\" width=\"18.2\" height=\"183.8\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"243.2\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">И</text><rect x=\"263.5\" y=\"80.5\" width=\"18.2\" height=\"157.5\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"272.6\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">А</text><rect x=\"292.9\" y=\"122.5\" width=\"18.2\" height=\"115.5\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"302\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">С</text><rect x=\"322.3\" y=\"196\" width=\"18.2\" height=\"42\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"331.5\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">О</text><rect x=\"351.8\" y=\"230.1\" width=\"18.2\" height=\"7.9\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"360.9\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">Н</text><rect x=\"381.2\" y=\"235.4\" width=\"18.2\" height=\"2.6\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"390.3\" y=\"256\" text-anchor=\"middle\" fill=\"currentColor\" font-size=\"13\">Д</text><polyline points=\"66.7,112 96.1,106.8 125.5,96.2 155,85.8 184.4,80.5 213.8,91 243.2,96.2 272.6,96.2 302,96.2 331.5,96.2 360.9,101.5 390.3,112\" stroke=\"currentColor\" fill=\"none\" stroke-width=\"2.2\"/><circle cx=\"66.7\" cy=\"112\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"96.1\" cy=\"106.8\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"125.5\" cy=\"96.2\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"155\" cy=\"85.8\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"184.4\" cy=\"80.5\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"213.8\" cy=\"91\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"243.2\" cy=\"96.2\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"272.6\" cy=\"96.2\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"302\" cy=\"96.2\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"331.5\" cy=\"96.2\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"360.9\" cy=\"101.5\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><circle cx=\"390.3\" cy=\"112\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><rect x=\"62\" y=\"285\" width=\"16\" height=\"12\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\"/><text x=\"84\" y=\"296\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">осадки, мм</text><line x1=\"222\" y1=\"291\" x2=\"252\" y2=\"291\" stroke=\"currentColor\" stroke-width=\"2.2\"/><circle cx=\"237\" cy=\"291\" r=\"3.2\" fill=\"currentColor\" stroke=\"currentColor\"/><text x=\"260\" y=\"296\" text-anchor=\"start\" fill=\"currentColor\" font-size=\"13\">температура, °C</text></svg>",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Гидросфера",
+   "text": "Какой источник питания является главным для большинства равнинных рек Казахстана?",
+   "options": [
+    "подземное",
+    "снеговое (талые воды)",
+    "ледниковое",
+    "дождевое"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Равнинные реки Казахстана получают основную часть воды при таянии снега, поэтому для них характерно весеннее половодье."
+  },
+  {
+   "type": "single",
+   "topic": "Гидросфера",
+   "text": "Самое солёное море Мирового океана —",
+   "options": [
+    "Красное",
+    "Балтийское",
+    "Карское",
+    "Чёрное"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Красное море лежит в жарком сухом поясе, сильно испаряется и почти не получает речных вод, его солёность достигает 41 ‰."
+  },
+  {
+   "type": "single",
+   "topic": "Природные зоны",
+   "text": "Как называются влажные экваториальные леса Южной Америки?",
+   "options": [
+    "льянос",
+    "пампа",
+    "сельва",
+    "прерии"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Влажные экваториальные леса Амазонии — сельва; пампа — степи, льянос — саванны Южной Америки, прерии — степи Северной Америки."
+  },
+  {
+   "type": "single",
+   "topic": "Природные зоны",
+   "text": "Серозёмы распространены в Казахстане:",
+   "options": [
+    "на побережье озера Балхаш",
+    "на предгорных равнинах юга",
+    "в лесостепи на севере",
+    "в высокогорьях Алтая"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Серозёмы формируются в жарком сухом климате у подножий гор Тянь-Шаня и Каратау, на предгорных равнинах юга Казахстана."
+  },
+  {
+   "type": "single",
+   "topic": "Население",
+   "text": "В стране рождаемость составляет 9 ‰, смертность — 13 ‰. Каков естественный прирост населения?",
+   "options": [
+    "−4 ‰ (естественная убыль)",
+    "−22 ‰ (естественная убыль)",
+    "+4 ‰ (естественный прирост)",
+    "+22 ‰ (естественный прирост)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Естественный прирост \\(= 9 - 13 = -4\\) ‰; смертность выше рождаемости — население естественно убывает."
+  },
+  {
+   "type": "single",
+   "topic": "Население",
+   "text": "Мегалополис Босваш (от Бостона до Вашингтона) расположен в:",
+   "options": [
+    "Японии",
+    "США",
+    "Великобритании",
+    "Германии"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Босваш — цепь сросшихся агломераций на северо-восточном побережье США; в Японии — мегалополис Токайдо."
+  },
+  {
+   "type": "single",
+   "topic": "Мировое хозяйство",
+   "text": "В чём суть «зелёной революции» в сельском хозяйстве развивающихся стран?",
+   "options": [
+    "в массовом создании национальных парков",
+    "в отказе от использования сельскохозяйственной техники",
+    "в переходе к экспорту древесины тропических лесов",
+    "во внедрении высокоурожайных сортов, орошения и удобрений"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Зелёная революция — интенсификация сельского хозяйства за счёт новых сортов зерновых, мелиорации, химизации и механизации."
+  },
+  {
+   "type": "single",
+   "topic": "Мировое хозяйство",
+   "text": "Какой вид транспорта выполняет наибольший грузооборот в мире?",
+   "options": [
+    "воздушный",
+    "трубопроводный",
+    "автомобильный",
+    "морской"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Морской транспорт перевозит огромные массы грузов на дальние расстояния, поэтому лидирует по грузообороту."
+  },
+  {
+   "type": "single",
+   "topic": "Страны мира",
+   "text": "Какое государство занимает целый материк?",
+   "options": [
+    "Австралийский Союз",
+    "Папуа — Новая Гвинея",
+    "Индонезия",
+    "Новая Зеландия"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Австралия — единственное государство, занимающее весь материк (вместе с островом Тасмания)."
+  },
+  {
+   "type": "single",
+   "topic": "Физическая география Казахстана",
+   "text": "Плато в Западном Казахстане между Каспийским и Аральским морями —",
+   "options": [
+    "Устюрт",
+    "Кокшетауская возвышенность",
+    "Бетпак-Дала",
+    "Тургайское плато"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Устюрт — пустынное плато с обрывистыми краями (чинками) между Каспием и Аралом."
+  },
+  {
+   "type": "single",
+   "topic": "Физическая география Казахстана",
+   "text": "Через какое озеро протекает река Иртыш?",
+   "options": [
+    "Балхаш",
+    "Алаколь",
+    "Зайсан",
+    "Маркаколь"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Иртыш (Кара-Ертис) впадает в Зайсан и вытекает из него; ныне озеро входит в Бухтарминское водохранилище."
+  },
+  {
+   "type": "single",
+   "topic": "Физическая география Казахстана",
+   "text": "Как ещё называют Казахский мелкосопочник?",
+   "options": [
+    "Мойынкум",
+    "Мангыстау",
+    "Бетпак-Дала",
+    "Сарыарка"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Казахский мелкосопочник — Сарыарка, обширная страна холмов и низкогорий в центре Казахстана."
+  },
+  {
+   "type": "single",
+   "topic": "Экономическая география Казахстана",
+   "text": "Крупнейший морской порт Казахстана на Каспийском море —",
+   "options": [
+    "Актобе",
+    "Уральск",
+    "Кызылорда",
+    "Актау"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Актау — главный морской порт страны на Каспии; Уральск, Актобе и Кызылорда не выходят к морю."
+  },
+  {
+   "type": "single",
+   "topic": "Геоэкология",
+   "text": "Главные антропогенные причины опустынивания засушливых земель:",
+   "options": [
+    "создание лесозащитных полос",
+    "перевыпас скота и неумеренная распашка земель",
+    "строительство приливных электростанций",
+    "охрана пастбищ и ротация выпаса"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Перевыпас уничтожает растительный покров, а распашка разрушает почву, после чего ветер выдувает её — земли превращаются в пустыню."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Страны мира",
+   "text": "О какой стране идёт речь в описании?",
+   "options": [
+    "Индонезия",
+    "Япония",
+    "Филиппины",
+    "Великобритания"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Островное положение у Тихого океана, вулканы и землетрясения, бедность ресурсами и император во главе государства указывают на Японию."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Атмосфера",
+   "text": "Как называются описанные ветры, меняющие направление летом и зимой?",
+   "options": [
+    "муссоны",
+    "пассаты",
+    "бризы",
+    "западные ветры"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сезонная смена направления ветра (летом с океана, зимой с материка) — признак муссонов, характерных для востока Евразии."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Литосфера",
+   "text": "Почему в описанной стране часто происходят землетрясения и извержения вулканов?",
+   "options": [
+    "страна находится в зоне взаимодействия литосферных плит (Тихоокеанское огненное кольцо)",
+    "на её территорию сильно влияют муссоны",
+    "страна расположена в центре древней платформы",
+    "острова сложены осадочными породами"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Острова лежат там, где Тихоокеанская плита погружается под соседние плиты; это часть Тихоокеанского огненного кольца."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Мировое хозяйство",
+   "text": "Почему промышленность описанной страны сосредоточена на побережье?",
+   "options": [
+    "сырьё и топливо ввозятся по морю, а продукция вывозится на экспорт",
+    "внутренние районы заняты пустынями",
+    "на побережье находятся крупные месторождения угля и руды",
+    "на побережье ниже сейсмическая активность"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Страна зависит от импорта сырья, поэтому выгоднее строить заводы у портов, куда доставляют сырьё морем и откуда вывозят готовую продукцию."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Население",
+   "text": "Какое демографическое явление характерно для описанной страны?",
+   "options": [
+    "преобладание детей в возрастной структуре",
+    "демографический взрыв",
+    "старение населения",
+    "высокая детская смертность"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Низкая рождаемость при высокой продолжительности жизни ведёт к росту доли пожилых людей — старению населения."
+  },
+  {
+   "type": "match",
+   "topic": "Физическая география Казахстана",
+   "text": "Установите соответствие: горы (возвышенность) Казахстана — их высшая точка.",
+   "items": [
+    "Алтай",
+    "Сарыарка (Казахский мелкосопочник)"
+   ],
+   "options": [
+    "Тастау",
+    "Белуха (Мұзтау)",
+    "Аксоран",
+    "Хан-Тенгри"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Высшая точка Казахстанского Алтая — гора Белуха (Мұзтау, 4506 м), Сарыарки — гора Аксоран (1565 м). Тастау — высшая точка Тарбагатая, Хан-Тенгри — Тянь-Шаня.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Гидросфера",
+   "text": "Установите соответствие: река — бассейн, к которому она относится.",
+   "items": [
+    "Есиль (Ишим)",
+    "Урал (Жайык)"
+   ],
+   "options": [
+    "области внутреннего стока",
+    "Тихого океана",
+    "Индийского океана",
+    "Северного Ледовитого океана"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Есиль — приток Иртыша, а Иртыш — приток Оби, впадающей в Карское море Северного Ледовитого океана. Урал впадает в бессточное Каспийское море — это область внутреннего стока.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Экономическая география Казахстана",
+   "text": "Установите соответствие: область — её административный центр.",
+   "items": [
+    "Жамбылская",
+    "Акмолинская"
+   ],
+   "options": [
+    "Тараз",
+    "Астана",
+    "Шу",
+    "Кокшетау"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "Центр Жамбылской области — Тараз, Акмолинской — Кокшетау. Астана — столица, город республиканского значения, в состав области не входит; Шу — районный город Жамбылской области.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Экономическая география Казахстана",
+   "text": "Установите соответствие: полезное ископаемое — его месторождение в Казахстане.",
+   "items": [
+    "нефть",
+    "медные руды"
+   ],
+   "options": [
+    "Хромтау",
+    "Жезказган",
+    "Кашаган",
+    "Экибастуз"
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Кашаган — крупное морское нефтяное месторождение на шельфе Каспия, Жезказган — центр добычи медных руд. Хромтау — хромиты, Экибастуз — каменный уголь.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Страны мира",
+   "text": "Установите соответствие: страна — её столица.",
+   "items": [
+    "Швейцария",
+    "Марокко"
+   ],
+   "options": [
+    "Берн",
+    "Рабат",
+    "Касабланка",
+    "Цюрих"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Столица Швейцарии — Берн, Марокко — Рабат. Цюрих и Касабланка — крупнейшие города этих стран, но не столицы.",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Литосфера",
+   "text": "Укажите верные пары «форма рельефа — процесс, её создавший».",
+   "options": [
+    "дельта — деятельность ледника",
+    "карстовая пещера — работа ветра",
+    "овраг — работа временных водных потоков",
+    "вулканический конус — выветривание",
+    "морена — деятельность ледника",
+    "бархан — работа ветра"
+   ],
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "explanation": "Карстовые пещеры создаёт растворение горных пород водой, дельты — отложения рек, вулканический конус — извержения (внутренние силы)."
+  },
+  {
+   "type": "multi",
+   "topic": "Атмосфера",
+   "text": "Укажите области, где преобладает высокое атмосферное давление.",
+   "options": [
+    "умеренные широты около 60° с.ш.",
+    "тропические широты (около 30° с.ш. и ю.ш.)",
+    "Арктика",
+    "экваториальные широты",
+    "умеренные широты около 60° ю.ш.",
+    "Антарктида"
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "Пояса высокого давления — у тропиков (нисходящий воздух) и у полюсов (холодный тяжёлый воздух); у экватора и около 60° широты — пояса низкого давления."
+  },
+  {
+   "type": "multi",
+   "topic": "Природные зоны",
+   "text": "Укажите верные утверждения о высотной поясности.",
+   "options": [
+    "Высотная поясность есть только в горах Евразии",
+    "С подъёмом в горы температура воздуха растёт",
+    "В горах полярных широт высотных поясов больше, чем в горах тропиков",
+    "Чем ближе горы к экватору и чем они выше, тем больше в них высотных поясов",
+    "Смена высотных поясов в горах идёт в порядке смены зон от полюсов к экватору",
+    "Нижний высотный пояс соответствует природной зоне у подножия гор"
+   ],
+   "answer": [
+    3,
+    5
+   ],
+   "explanation": "Высотные пояса начинаются с зоны у подножия; при подъёме холодает, и пояса сменяются так же, как зоны от экватора к полюсам. Больше всего поясов в высоких горах низких широт."
+  },
+  {
+   "type": "multi",
+   "topic": "Население",
+   "text": "Укажите верные утверждения о естественном движении населения.",
+   "options": [
+    "В большинстве экономически развитых стран естественный прирост низкий",
+    "Промилле — это одна сотая доля числа",
+    "Естественный прирост равен разности рождаемости и смертности",
+    "Миграции являются частью естественного движения населения",
+    "Превышение смертности над рождаемостью называют демографическим взрывом",
+    "Коэффициенты рождаемости и смертности обычно выражают в промилле (‰)"
+   ],
+   "answer": [
+    0,
+    2,
+    5
+   ],
+   "explanation": "Миграции — механическое движение населения; превышение смертности над рождаемостью — депопуляция; промилле — тысячная доля (‰)."
+  },
+  {
+   "type": "multi",
+   "topic": "Экономическая география Казахстана",
+   "text": "Укажите верные пары «город — ведущая отрасль промышленности».",
+   "options": [
+    "Атырау — выплавка меди",
+    "Аксу — производство ферросплавов",
+    "Темиртау — нефтепереработка",
+    "Усть-Каменогорск — цветная металлургия",
+    "Жезказган — производство алюминия",
+    "Балхаш — выплавка меди"
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": "Темиртау — центр чёрной металлургии, Атырау — нефтедобычи и нефтепереработки, Жезказган — медной промышленности."
+  }
+ ]
+}

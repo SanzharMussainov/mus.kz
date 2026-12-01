@@ -1,0 +1,180 @@
+{
+ "subject": "mathlit",
+ "variant": 3,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Покупка ноутбука",
+   "text": "Ерлан хочет купить ноутбук стоимостью 360 000 ₸. Магазин предлагает три способа оплаты:\n1) оплатить сразу всю сумму со скидкой 5 %;\n2) рассрочка на 12 месяцев без переплаты: цена делится на 12 равных ежемесячных платежей;\n3) кредит на 24 месяца: к цене ноутбука добавляется 18 % от неё, и вся сумма выплачивается 24 равными ежемесячными платежами."
+  },
+  {
+   "id": "c2",
+   "title": "Поездка на дачу",
+   "text": "Семья едет на автомобиле из города на дачу. Схема дорог с расстояниями показана на рисунке. Автомобиль расходует 8 л бензина на 100 км пути, литр бензина стоит 250 ₸.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 200\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"70\" y1=\"115\" x2=\"204.4\" y2=\"115\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"137.2\" y=\"103\" fill=\"currentColor\" text-anchor=\"middle\">96 км</text><line x1=\"204.4\" y1=\"115\" x2=\"398.2\" y2=\"59.4\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"295.3\" y=\"73.2\" fill=\"currentColor\" text-anchor=\"middle\">144 км</text><line x1=\"204.4\" y1=\"115\" x2=\"281.6\" y2=\"175.3\" stroke=\"currentColor\" stroke-width=\"3\"/><text x=\"273\" y=\"149.2\" fill=\"currentColor\" text-anchor=\"middle\">70 км</text><circle cx=\"70\" cy=\"115\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"204.4\" cy=\"115\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"398.2\" cy=\"59.4\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"281.6\" cy=\"175.3\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"70\" y=\"143\" fill=\"currentColor\" text-anchor=\"middle\">Город</text><text x=\"198.4\" y=\"141\" fill=\"currentColor\" text-anchor=\"end\">Развилка</text><text x=\"398.2\" y=\"45.4\" fill=\"currentColor\" text-anchor=\"middle\">Дача</text><text x=\"293.6\" y=\"180.3\" fill=\"currentColor\">Озеро</text></g></svg>"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Рассрочка",
+   "text": "Какой ежемесячный платёж будет у Ерлана при покупке в рассрочку?",
+   "options": [
+    "15 000 ₸",
+    "36 000 ₸",
+    "28 500 ₸",
+    "30 000 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "360 000 : 12 = 30 000 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Кредит",
+   "text": "Какой ежемесячный платёж будет у Ерлана, если он возьмёт кредит?",
+   "options": [
+    "15 000 ₸",
+    "17 700 ₸",
+    "2 700 ₸",
+    "18 000 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Сумма к выплате 360 000 · 1,18 = 424 800 ₸, ежемесячно 424 800 : 24 = 17 700 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Выбор выгодного варианта",
+   "text": "На сколько тенге больше заплатит Ерлан при покупке в кредит, чем при оплате всей суммы сразу?",
+   "options": [
+    "64 800 ₸",
+    "82 800 ₸",
+    "46 800 ₸",
+    "18 000 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В кредит: 424 800 ₸, сразу: 360 000 · 0,95 = 342 000 ₸. Разница 424 800 − 342 000 = 82 800 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Расход топлива",
+   "text": "Сколько тенге будет стоить бензин на поездку на дачу и обратно?",
+   "options": [
+    "4 800 ₸",
+    "12 000 ₸",
+    "7 680 ₸",
+    "9 600 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "До дачи 96 + 144 = 240 км, туда и обратно 480 км. Бензина нужно \\(480 \\cdot \\frac{8}{100} = 38{,}4\\) л, стоимость 38,4 · 250 = 9 600 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "context": "c2",
+   "topic": "Время и скорость",
+   "text": "Семья выехала в 9:20 и в пути ехала со скоростью 80 км/ч, а по дороге сделала одну остановку на 25 минут. Во сколько семья приехала на дачу?",
+   "options": [
+    "12:20",
+    "12:55",
+    "12:45",
+    "13:05"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "До дачи 96 + 144 = 240 км, время движения 240 : 80 = 3 ч. 9:20 + 3 ч + 25 мин = 12:45."
+  },
+  {
+   "type": "single",
+   "topic": "Налоги",
+   "text": "Цена товара вместе с НДС по ставке 16 % составляет 46 400 ₸. Какова цена товара без НДС?",
+   "options": [
+    "40 000 ₸",
+    "38 976 ₸",
+    "6 400 ₸",
+    "30 400 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Цена с НДС равна 116 % цены без НДС: 46 400 : 1,16 = 40 000 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Объём",
+   "text": "Аквариум имеет форму прямоугольного параллелепипеда, его размеры указаны на рисунке. В него налили воду так, что уровень воды на 5 см ниже верхнего края. Сколько литров воды в аквариуме?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"420\"><g font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"50,245 290,245 290,105 50,105\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"290,245 342,215 342,75 290,105\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"0\" stroke-linejoin=\"round\"/><polygon points=\"50,105 290,105 342,75 102,75\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linejoin=\"round\"/><line x1=\"102\" y1=\"215\" x2=\"102\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"102\" y1=\"215\" x2=\"342\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"50\" y1=\"245\" x2=\"102\" y2=\"215\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><polygon points=\"50,245 290,245 290,85 50,85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"50,85 102,55 342,55 290,85\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"290,245 342,215 342,55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"265\" fill=\"currentColor\" text-anchor=\"middle\">60 см</text><text x=\"42\" y=\"170\" fill=\"currentColor\" text-anchor=\"end\">40 см</text><text x=\"326\" y=\"246\" fill=\"currentColor\">30 см</text></g></svg>",
+   "options": [
+    "63 л",
+    "72 л",
+    "630 л",
+    "6,3 л"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Высота воды 40 − 5 = 35 см, объём 60 · 30 · 35 = 63 000 см³ = 63 л (1 л = 1 000 см³)."
+  },
+  {
+   "type": "single",
+   "topic": "Пропорции",
+   "text": "Для 4 порций плова нужно 600 г риса и 500 г мяса. Сколько граммов мяса нужно для 10 порций?",
+   "options": [
+    "1 250 г",
+    "1 500 г",
+    "1 000 г",
+    "2 000 г"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "На одну порцию 500 : 4 = 125 г мяса, на 10 порций 1 250 г."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Статистика",
+   "text": "На диаграмме показаны месячные зарплаты шести сотрудников небольшой фирмы (в тыс. ₸). Найдите медиану зарплат.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 270\" width=\"420\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"44\" y1=\"222\" x2=\"48\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"227\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"48\" y1=\"184.4\" x2=\"408\" y2=\"184.4\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"184.4\" x2=\"48\" y2=\"184.4\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"189.4\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">200</text><line x1=\"48\" y1=\"146.8\" x2=\"408\" y2=\"146.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"146.8\" x2=\"48\" y2=\"146.8\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"151.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">400</text><line x1=\"48\" y1=\"109.2\" x2=\"408\" y2=\"109.2\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"109.2\" x2=\"48\" y2=\"109.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"114.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">600</text><line x1=\"48\" y1=\"71.6\" x2=\"408\" y2=\"71.6\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"71.6\" x2=\"48\" y2=\"71.6\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"76.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">800</text><line x1=\"48\" y1=\"34\" x2=\"408\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"34\" x2=\"48\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"39\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">1 000</text><line x1=\"48\" y1=\"222\" x2=\"408\" y2=\"222\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"222\" x2=\"48\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"8\" y=\"16\" fill=\"currentColor\" font-size=\"13\">Зарплата, тыс. ₸</text><rect x=\"60\" y=\"175\" width=\"36\" height=\"47\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"78\" y=\"170\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">250</text><text x=\"78\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">№ 1</text><rect x=\"120\" y=\"163.7\" width=\"36\" height=\"58.3\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"138\" y=\"158.7\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">310</text><text x=\"138\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">№ 2</text><rect x=\"180\" y=\"169.4\" width=\"36\" height=\"52.6\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"198\" y=\"164.4\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">280</text><text x=\"198\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">№ 3</text><rect x=\"240\" y=\"52.8\" width=\"36\" height=\"169.2\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"258\" y=\"47.8\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">900</text><text x=\"258\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">№ 4</text><rect x=\"300\" y=\"173.1\" width=\"36\" height=\"48.9\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"318\" y=\"168.1\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">260</text><text x=\"318\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">№ 5</text><rect x=\"360\" y=\"165.6\" width=\"36\" height=\"56.4\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"378\" y=\"160.6\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">300</text><text x=\"378\" y=\"239\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">№ 6</text><text x=\"228\" y=\"264\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Сотрудник</text></g></svg>",
+   "options": [
+    "280 тыс. ₸",
+    "≈ 383 тыс. ₸",
+    "575 тыс. ₸",
+    "290 тыс. ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Упорядочим: 250, 260, 280, 300, 310, 900. Медиана — среднее двух центральных значений: (280 + 300) : 2 = 290."
+  },
+  {
+   "type": "single",
+   "topic": "Логические задачи",
+   "text": "В шахматном турнире каждый участник сыграл с каждым другим ровно одну партию. Всего было сыграно 45 партий. Сколько было участников?",
+   "options": [
+    "9",
+    "15",
+    "10",
+    "45"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Число партий равно \\(\\frac{n(n-1)}{2}\\). Из \\(\\frac{n(n-1)}{2} = 45\\) получаем \\(n(n-1) = 90\\), откуда \\(n = 10\\)."
+  }
+ ]
+}

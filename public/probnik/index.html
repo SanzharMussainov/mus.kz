@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Пробник ЕНТ MUS.KZ</title>
+<meta name="description" content="Бесплатный пробник ЕНТ онлайн от MUS.KZ: 10 вариантов в формате 2026 года, баллы и разбор ошибок сразу после теста.">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=2">
+<style>html,body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: an exam answer sheet on school graph paper — navy bar with timer, white question sheet, answer bubbles like the ENT form; the result is a teacher's red mark */
+:root {
+  --bg: #f5f7fb;
+  --paper: #ffffff;
+  --ink: #14233b;
+  --muted: #56667e;
+  --navy: #173e79;
+  --navy-deep: #0f2c59;
+  --on-navy: #ffffff;
+  --pen: #2b55c7;
+  --pen-soft: #e6edfb;
+  --apricot: #ffb66d;
+  --apricot-ink: #0f2c59;
+  --title: #173e79;
+  --red: #d33f36;
+  --red-soft: #fbe8e6;
+  --green: #1f7a4d;
+  --green-soft: #e3f3ea;
+  --amber: #a15c07;
+  --grid: #dfe8f5;
+  --rule: #dde5f0;
+  --sans: "Golos Text", "Segoe UI", Roboto, Arial, sans-serif;
+  --hand: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --title: #e5ecf7; --bg: #0c1424; --paper: #131f35; --ink: #e5ecf7; --muted: #9aabc4; --navy: #1b3a6e; --navy-deep: #0a1830; --on-navy: #ffffff;
+    --pen: #8fb0ff; --pen-soft: #1c2d50; --apricot: #ffb66d; --apricot-ink: #0f2c59; --red: #ff8076; --red-soft: #3a1c22;
+    --green: #5fd39a; --green-soft: #133126; --amber: #f0b45a; --grid: #1a2843; --rule: #26354f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --title: #e5ecf7; --bg: #0c1424; --paper: #131f35; --ink: #e5ecf7; --muted: #9aabc4; --navy: #1b3a6e; --navy-deep: #0a1830; --on-navy: #ffffff;
+  --pen: #8fb0ff; --pen-soft: #1c2d50; --apricot: #ffb66d; --apricot-ink: #0f2c59; --red: #ff8076; --red-soft: #3a1c22;
+  --green: #5fd39a; --green-soft: #133126; --amber: #f0b45a; --grid: #1a2843; --rule: #26354f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-text-size-adjust: 100%; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--navy-deep); }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+a { color: inherit; }
+.wrap {
+  width: 100%; max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; border-radius: 6px; }
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 46px; padding: 11px 20px; border-radius: 12px; border: 1.5px solid transparent;
+  font: 600 16px/1.2 var(--sans); text-decoration: none; text-align: center; cursor: pointer;
+  background: var(--navy); color: var(--on-navy);
+}
+.btn:hover { background: var(--navy-deep); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn-ghost { background: var(--paper); color: var(--pen); border-color: var(--rule); }
+.btn-ghost:hover { background: var(--paper); border-color: var(--pen); }
+.btn-apricot { background: var(--apricot); color: var(--apricot-ink); }
+.btn-apricot:hover { background: #ffc68a; }
+.btn-line { background: transparent; color: var(--on-navy); border-color: rgba(255,255,255,.45); }
+.btn-line:hover { background: transparent; border-color: #fff; }
+.btn-sm { min-height: 38px; padding: 7px 14px; font-size: 14px; border-radius: 10px; }
+
+/* header */
+.site-head { background: var(--navy-deep); color: var(--on-navy); }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding-block: 10px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; text-decoration: none; color: var(--on-navy); }
+.brand svg { width: 36px; height: 36px; border-radius: 9px; flex: none; }
+
+/* graph paper */
+.grid-paper {
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px; background-position: -1px -1px;
+}
+
+/* start */
+.start { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; align-items: start; padding-block: 48px 64px; }
+@media (max-width: 900px) { .start { grid-template-columns: 1fr; gap: 28px; padding-block: 28px 48px; } }
+.start h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.02; letter-spacing: -0.035em; color: var(--title); }
+.start .lead { margin-top: 18px; font-size: 19px; color: var(--muted); max-width: 46ch; }
+.facts { margin-top: 30px; border-top: 1px solid var(--rule); }
+.facts div { display: flex; align-items: baseline; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.facts div::after { content: ""; order: 1; flex: 1; border-bottom: 2px dotted var(--rule); transform: translateY(-5px); min-width: 16px; }
+.facts dt { font-weight: 500; }
+.facts dd { order: 2; margin: 0; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 520px) { .facts div { flex-direction: column; gap: 0; } .facts div::after { display: none; } .facts dd { white-space: normal; font-size: 15px; } }
+.start > * { min-width: 0; }
+.scoring { margin-top: 22px; color: var(--muted); font-size: 15px; display: grid; gap: 4px; }
+.setup { border: 1.5px solid var(--rule); border-radius: 20px; padding: 28px; display: grid; gap: 22px; box-shadow: 0 18px 40px -24px rgba(23,62,121,.35); }
+@media (max-width: 520px) { .setup { padding: 20px 16px; } }
+.step { display: grid; gap: 10px; }
+.step-title { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; }
+.step-title i { font-style: normal; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--pen); color: var(--pen); font: 700 20px/1 var(--hand); background: var(--paper); flex: none; }
+.variants { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; }
+@media (max-width: 520px) { .variants { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.variants label { display: grid; place-items: center; height: 44px; border-radius: 10px; border: 1.5px solid var(--rule); background: var(--paper); cursor: pointer; font-weight: 600; font-variant-numeric: tabular-nums; }
+.variants label:has(input:checked) { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
+.variants input, .choice input { position: absolute; opacity: 0; pointer-events: none; }
+.choices { display: grid; gap: 8px; }
+.choices.two { grid-template-columns: 1fr 1fr; }
+@media (max-width: 520px) { .choices.two { grid-template-columns: 1fr; } }
+.choice { position: relative; display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border-radius: 12px; border: 1.5px solid var(--rule); background: var(--paper); cursor: pointer; }
+.choice:has(input:checked) { border-color: var(--pen); background: var(--pen-soft); }
+.choice:has(input:focus-visible) { outline: 3px solid var(--pen); outline-offset: 2px; }
+.choice .dot { flex: none; width: 20px; height: 20px; margin-top: 2px; border-radius: 50%; border: 2px solid var(--pen); background: var(--paper); }
+.choice:has(input:checked) .dot { background: var(--pen); box-shadow: inset 0 0 0 3px var(--paper); }
+.choice strong { display: block; font-weight: 600; }
+.choice small { display: block; color: var(--muted); font-size: 14px; }
+select, input[type="text"], textarea {
+  font: inherit; font-size: 16px; color: var(--ink); background: var(--paper);
+  border: 1.5px solid var(--rule); border-radius: 10px; padding: 10px 12px; width: 100%;
+}
+.error { color: var(--red); font-weight: 500; }
+.resume { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 14px 16px; border-radius: 14px; background: var(--pen-soft); margin-top: 26px; }
+
+/* test bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--navy-deep); color: var(--on-navy); }
+.bar .wrap { display: grid; gap: 10px; padding-block: 10px 0; }
+.bar-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.bar-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.bar-title svg { width: 32px; height: 32px; border-radius: 8px; flex: none; }
+.bar-title strong { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-actions { display: flex; align-items: center; gap: 10px; }
+.timer { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--apricot); color: var(--apricot-ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+.timer.low { background: #ff7a70; color: #2b0a07; }
+.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: none; display: inline-flex; align-items: baseline; gap: 6px; padding: 10px 14px 11px; font: 500 15px/1.2 var(--sans);
+  background: transparent; color: rgba(255,255,255,.72); border: 0; border-bottom: 3px solid transparent; cursor: pointer;
+}
+.tab:hover { color: #fff; }
+.tab .cnt { font-size: 13px; opacity: .8; font-variant-numeric: tabular-nums; }
+.tab[aria-selected="true"] { color: #fff; border-bottom-color: var(--apricot); font-weight: 600; }
+
+/* question */
+.test-grid { display: grid; grid-template-columns: minmax(0, 1fr) 272px; gap: 24px; align-items: start; padding-block: 24px 56px; }
+@media (max-width: 900px) { .test-grid { grid-template-columns: 1fr; padding-block: 16px 40px; } }
+.sheet { background: var(--paper); border: 1.5px solid var(--rule); border-radius: 18px; padding: 26px 28px 24px; display: grid; gap: 18px; min-width: 0; }
+@media (max-width: 520px) { .sheet { padding: 18px 16px; border-radius: 14px; } }
+.qhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.qnum { display: flex; align-items: baseline; gap: 10px; }
+.qnum b { font: 700 34px/1 var(--hand); color: var(--pen); }
+.qnum span { color: var(--muted); font-size: 15px; }
+.pts { font-size: 14px; color: var(--muted); }
+.instr { font-size: 15px; color: var(--muted); font-style: italic; }
+.context { border-left: 3px solid var(--pen); background: var(--pen-soft); border-radius: 0 12px 12px 0; padding: 14px 16px; display: grid; gap: 8px; max-height: 420px; overflow-y: auto; }
+.context .ctitle { font-weight: 700; }
+.pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.qtext { font-size: 18px; line-height: 1.6; }
+.figure { display: flex; justify-content: center; padding: 6px 0; color: var(--ink); overflow-x: auto; }
+.figure svg { max-width: 100%; height: auto; }
+pre.code { margin: 0; font-family: var(--mono); font-size: 14px; line-height: 1.55; background: var(--bg); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; overflow-x: auto; white-space: pre; }
+.options { display: grid; gap: 8px; }
+.opt { position: relative; display: flex; gap: 14px; align-items: center; padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--rule); background: var(--paper); cursor: pointer; }
+.opt:hover { border-color: var(--pen); }
+.opt input { position: absolute; opacity: 0; pointer-events: none; }
+.opt:has(input:focus-visible) { outline: 3px solid var(--pen); outline-offset: 2px; }
+.bubble { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--pen); color: var(--pen); font-weight: 700; font-size: 15px; background: var(--paper); }
+.opt.square .bubble { border-radius: 8px; }
+.opt:has(input:checked) { border-color: var(--pen); background: var(--pen-soft); }
+.opt:has(input:checked) .bubble { background: var(--pen); color: var(--paper); }
+.otext { min-width: 0; overflow-wrap: anywhere; }
+.match-opts { display: grid; gap: 6px; padding: 12px 14px; border-radius: 12px; background: var(--bg); }
+.match-opts div { display: flex; gap: 10px; }
+.match-opts b { color: var(--pen); min-width: 1.4em; }
+.match-row { display: grid; gap: 8px; padding: 12px 0; border-top: 1px solid var(--rule); }
+.match-row:first-of-type { border-top: 0; }
+.match-row .mlabel { font-weight: 600; }
+.match-row .mlabel b { color: var(--pen); margin-right: 6px; }
+.match-bubbles { display: flex; gap: 8px; flex-wrap: wrap; }
+.match-bubbles label { position: relative; cursor: pointer; }
+.match-bubbles input { position: absolute; opacity: 0; pointer-events: none; }
+.match-bubbles label:has(input:checked) .bubble { background: var(--pen); color: var(--paper); }
+.match-bubbles label:has(input:focus-visible) .bubble { outline: 3px solid var(--pen); outline-offset: 2px; }
+.qnav { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-top: 4px; }
+
+/* side */
+.side { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 122px); display: grid; gap: 14px; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 18px; padding: 18px; }
+@media (max-width: 900px) { .side { position: static; } }
+.side h3 { font-size: 16px; }
+.dots { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; }
+@media (max-width: 900px) { .dots { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+.dots button { aspect-ratio: 1; border-radius: 50%; border: 1.5px solid var(--rule); background: var(--paper); color: var(--muted); font: 600 12px/1 var(--sans); font-variant-numeric: tabular-nums; cursor: pointer; padding: 0; }
+.dots button.done { background: var(--pen); border-color: var(--pen); color: var(--paper); }
+.dots button.cur { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--apricot); }
+.side .progress { font-size: 14px; color: var(--muted); }
+
+/* modal */
+.modal { position: fixed; inset: 0; z-index: 40; background: rgba(10, 22, 44, .55); display: grid; place-items: center; padding: 16px; }
+.modal .box { background: var(--paper); border-radius: 18px; padding: 24px; max-width: 440px; width: 100%; display: grid; gap: 14px; }
+.modal .row { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+
+/* result */
+.result { display: grid; gap: 28px; padding-block: 32px 64px; }
+.mark-sheet { border-radius: 18px; border: 1.5px solid var(--rule); padding: 28px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 32px; align-items: center; }
+@media (max-width: 720px) { .mark-sheet { grid-template-columns: 1fr; gap: 16px; padding: 20px 16px; } }
+.mark { position: relative; display: grid; place-items: center; width: 210px; height: 170px; color: var(--red); }
+.mark svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mark b { font: 700 92px/1 var(--hand); transform: rotate(-6deg); font-variant-numeric: tabular-nums; }
+.mark small { position: absolute; right: 6px; bottom: 6px; font: 600 26px/1 var(--hand); transform: rotate(-6deg); }
+.mark-side { display: grid; gap: 10px; }
+.mark-side h1 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; }
+.verdict { font-size: 17px; color: var(--muted); max-width: 52ch; }
+.scores { width: 100%; border-collapse: collapse; }
+.scores th, .scores td { padding: 9px 10px; border-bottom: 1px solid var(--rule); text-align: left; }
+.scores th { font-size: 13px; color: var(--muted); font-weight: 600; }
+.scores td.n, .scores th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.scores tr:last-child td { border-bottom: 0; }
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.pill.ok { background: var(--green-soft); color: var(--green); }
+.pill.bad { background: var(--red-soft); color: var(--red); }
+.table-wrap { overflow-x: auto; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 18px; padding: 6px 12px; }
+.cta { background: var(--navy-deep); color: var(--on-navy); border-radius: 20px; padding: 28px; display: grid; gap: 14px; }
+@media (max-width: 520px) { .cta { padding: 20px 16px; } }
+.cta h2 { font-size: clamp(22px, 3vw, 28px); }
+.cta p { color: rgba(255,255,255,.8); max-width: 60ch; }
+.cta .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cta details { color: rgba(255,255,255,.85); }
+.cta summary { cursor: pointer; font-size: 15px; }
+.cta textarea { margin-top: 10px; min-height: 9em; font-family: var(--mono); font-size: 13px; background: rgba(255,255,255,.06); color: #fff; border-color: rgba(255,255,255,.25); }
+.copy-msg { font-size: 14px; color: var(--apricot); }
+.review-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.toggle { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 15px; }
+.toggle input { width: 18px; height: 18px; accent-color: var(--pen); }
+.review { display: grid; gap: 12px; }
+.review > details { background: var(--paper); border: 1.5px solid var(--rule); border-radius: 16px; }
+.review > details > summary { cursor: pointer; padding: 14px 18px; font-weight: 600; display: flex; justify-content: space-between; gap: 12px; }
+.items { display: grid; gap: 12px; padding: 0 18px 18px; }
+.ritem { border: 1px solid var(--rule); border-left-width: 4px; border-radius: 12px; padding: 14px 16px; display: grid; gap: 10px; }
+.ritem.r-ok { border-left-color: var(--green); }
+.ritem.r-part { border-left-color: var(--amber); }
+.ritem.r-bad { border-left-color: var(--red); }
+.ritem .meta { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+.ropts { display: grid; gap: 4px; font-size: 16px; }
+.ropt { display: flex; gap: 10px; align-items: baseline; }
+.ropt .mk { width: 1.2em; flex: none; text-align: center; }
+.ropt.correct { color: var(--green); font-weight: 600; }
+.ropt.wrong { color: var(--red); }
+.explain { background: var(--bg); border-radius: 10px; padding: 10px 12px; font-size: 16px; }
+.explain b { color: var(--pen); }
+.foot { padding-block: 24px 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule); }
+mjx-container { font-size: 108% !important; }
+mjx-container[display="false"] { margin: 0 .08em; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+    svg: { fontCache: 'global' },
+    options: { enableMenu: false },
+    startup: {
+      typeset: false,
+      pageReady: function () {
+        var q = window.__mjQueue || []; window.__mjQueue = [];
+        return MathJax.startup.defaultPageReady().then(function () {
+          q.forEach(function (el) { if (el.isConnected) MathJax.typesetPromise([el]).catch(function () {}); });
+        });
+      }
+    }
+  };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js" async></script>
+
+<script>
+(function () {
+  var CONFIG = {
+    formUrl: 'https://forms.gle/sQU8Ba7ngVowuxZM9',
+    channelUrl: 'https://t.me/+XStYs5VgwLRmOTcy'
+  };
+  var LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#173e79"/><path d="M64 24H36v7l13 19-13 19v7h28v-9H48l12-17-12-17h16z" fill="#ffb66d"/><path d="M30 25c-9-7-10 5-10 13v27c0 10-2 16-9 10M74 25c9 0 7 8 7 15 0 6 3 10 8 10-5 0-8 4-8 10 0 7 2 15-7 15" fill="none" stroke="#fff8ed" stroke-width="5" stroke-linecap="round"/></svg>';
+
+  var KEY = 'mus-ent-probnik-v2';
+  var FULL_MINUTES = 240;
+  var SUBJ = {
+    history:     { name: 'История Казахстана', short: 'История', max: 20, thr: 5, n: 20 },
+    mathlit:     { name: 'Математическая грамотность', short: 'Мат. грамотность', max: 10, thr: 3, n: 10 },
+    reading:     { name: 'Грамотность чтения', short: 'Чтение', max: 10, thr: 3, n: 10 },
+    math:        { name: 'Математика', short: 'Математика', max: 50, thr: 5, n: 40 },
+    physics:     { name: 'Физика', short: 'Физика', max: 50, thr: 5, n: 40 },
+    geography:   { name: 'География', short: 'География', max: 50, thr: 5, n: 40 },
+    informatics: { name: 'Информатика', short: 'Информатика', max: 50, thr: 5, n: 40 }
+  };
+  var PAIRS = [
+    { id: 'mf', name: 'Математика и физика', subj: ['math', 'physics'] },
+    { id: 'mg', name: 'Математика и география', subj: ['math', 'geography'] },
+    { id: 'mi', name: 'Математика и информатика', subj: ['math', 'informatics'] }
+  ];
+  var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
+  var INSTR = {
+    single: 'Выберите один правильный ответ из четырёх.',
+    multi: 'Выберите один или несколько правильных ответов.',
+    match: 'Установите соответствие: для каждой строки выберите номер ответа.'
+  };
+
+  var app = document.getElementById('app');
+  var st = null, data = {}, timerId = null, ui = {};
+
+  function save() { try { if (st) localStorage.setItem(KEY, JSON.stringify(st)); else localStorage.removeItem(KEY); } catch (e) {} }
+  function load() { try { var s = localStorage.getItem(KEY); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+
+  function h(tag, attrs, kids) {
+    var el = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      var v = attrs[k];
+      if (v === null || v === undefined || v === false) return;
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = v;
+      else if (k.slice(0, 2) === 'on') el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? '' : v);
+    });
+    (kids || []).forEach(function (c) { if (c !== null && c !== undefined && c !== false) el.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return el;
+  }
+  function raw(tag, cls, html) { var el = document.createElement(tag); el.className = cls; el.innerHTML = html; return el; }
+  function isSvg(s) { return typeof s === 'string' && /^\s*<svg[\s>]/.test(s) && !/<script|\son\w+\s*=|href/i.test(s); }
+  function figure(svg) { return isSvg(svg) ? raw('div', 'figure', svg) : null; }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function clear() { app.textContent = ''; }
+  function plural(n, a, b, c) { var m = n % 10, mm = n % 100; if (m === 1 && mm !== 11) return a; if (m >= 2 && m <= 4 && (mm < 10 || mm >= 20)) return b; return c; }
+  function typeset(el) {
+    if (!el || !el.isConnected) return;
+    if (window.MathJax && MathJax.typesetPromise && MathJax.startup && MathJax.startup.document) {
+      MathJax.typesetPromise([el]).catch(function () {});
+    } else { (window.__mjQueue = window.__mjQueue || []).push(el); }
+  }
+  function pairName() { return PAIRS.filter(function (p) { return p.id === st.pair; })[0].name; }
+
+  // ---------- scoring ----------
+  function maxPoints(q) { return q.type === 'multi' ? 2 : q.type === 'match' ? q.items.length : 1; }
+  function isAnswered(q, sel) {
+    if (!sel) return false;
+    if (q.type === 'match') return sel.length === q.items.length && sel.every(function (x) { return x !== null && x >= 0; });
+    return sel.length > 0;
+  }
+  function points(q, sel) {
+    if (!sel || !sel.length) return 0;
+    var ans = q.answer;
+    if (q.type === 'single') return (sel.length === 1 && sel[0] === ans[0]) ? 1 : 0;
+    if (q.type === 'match') { var p = 0; ans.forEach(function (a, i) { if (sel[i] === a) p++; }); return p; }
+    var errs = 0;
+    sel.forEach(function (s) { if (ans.indexOf(s) < 0) errs++; });
+    ans.forEach(function (a) { if (sel.indexOf(a) < 0) errs++; });
+    return errs === 0 ? 2 : errs === 1 ? 1 : 0;
+  }
+  function subjectScore(code) {
+    var qs = data[code].questions, a = st.answers[code] || {}, s = 0, m = 0;
+    qs.forEach(function (q, i) { s += points(q, a[i]); m += maxPoints(q); });
+    return { score: s, max: m };
+  }
+  function answeredCount(code) {
+    var qs = data[code].questions, a = st.answers[code] || {};
+    return qs.filter(function (q, i) { return isAnswered(q, a[i]); }).length;
+  }
+
+  // ---------- data ----------
+  function loadAll() {
+    return Promise.all(st.subjects.map(function (c) {
+      return fetch('data/v' + pad(st.variant) + '/' + c + '.json', { cache: 'no-store' }).then(function (r) {
+        if (!r.ok) throw new Error('missing'); return r.json();
+      }).then(function (j) { data[c] = j; });
+    }));
+  }
+
+  function header() {
+    var head = h('header', { class: 'site-head' });
+    var w = h('div', { class: 'wrap' });
+    var brand = h('a', { class: 'brand', href: '/', 'aria-label': 'MUS.KZ — на главную' });
+    brand.innerHTML = LOGO; brand.appendChild(document.createTextNode('MUS.KZ'));
+    w.appendChild(brand);
+    w.appendChild(h('a', { class: 'btn btn-line btn-sm', href: CONFIG.channelUrl, target: '_blank', rel: 'noopener' }, ['Telegram-канал']));
+    head.appendChild(w);
+    return head;
+  }
+
+  // ---------- start ----------
+  function renderStart(errMsg) {
+    stopTimer(); clear();
+    var prev = load();
+    var form = { variant: 1, mode: 'full', pair: 'mf', single: 'math', name: '' };
+    app.appendChild(header());
+    var main = h('main', { class: 'wrap start' });
+
+    var left = h('section', null, [
+      h('h1', { text: 'Пробник ЕНТ' }),
+      h('p', { class: 'lead', text: 'Вариант в формате Национального центра тестирования: пять предметов, 120 заданий и четыре часа. Баллы и разбор каждого задания вы увидите сразу после теста.' })
+    ]);
+    var facts = h('dl', { class: 'facts' });
+    [['История Казахстана', '20 заданий, 20 баллов'], ['Математическая грамотность', '10 заданий, 10 баллов'], ['Грамотность чтения', '10 заданий, 10 баллов'],
+     ['Первый профильный предмет', '40 заданий, 50 баллов'], ['Второй профильный предмет', '40 заданий, 50 баллов']].forEach(function (r) {
+      facts.appendChild(h('div', null, [h('dt', { text: r[0] }), h('dd', { text: r[1] })]));
+    });
+    left.appendChild(facts);
+    left.appendChild(h('div', { class: 'scoring' }, [
+      h('p', { text: 'В профильных предметах задания 31–35 на соответствие (до 2 баллов), 36–40 с одним или несколькими ответами (до 2 баллов).' }),
+      h('p', { text: 'Калькулятор не нужен: на ЕНТ им пользоваться нельзя.' })
+    ]));
+    if (prev && prev.screen === 'test') {
+      left.appendChild(h('div', { class: 'resume' }, [
+        h('span', { text: 'Есть незаконченный тест, вариант ' + prev.variant + '.' }),
+        h('div', { class: 'actions', style: 'display:flex;gap:8px;flex-wrap:wrap' }, [
+          h('button', { type: 'button', class: 'btn btn-sm', onclick: function () { st = prev; startLoaded(); } }, ['Продолжить']),
+          h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: function () { st = null; save(); renderStart(); } }, ['Начать заново'])
+        ])
+      ]));
+    } else if (prev && prev.screen === 'result') {
+      left.appendChild(h('div', { class: 'resume' }, [
+        h('span', { text: 'Ваш последний результат: вариант ' + prev.variant + '.' }),
+        h('button', { type: 'button', class: 'btn btn-ghost btn-sm', onclick: function () { st = prev; startLoaded(); } }, ['Открыть результат'])
+      ]));
+    }
+    main.appendChild(left);
+
+    var setup = h('section', { class: 'setup grid-paper', 'aria-label': 'Настройка пробника' });
+    function stepTitle(n, t) { return h('div', { class: 'step-title' }, [h('i', { text: String(n) }), t]); }
+
+    var vgrid = h('div', { class: 'variants', role: 'radiogroup', 'aria-label': 'Вариант' });
+    for (var v = 1; v <= 10; v++) (function (v) {
+      var inp = h('input', { type: 'radio', name: 'variant', id: 'f-v' + v, value: String(v) });
+      inp.checked = v === 1;
+      inp.addEventListener('change', function () { form.variant = v; });
+      vgrid.appendChild(h('label', { for: 'f-v' + v }, [inp, String(v)]));
+    })(v);
+    setup.appendChild(h('div', { class: 'step' }, [stepTitle(1, 'Выберите вариант'), vgrid]));
+
+    var pairStep = h('div', { class: 'step' });
+    var singleStep = h('div', { class: 'step', hidden: true });
+    function choice(name, id, val, title, sub, checked, onPick) {
+      var inp = h('input', { type: 'radio', name: name, id: id, value: val });
+      inp.checked = !!checked;
+      inp.addEventListener('change', onPick);
+      return h('label', { class: 'choice', for: id }, [inp, h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', null, [h('strong', { text: title }), sub ? h('small', { text: sub }) : null])]);
+    }
+    setup.appendChild(h('div', { class: 'step' }, [stepTitle(2, 'Режим'), h('div', { class: 'choices two' }, [
+      choice('mode', 'f-m-full', 'full', 'Полный ЕНТ', '5 предметов, таймер на 4 часа', true, function () { form.mode = 'full'; pairStep.hidden = false; singleStep.hidden = true; }),
+      choice('mode', 'f-m-single', 'single', 'Один предмет', 'Тренировка без таймера', false, function () { form.mode = 'single'; pairStep.hidden = true; singleStep.hidden = false; })
+    ])]));
+    var pc = h('div', { class: 'choices' });
+    PAIRS.forEach(function (p, i) { pc.appendChild(choice('pair', 'f-p-' + p.id, p.id, p.name, null, i === 0, function () { form.pair = p.id; })); });
+    pairStep.appendChild(stepTitle(3, 'Профильные предметы')); pairStep.appendChild(pc);
+    setup.appendChild(pairStep);
+    var sel = h('select', { id: 'f-single', 'aria-label': 'Предмет' });
+    Object.keys(SUBJ).forEach(function (c) { sel.appendChild(h('option', { value: c, text: SUBJ[c].name + ', ' + SUBJ[c].n + ' заданий' })); });
+    sel.value = 'math';
+    sel.addEventListener('change', function () { form.single = sel.value; });
+    singleStep.appendChild(stepTitle(3, 'Предмет')); singleStep.appendChild(sel);
+    setup.appendChild(singleStep);
+
+    var nameIn = h('input', { type: 'text', id: 'f-name', maxlength: '60', autocomplete: 'name', placeholder: 'Например, Айдана К.' });
+    nameIn.addEventListener('input', function () { form.name = nameIn.value; });
+    setup.appendChild(h('div', { class: 'step' }, [h('label', { for: 'f-name', class: 'step-title', text: 'Имя для результата' }), nameIn]));
+
+    var go = h('button', { type: 'button', class: 'btn', onclick: function () {
+      go.disabled = true; go.textContent = 'Загружаем задания…';
+      var subjects = form.mode === 'full'
+        ? ['history', 'mathlit', 'reading'].concat(PAIRS.filter(function (p) { return p.id === form.pair; })[0].subj)
+        : [form.single];
+      st = { screen: 'test', variant: form.variant, mode: form.mode, pair: form.pair, name: (form.name || '').trim(),
+             subjects: subjects, answers: {}, cur: { s: 0, q: 0 }, startedAt: null, finishedAt: null };
+      data = {};
+      loadAll().then(function () { st.startedAt = Date.now(); save(); renderTest(); window.scrollTo(0, 0); })
+        .catch(function () { st = null; renderStart('Не удалось загрузить задания варианта ' + form.variant + '. Проверьте интернет и попробуйте ещё раз.'); });
+    } }, ['Начать тест']);
+    setup.appendChild(h('div', { class: 'step' }, [go, errMsg ? h('p', { class: 'error', role: 'alert', text: errMsg }) : null]));
+    main.appendChild(setup);
+    app.appendChild(main);
+    app.appendChild(h('footer', { class: 'wrap foot' }, [h('p', { text: 'Ответы сохраняются в этом браузере. Если страница закроется, тест можно продолжить.' })]));
+  }
+
+  function startLoaded() {
+    clear(); app.appendChild(header());
+    app.appendChild(h('main', { class: 'wrap', style: 'padding-block:40px' }, [h('p', { class: 'muted', text: 'Загружаем задания…' })]));
+    data = {};
+    loadAll().then(function () { if (st.screen === 'result') renderResult(); else renderTest(); })
+      .catch(function () { st = null; save(); renderStart('Не удалось загрузить задания этого варианта.'); });
+  }
+
+  // ---------- test ----------
+  function remaining() { return FULL_MINUTES * 60000 - (Date.now() - st.startedAt); }
+  function fmtTime(ms) { var s = Math.max(0, Math.floor(ms / 1000)); return Math.floor(s / 3600) + ':' + pad(Math.floor((s % 3600) / 60)) + ':' + pad(s % 60); }
+  function stopTimer() { if (timerId) { clearInterval(timerId); timerId = null; } }
+
+  function renderTest() {
+    stopTimer(); clear();
+    var bar = h('div', { class: 'bar' }), w = h('div', { class: 'wrap' });
+    var t = h('div', { class: 'bar-title' }); t.innerHTML = LOGO;
+    t.appendChild(h('strong', { text: 'Вариант ' + st.variant + ', ' + (st.mode === 'full' ? pairName().toLowerCase() : SUBJ[st.subjects[0]].name.toLowerCase()) }));
+    ui.timer = h('span', { class: 'timer', role: 'timer', 'aria-label': 'Осталось времени' });
+    w.appendChild(h('div', { class: 'bar-top' }, [t, h('div', { class: 'bar-actions' }, [st.mode === 'full' ? ui.timer : null,
+      h('button', { type: 'button', class: 'btn btn-apricot btn-sm', onclick: confirmFinish }, ['Завершить тест'])])]));
+    ui.tabs = h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Предметы' });
+    w.appendChild(ui.tabs); bar.appendChild(w); app.appendChild(bar);
+
+    var grid = h('main', { class: 'wrap test-grid' });
+    ui.q = h('section', { class: 'sheet', 'aria-live': 'polite' });
+    ui.side = h('aside', { class: 'side', 'aria-label': 'Номера заданий' });
+    grid.appendChild(ui.q); grid.appendChild(ui.side); app.appendChild(grid);
+
+    if (st.mode === 'full') {
+      var tick = function () {
+        var r = remaining();
+        ui.timer.textContent = fmtTime(r);
+        ui.timer.className = 'timer' + (r < 10 * 60000 ? ' low' : '');
+        if (r <= 0) { stopTimer(); finish(); }
+      };
+      tick(); timerId = setInterval(tick, 1000);
+    }
+    renderTabs(); renderQuestion();
+  }
+
+  function renderTabs() {
+    ui.tabs.textContent = '';
+    st.subjects.forEach(function (c, i) {
+      var b = h('button', { type: 'button', class: 'tab', role: 'tab', 'aria-selected': String(i === st.cur.s), onclick: function () { go(i, 0); } },
+        [SUBJ[c].short, h('span', { class: 'cnt', text: answeredCount(c) + '/' + data[c].questions.length })]);
+      ui.tabs.appendChild(b);
+      if (i === st.cur.s) {
+        var left = b.offsetLeft - ui.tabs.offsetLeft;
+        if (left < ui.tabs.scrollLeft || left + b.offsetWidth > ui.tabs.scrollLeft + ui.tabs.clientWidth) ui.tabs.scrollLeft = Math.max(0, left - 16);
+      }
+    });
+  }
+
+  function go(s, q) {
+    st.cur = { s: s, q: q }; save(); renderTabs(); renderQuestion();
+    var top = ui.q.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * 0.5) window.scrollTo({ top: window.scrollY + top - 140 });
+  }
+
+  function contextFor(code, q) {
+    if (!q.context) return null;
+    var cs = data[code].contexts || [];
+    for (var i = 0; i < cs.length; i++) if (cs[i].id === q.context) return cs[i];
+    return null;
+  }
+
+  function renderQuestion() {
+    var code = st.subjects[st.cur.s], qs = data[code].questions, qi = st.cur.q, q = qs[qi];
+    var ans = (st.answers[code] = st.answers[code] || {});
+    var sel = ans[qi] || [];
+    ui.q.textContent = '';
+    ui.q.appendChild(h('div', { class: 'qhead' }, [
+      h('div', { class: 'qnum' }, [h('b', { text: String(qi + 1) }), h('span', { text: SUBJ[code].name + ', задание ' + (qi + 1) + ' из ' + qs.length })]),
+      h('span', { class: 'pts', text: maxPoints(q) === 1 ? '1 балл' : 'до 2 баллов' })
+    ]));
+    ui.q.appendChild(h('p', { class: 'instr', text: INSTR[q.type] || INSTR.single }));
+    var ctx = contextFor(code, q);
+    if (ctx) ui.q.appendChild(h('div', { class: 'context' }, [ctx.title ? h('div', { class: 'ctitle', text: ctx.title }) : null, h('div', { class: 'pre', text: ctx.text }), figure(ctx.figure)]));
+    ui.q.appendChild(h('div', { class: 'qtext pre', text: q.text }));
+    var fig = figure(q.figure); if (fig) ui.q.appendChild(fig);
+    if (q.code) ui.q.appendChild(h('pre', { class: 'code', text: q.code }));
+
+    function commit(v) { ans[qi] = v; save(); renderTabs(); renderSide(); }
+
+    if (q.type === 'match') {
+      var cur = sel.length ? sel.slice() : q.items.map(function () { return -1; });
+      var list = h('div', { class: 'match-opts' });
+      q.options.forEach(function (o, oi) { list.appendChild(h('div', null, [h('b', { text: (oi + 1) + ')' }), h('span', { class: 'otext', text: String(o) })])); });
+      ui.q.appendChild(list);
+      var box = h('div');
+      q.items.forEach(function (it, ii) {
+        var row = h('div', { class: 'match-row', role: 'radiogroup', 'aria-label': 'Строка ' + LETTERS[ii] });
+        row.appendChild(h('div', { class: 'mlabel' }, [h('b', { text: LETTERS[ii] + ')' }), h('span', { text: String(it) })]));
+        var bb = h('div', { class: 'match-bubbles' });
+        q.options.forEach(function (o, oi) {
+          var inp = h('input', { type: 'radio', name: 'm-' + code + '-' + qi + '-' + ii, id: 'm-' + code + '-' + qi + '-' + ii + '-' + oi, 'aria-label': LETTERS[ii] + ', ответ ' + (oi + 1) });
+          inp.checked = cur[ii] === oi;
+          inp.addEventListener('change', function () { cur[ii] = oi; commit(cur.slice()); });
+          bb.appendChild(h('label', { for: inp.id }, [inp, h('span', { class: 'bubble', text: String(oi + 1) })]));
+        });
+        row.appendChild(bb); box.appendChild(row);
+      });
+      ui.q.appendChild(box);
+    } else {
+      var multi = q.type === 'multi';
+      var opts = h('div', { class: 'options', role: multi ? 'group' : 'radiogroup', 'aria-label': 'Варианты ответа' });
+      q.options.forEach(function (o, oi) {
+        var id = 'o-' + code + '-' + qi + '-' + oi;
+        var inp = h('input', { type: multi ? 'checkbox' : 'radio', name: 'q-' + code + '-' + qi, id: id });
+        inp.checked = sel.indexOf(oi) >= 0;
+        inp.addEventListener('change', function () {
+          var c = (ans[qi] || []).slice();
+          if (multi) { if (inp.checked) { if (c.indexOf(oi) < 0) c.push(oi); } else c = c.filter(function (x) { return x !== oi; }); c.sort(); }
+          else c = [oi];
+          commit(c);
+        });
+        opts.appendChild(h('label', { class: 'opt' + (multi ? ' square' : ''), for: id }, [inp, h('span', { class: 'bubble', text: LETTERS[oi] }), h('span', { class: 'otext', text: String(o) })]));
+      });
+      ui.q.appendChild(opts);
+    }
+
+    var isFirst = st.cur.s === 0 && qi === 0;
+    var isLast = st.cur.s === st.subjects.length - 1 && qi === qs.length - 1;
+    ui.q.appendChild(h('div', { class: 'qnav' }, [
+      h('button', { type: 'button', class: 'btn btn-ghost', disabled: isFirst, onclick: function () {
+        if (qi > 0) go(st.cur.s, qi - 1); else go(st.cur.s - 1, data[st.subjects[st.cur.s - 1]].questions.length - 1);
+      } }, ['Предыдущее']),
+      h('button', { type: 'button', class: 'btn', onclick: function () {
+        if (qi < qs.length - 1) go(st.cur.s, qi + 1);
+        else if (st.cur.s < st.subjects.length - 1) go(st.cur.s + 1, 0);
+        else confirmFinish();
+      } }, [isLast ? 'Завершить тест' : 'Следующее задание'])
+    ]));
+    renderSide();
+    typeset(ui.q);
+  }
+
+  function renderSide() {
+    var code = st.subjects[st.cur.s], qs = data[code].questions, a = st.answers[code] || {};
+    ui.side.textContent = '';
+    ui.side.appendChild(h('h3', { text: SUBJ[code].name }));
+    var g = h('div', { class: 'dots' });
+    qs.forEach(function (q, i) {
+      var done = isAnswered(q, a[i]);
+      g.appendChild(h('button', { type: 'button', class: (done ? 'done' : '') + (i === st.cur.q ? ' cur' : ''),
+        'aria-label': 'Задание ' + (i + 1) + (done ? ', есть ответ' : ''), 'aria-current': i === st.cur.q ? 'true' : null,
+        onclick: function () { go(st.cur.s, i); } }, [String(i + 1)]));
+    });
+    ui.side.appendChild(g);
+    var total = 0, done = 0;
+    st.subjects.forEach(function (c) { total += data[c].questions.length; done += answeredCount(c); });
+    ui.side.appendChild(h('p', { class: 'progress num', text: 'Отвечено ' + done + ' из ' + total }));
+  }
+
+  function confirmFinish() {
+    var total = 0, done = 0;
+    st.subjects.forEach(function (c) { total += data[c].questions.length; done += answeredCount(c); });
+    var left = total - done;
+    var modal = h('div', { class: 'modal', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'mt' });
+    var close = function () { modal.remove(); document.removeEventListener('keydown', esc); };
+    function esc(e) { if (e.key === 'Escape') close(); }
+    modal.appendChild(h('div', { class: 'box' }, [
+      h('h2', { id: 'mt', text: 'Завершить тест?' }),
+      h('p', { text: (left > 0 ? 'Без ответа ' + left + ' ' + plural(left, 'задание', 'задания', 'заданий') + '. ' : 'Вы ответили на все задания. ') + 'После завершения ответы изменить нельзя.' }),
+      h('div', { class: 'row' }, [
+        h('button', { type: 'button', class: 'btn btn-ghost', onclick: close }, ['Вернуться к тесту']),
+        h('button', { type: 'button', class: 'btn', onclick: function () { close(); finish(); } }, ['Завершить'])
+      ])
+    ]));
+    modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+    document.addEventListener('keydown', esc);
+    app.appendChild(modal);
+    modal.querySelector('button').focus();
+  }
+
+  function finish() { stopTimer(); st.screen = 'result'; st.finishedAt = Date.now(); save(); renderResult(); window.scrollTo(0, 0); }
+
+  // ---------- result ----------
+  function renderResult() {
+    stopTimer(); clear(); app.appendChild(header());
+    var rows = st.subjects.map(function (c) { var s = subjectScore(c); return { code: c, score: s.score, max: s.max, pass: s.score >= SUBJ[c].thr }; });
+    var total = rows.reduce(function (a, r) { return a + r.score; }, 0);
+    var max = rows.reduce(function (a, r) { return a + r.max; }, 0);
+    var failed = rows.filter(function (r) { return !r.pass; });
+
+    var lines = ['Пробник ЕНТ MUS.KZ, вариант ' + st.variant + (st.mode === 'full' ? ', ' + pairName().toLowerCase() : '')];
+    if (st.name) lines.push('Имя: ' + st.name);
+    rows.forEach(function (r) { lines.push(SUBJ[r.code].name + ': ' + r.score + ' из ' + r.max); });
+    lines.push('Итого: ' + total + ' из ' + max);
+    if (st.startedAt && st.finishedAt) lines.push('Время: ' + Math.max(1, Math.round((st.finishedAt - st.startedAt) / 60000)) + ' мин');
+    var text = lines.join('\n');
+
+    var main = h('main', { class: 'wrap result' });
+    var mark = h('div', { class: 'mark', 'aria-label': total + ' баллов из ' + max });
+    mark.innerHTML = '<svg viewBox="0 0 210 170" aria-hidden="true"><path d="M30 92 C 22 40, 120 8, 176 40 C 214 64, 196 134, 120 150 C 60 162, 18 132, 34 84" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>';
+    mark.appendChild(h('b', { text: String(total) }));
+    mark.appendChild(h('small', { text: 'из ' + max }));
+    var verdict = st.mode !== 'full'
+      ? 'Это результат по одному предмету. Чтобы увидеть полную картину, пройдите полный вариант.'
+      : failed.length ? 'Ниже порога: ' + failed.map(function (r) { return SUBJ[r.code].name; }).join(', ') + '. С этими предметами нужно поработать в первую очередь.'
+      : 'Пороговые баллы пройдены по всем предметам. Разбор ниже покажет, где ещё можно добрать баллы.';
+    main.appendChild(h('section', { class: 'mark-sheet grid-paper' }, [mark, h('div', { class: 'mark-side' }, [
+      h('h1', { text: (st.name ? st.name + ', ваш' : 'Ваш') + ' результат' }),
+      h('p', { class: 'verdict', text: verdict })
+    ])]));
+
+    var tb = h('tbody');
+    rows.forEach(function (r) {
+      tb.appendChild(h('tr', null, [h('td', { text: SUBJ[r.code].name }), h('td', { class: 'n', text: r.score + ' из ' + r.max }),
+        h('td', { class: 'n', text: String(SUBJ[r.code].thr) }), h('td', null, [h('span', { class: 'pill ' + (r.pass ? 'ok' : 'bad'), text: r.pass ? 'порог пройден' : 'ниже порога' })])]));
+    });
+    main.appendChild(h('div', { class: 'table-wrap' }, [h('table', { class: 'scores' }, [
+      h('thead', null, [h('tr', null, [h('th', { text: 'Предмет' }), h('th', { class: 'n', text: 'Баллы' }), h('th', { class: 'n', text: 'Порог' }), h('th', { text: 'Итог' })])]), tb])]));
+
+    var ta = h('textarea', { readonly: true, 'aria-label': 'Текст результата' }); ta.value = text;
+    var msg = h('span', { class: 'copy-msg', 'aria-live': 'polite' });
+    main.appendChild(h('section', { class: 'cta' }, [
+      h('h2', { text: 'Разберём ошибки на бесплатном уроке' }),
+      h('p', { text: 'Скопируйте результат и вставьте его в форму записи. Преподаватель MUS.KZ посмотрит, где теряются баллы, и подскажет, с каких тем начать.' }),
+      h('div', { class: 'actions' }, [
+        h('button', { type: 'button', class: 'btn btn-apricot', onclick: function () {
+          var ok = function () { msg.textContent = 'Результат скопирован'; };
+          var fb = function () { det.open = true; ta.focus(); ta.select(); msg.textContent = 'Текст выделен, скопируйте его'; };
+          try { navigator.clipboard.writeText(text).then(ok, fb); } catch (e) { fb(); }
+        } }, ['Скопировать результат']),
+        h('a', { class: 'btn btn-line', href: CONFIG.formUrl, target: '_blank', rel: 'noopener' }, ['Записаться на пробный урок']),
+        h('a', { class: 'btn btn-line', href: CONFIG.channelUrl, target: '_blank', rel: 'noopener' }, ['Telegram-канал']),
+        msg
+      ]),
+      (function () { var d = h('details', null, [h('summary', { text: 'Показать текст результата' }), ta]); return d; })()
+    ]));
+    var det = main.querySelector('.cta details');
+
+    var onlyWrong = false;
+    var reviewBox = h('div', { class: 'review' });
+    var tog = h('input', { type: 'checkbox', id: 'f-wrong' });
+    tog.addEventListener('change', function () { onlyWrong = tog.checked; drawReview(); });
+    main.appendChild(h('div', { class: 'review-head' }, [h('h2', { text: 'Разбор заданий' }), h('label', { class: 'toggle', for: 'f-wrong' }, [tog, 'Только ошибки'])]));
+    main.appendChild(reviewBox);
+    main.appendChild(h('div', null, [h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { st = null; save(); data = {}; renderStart(); window.scrollTo(0, 0); } }, ['Пройти другой вариант'])]));
+
+    function drawReview() {
+      reviewBox.textContent = '';
+      st.subjects.forEach(function (c, si) {
+        var qs = data[c].questions, a = st.answers[c] || {}, items = h('div', { class: 'items' }), shown = 0;
+        qs.forEach(function (q, i) {
+          var sel = a[i] || [], p = points(q, sel), m = maxPoints(q);
+          if (onlyWrong && p === m) return;
+          shown++;
+          var ctx = contextFor(c, q), ro = h('div', { class: 'ropts' });
+          if (q.type === 'match') {
+            q.options.forEach(function (o, oi) { ro.appendChild(h('div', { class: 'ropt' }, [h('span', { class: 'mk', text: (oi + 1) + ')' }), h('span', { text: String(o) })])); });
+            q.items.forEach(function (it, ii) {
+              var right = q.answer[ii], mine = sel[ii];
+              ro.appendChild(h('div', { class: 'ropt ' + (mine === right ? 'correct' : 'wrong') }, [h('span', { class: 'mk', text: mine === right ? '✓' : '✗' }),
+                h('span', { text: LETTERS[ii] + ') ' + it + ': правильно ' + (right + 1) + (mine >= 0 && mine !== undefined && mine !== right ? ', ваш ответ ' + (mine + 1) : mine === right ? '' : ', без ответа') })]));
+            });
+          } else {
+            q.options.forEach(function (o, oi) {
+              var isC = q.answer.indexOf(oi) >= 0, isS = sel.indexOf(oi) >= 0;
+              ro.appendChild(h('div', { class: 'ropt' + (isC ? ' correct' : isS ? ' wrong' : '') }, [h('span', { class: 'mk', text: isC ? '✓' : isS ? '✗' : '' }),
+                h('span', { text: LETTERS[oi] + ') ' + o + (isS ? ' (ваш ответ)' : '') })]));
+            });
+          }
+          items.appendChild(h('div', { class: 'ritem ' + (p === m ? 'r-ok' : p > 0 ? 'r-part' : 'r-bad') }, [
+            h('div', { class: 'meta' }, [h('span', { text: 'Задание ' + (i + 1) + (q.topic ? ', ' + q.topic : '') }), h('span', { class: 'num', text: p + ' из ' + m + (isAnswered(q, sel) ? '' : ', без ответа') })]),
+            ctx ? h('details', null, [h('summary', { class: 'small', text: 'Текст к заданию' + (ctx.title ? ': ' + ctx.title : '') }), h('div', { class: 'pre small', text: ctx.text }), figure(ctx.figure)]) : null,
+            h('div', { class: 'pre', text: q.text }), figure(q.figure),
+            q.code ? h('pre', { class: 'code', text: q.code }) : null,
+            q.type === 'match' ? h('div', { class: 'small muted', text: 'A) ' + q.items[0] + '; B) ' + q.items[1] }) : null,
+            ro,
+            h('div', { class: 'explain pre' }, [h('b', { text: 'Решение. ' }), q.explanation || ''])
+          ]));
+        });
+        var sc = subjectScore(c);
+        reviewBox.appendChild(h('details', si === 0 ? { open: true } : null, [
+          h('summary', null, [h('span', { text: SUBJ[c].name }), h('span', { class: 'num muted', text: sc.score + ' из ' + sc.max })]),
+          shown ? items : h('div', { class: 'items' }, [h('p', { class: 'muted small', text: 'Ошибок нет.' })])
+        ]));
+      });
+      if (reviewBox.isConnected) typeset(reviewBox);
+    }
+    drawReview();
+    app.appendChild(main);
+    typeset(main);
+  }
+
+  // ---------- boot ----------
+  var saved = load();
+  if (saved && saved.screen === 'result') { st = saved; startLoaded(); } else renderStart();
+})();
+</script>
+</body>
+</html>

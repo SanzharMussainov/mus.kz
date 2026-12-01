@@ -1,74 +1,54 @@
-"""Curated public courses and prices for the subject pages.
+"""Public content of the MUS.KZ ENT preparation school.
 
-Courses and prices live here, not in the cabinet database, so the public site
-always shows exactly these offers. Events still come from the cabinet export.
+Courses, prices and teachers live here, not in the cabinet database, so the public
+site always shows exactly these offers. Events still come from the cabinet export.
+The previous personal teacher pages are kept in archive/teacher-profiles/.
 """
-from urllib.parse import quote
 
-SANZHAR_WA = '77771102585'
-AIGUL_WA = '77012562010'
-
-
-def whatsapp(number, text):
-    return f'https://wa.me/{number}?text={quote(text)}'
+TELEGRAM_URL = 'https://t.me/+XStYs5VgwLRmOTcy'
+SIGNUP_FORM_URL = 'https://forms.gle/sQU8Ba7ngVowuxZM9'
+PROBNIK_URL = '/probnik/'
+REVIEW_DISCOUNT = 2000
 
 
 def price_label(value):
     return f'{value:,}'.replace(',', ' ') + ' ₸'
 
 
-COURSES = {
-    'math': [
-        dict(title='Школьная математика', direction='Математика', symbol='∑', unit='5–11 класс',
-             level='Школьная программа',
-             description='Закрываем пробелы, разбираем текущие темы и готовимся к СОР и СОЧ. Алгебра, геометрия и текстовые задачи — понятно и по шагам.'),
-        dict(title='Подготовка к ЕНТ', direction='Математика', symbol='ЕНТ', unit='10–11 класс',
-             level='Профильная математика и грамотность',
-             description='Разбираем все разделы ЕНТ, решаем задания в формате экзамена и пробные тесты на время с разбором ошибок.'),
-    ],
-    'russian': [
-        dict(title='Русский язык и литература', direction='Русский язык', symbol='Аа', unit='дети и взрослые',
-             level='Грамматика и чтение',
-             description='Орфография и пунктуация, развитие речи, сочинения и читательская грамотность. Занятия и для иностранцев, изучающих русский язык.'),
-        dict(title='Начальная школа', direction='Начальная школа', symbol='1–4', unit='класс',
-             level='Чтение, письмо, счёт',
-             description='Помогаем младшим школьникам уверенно читать, грамотно писать и не отставать от программы.'),
-        dict(title='Подготовка к школе', direction='Подготовка к школе', symbol='5–6', unit='лет',
-             level='Дошкольникам',
-             description='Буквы и звуки, первое чтение, развитие речи и внимания — чтобы ребёнок пришёл в первый класс готовым.'),
-    ],
-}
+COURSES = [
+    dict(title='Профильная математика', symbol='∑', lessons='12 уроков в месяц', price=20000,
+         text='Алгебра, функции, производная, геометрия и стереометрия. Разбираем задания всех типов ЕНТ, включая соответствие и несколько ответов.'),
+    dict(title='Физика', symbol='F', lessons='12 уроков в месяц', price=20000,
+         text='Механика, термодинамика, электричество, оптика и атомная физика. Учимся читать графики и схемы, как на экзамене.'),
+    dict(title='Пакет из двух профильных', symbol='2', lessons='24 урока в месяц', price=37000,
+         text='Математика и физика или математика и география. Выгоднее, чем два предмета по отдельности.', featured=True),
+    dict(title='Математическая грамотность', symbol='%', lessons='8 уроков в месяц', price=12000,
+         text='Проценты, диаграммы, таблицы и задачи из жизни. Обязательный предмет для всех профилей.'),
+]
 
-OFFERS = {
-    'math': [
-        dict(title='Занятия в группе', price=2500, place='Онлайн · Google Meet',
-             text='Небольшая группа учеников с похожим уровнем: школьная математика или подготовка к ЕНТ.',
-             wa=(SANZHAR_WA, 'Здравствуйте! Хочу записаться на групповые занятия по математике (2500 ₸/час).')),
-        dict(title='Индивидуальные занятия', price=7000, place='Онлайн · Google Meet',
-             text='Один на один, по личному плану: школьная программа, СОР/СОЧ или ЕНТ.',
-             wa=(SANZHAR_WA, 'Здравствуйте! Хочу индивидуальные занятия по математике (7000 ₸/час).')),
-    ],
-    'russian': [
-        dict(title='Офлайн-занятия в Астане', price=8000, place='Очно · Астана',
-             text='Индивидуальное занятие лицом к лицу. Место и время согласуем в WhatsApp.',
-             wa=(AIGUL_WA, 'Здравствуйте, Айгуль Келдыбаевна! Хочу записаться на офлайн-занятия в Астане (8000 ₸/час).')),
-        dict(title='Онлайн-занятия', price=7000, place='Онлайн · Google Meet',
-             text='Индивидуальное занятие из дома — для любого города, для детей и взрослых.',
-             wa=(AIGUL_WA, 'Здравствуйте, Айгуль Келдыбаевна! Хочу записаться на онлайн-занятия (7000 ₸/час).')),
-    ],
-}
+TEACHERS = [
+    dict(name='Санжар', initial='С', subjects='Математика и физика'),
+    dict(name='Ислам', initial='И', subjects='Математика'),
+    dict(name='Ахметбек', initial='А', subjects='Математика, математическая грамотность, география'),
+]
+
+STEPS = [
+    dict(title='Бесплатный пробник', text='Пройдите пробник ЕНТ онлайн: баллы и разбор ошибок появятся сразу.'),
+    dict(title='Пробный урок', text='Бесплатное занятие с преподавателем: посмотрим ваши слабые темы и подберём группу.'),
+    dict(title='Занятия в группе', text='Живые онлайн-уроки 2–3 раза в неделю по каждому предмету, записи всех уроков и домашние задания.'),
+    dict(title='Пробник каждую неделю', text='По воскресеньям — пробник ЕНТ, по понедельникам — разбор. Видно, как растут баллы.'),
+]
 
 
-def offers(subject):
-    return [dict(o, price_label=price_label(o['price']), wa_url=whatsapp(*o['wa'])) for o in OFFERS[subject]]
-
-
-def subject_context(subject):
-    return dict(courses=COURSES[subject], offers=offers(subject), events=[], subject=subject)
+def courses():
+    return [dict(c, price_label=price_label(c['price']),
+                 review_label=price_label(c['price'] - REVIEW_DISCOUNT)) for c in COURSES]
 
 
 def landing_context():
-    return dict(prices={s: offers(s) for s in OFFERS})
+    return dict(courses=courses(), teachers=TEACHERS, steps=STEPS,
+                telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
+                review_discount=price_label(REVIEW_DISCOUNT), subject='ent')
 
 
 # Kept for compatibility with the cabinet export (courses/groups by direction).

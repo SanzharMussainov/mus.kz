@@ -1,0 +1,681 @@
+{
+ "subject": "informatics",
+ "variant": 2,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Таблица участников олимпиады",
+   "text": "В базе данных хранится таблица participants с результатами участников олимпиады по информатике (grade — класс, score — набранные баллы):\n\nid | name | city | grade | score\n1 | Арман | Астана | 10 | 78\n2 | Жания | Алматы | 11 | 92\n3 | Тимур | Караганда | 10 | 65\n4 | Асель | Астана | 11 | 88\n5 | Бекзат | Алматы | 9 | 71\n6 | Камила | Астана | 9 | 95\n7 | Ержан | Караганда | 11 | 80\n8 | Дина | Алматы | 10 | 84"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Единицы измерения информации",
+   "text": "Какой из объёмов информации наибольший? Считайте, что 1 Кбайт = 1024 байт.",
+   "options": [
+    "1000 байт",
+    "8000 бит",
+    "1 Кбайт",
+    "1020 байт"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "1 Кбайт = 1024 байт — больше, чем 1020 байт, 1000 байт и 8000 бит = 1000 байт."
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование текста",
+   "text": "Алфавит некоторого языка содержит 32 символа, каждый символ кодируется минимально возможным одинаковым числом бит. Каков информационный объём сообщения из 140 символов?",
+   "options": [
+    "4480 бит",
+    "140 бит",
+    "700 бит",
+    "1120 бит"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(32 = 2^5\\), значит на символ нужно 5 бит; 140 · 5 = 700 бит."
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование изображений",
+   "text": "Для хранения растрового изображения размером 128×128 пикселей отвели 8 Кбайт памяти. Какое максимальное количество цветов может быть в палитре изображения? (1 Кбайт = 1024 байт)",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "256"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "8 Кбайт = 65 536 бит, на пиксель приходится \\(\\frac{65\\,536}{16\\,384} = 4\\) бита, а \\(2^4 = 16\\) цветов."
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование звука",
+   "text": "Производится двухканальная (стерео) звукозапись с частотой дискретизации 8 кГц и глубиной кодирования 16 бит. Запись длится 30 секунд. Каков объём файла без сжатия? (1 Кбайт = 1024 байт)",
+   "options": [
+    "937,5 Кбайт",
+    "468,75 Кбайт",
+    "1875 Кбайт",
+    "7500 Кбайт"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "8000 · 2 байта · 2 канала · 30 с = 960 000 байт = 937,5 Кбайт."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Переведите число 77 из десятичной системы счисления в двоичную.",
+   "options": [
+    "1001011",
+    "1010101",
+    "1100101",
+    "1001101"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(77 = 64 + 8 + 4 + 1 = 1001101_2\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Переведите число \\(2F_{16}\\) в восьмеричную систему счисления.",
+   "options": [
+    "47",
+    "57",
+    "75",
+    "137"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(2F_{16} = 0010\\,1111_2 = 101\\,111_2\\) (по три разряда) \\(= 57_8\\); проверка: 2 · 16 + 15 = 47 = 5 · 8 + 7."
+  },
+  {
+   "type": "single",
+   "topic": "Двоичная арифметика",
+   "text": "Вычислите разность \\(110010_2 - 10111_2\\). Ответ запишите в двоичной системе счисления.",
+   "options": [
+    "11101",
+    "10011",
+    "11001",
+    "11011"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(110010_2 = 50\\), \\(10111_2 = 23\\), \\(50 - 23 = 27 = 11011_2\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Логические высказывания",
+   "text": "Для какого имени ЛОЖНО высказывание:\n(первая буква гласная) \\(\\to\\) (последняя буква согласная)?",
+   "options": [
+    "Ерлан",
+    "Алия",
+    "Мадина",
+    "Тимур"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Импликация ложна, только когда посылка истинна, а следствие ложно: первая буква гласная и последняя гласная. Это «Алия»."
+  },
+  {
+   "type": "single",
+   "topic": "Таблицы истинности",
+   "text": "Сколько существует наборов значений логических переменных A, B, C, D, при которых истинно выражение \\(A \\land \\lnot B \\lor C \\land D\\)?",
+   "options": [
+    "7",
+    "8",
+    "6",
+    "4"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(A \\land \\lnot B\\) истинно в 4 наборах из 16, \\(C \\land D\\) — тоже в 4, оба одновременно — в 1 наборе: 4 + 4 − 1 = 7."
+  },
+  {
+   "type": "single",
+   "topic": "Законы алгебры логики",
+   "text": "Какое выражение равносильно импликации \\(A \\to B\\)?",
+   "options": [
+    "\\(A \\lor \\lnot B\\)",
+    "\\(\\lnot A \\lor B\\)",
+    "\\(\\lnot A \\land B\\)",
+    "\\(\\lnot(A \\lor B)\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(A \\to B\\) ложно только при A = 1, B = 0; так же ведёт себя \\(\\lnot A \\lor B\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Алгоритмы: блок-схема",
+   "text": "Какое число будет выведено в результате выполнения алгоритма, представленного блок-схемой? (n mod 10 — остаток от деления n на 10, n div 10 — целая часть частного от деления n на 10.)",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 286\" width=\"420\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"100\" y=\"8\" width=\"100\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"28\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Начало</text><polyline points=\"150,38 150,54\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"150,54 146.7,45.6 153.3,45.6\" fill=\"currentColor\"/><rect x=\"81\" y=\"54\" width=\"138\" height=\"32\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"74\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">n := 4729, s := 0</text><line x1=\"150\" y1=\"86\" x2=\"150\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"150,114 220,141 150,168 80,141\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"146\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">n &gt; 0?</text><polyline points=\"150,100 150,114\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"150,114 146.7,105.6 153.3,105.6\" fill=\"currentColor\"/><text x=\"158\" y=\"182\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">да</text><polyline points=\"150,168 150,184\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"150,184 146.7,175.6 153.3,175.6\" fill=\"currentColor\"/><rect x=\"77.3\" y=\"184\" width=\"145.3\" height=\"32\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"204\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">s := s + n mod 10</text><polyline points=\"150,216 150,232\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"150,232 146.7,223.6 153.3,223.6\" fill=\"currentColor\"/><rect x=\"93.7\" y=\"232\" width=\"112.6\" height=\"32\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"252\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">n := n div 10</text><polyline points=\"150,264 150,278 55.3,278 55.3,100 150,100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"150,100 141.6,103.3 141.6,96.7\" fill=\"currentColor\"/><text x=\"228\" y=\"134\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">нет</text><polyline points=\"220,141 305,141 305,181\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"305,181 301.7,172.6 308.3,172.6\" fill=\"currentColor\"/><polygon points=\"265,181 365,181 345,213 245,213\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"305\" y=\"202\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">вывод s</text><polyline points=\"305,213 305,231\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"305,231 301.7,222.6 308.3,222.6\" fill=\"currentColor\"/><rect x=\"255\" y=\"231\" width=\"100\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"305\" y=\"251\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Конец</text></svg>",
+   "options": [
+    "18",
+    "13",
+    "22",
+    "4"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Алгоритм складывает цифры числа, отделяя их с конца: s = 9 + 2 + 7 + 4 = 22. Цикл заканчивается, когда n становится равным 0.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Python: ветвление",
+   "text": "Что выведет программа с конструкцией if–elif–else?",
+   "code": "t = 28\nif t > 30:\n    w = \"жарко\"\nelif t > 20:\n    w = \"тепло\"\nelif t > 10:\n    w = \"прохладно\"\nelse:\n    w = \"холодно\"\nprint(w)",
+   "options": [
+    "жарко",
+    "прохладно",
+    "холодно",
+    "тепло"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "28 > 30 ложно, 28 > 20 истинно — выполняется вторая ветка, остальные не проверяются."
+  },
+  {
+   "type": "single",
+   "topic": "Python: цикл while",
+   "text": "Какое число выведет программа с циклом while?",
+   "code": "n = 1\nk = 0\nwhile n < 200:\n    n = n * 2 + 1\n    k += 1\nprint(k)",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "255"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "n: \\(1 \\to 3 \\to 7 \\to 15 \\to 31 \\to 63 \\to 127 \\to 255\\). Тело цикла выполнилось 7 раз."
+  },
+  {
+   "type": "single",
+   "topic": "Python: строки",
+   "text": "Какую строку выведет программа?",
+   "code": "s = \"abracadabra\"\nt = \"\"\nfor c in s:\n    if c not in t:\n        t += c\nprint(t)",
+   "options": [
+    "abrcd",
+    "abracd",
+    "abcdr",
+    "brcd"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В t добавляется каждый символ при первом появлении в порядке следования: a, b, r, c, d."
+  },
+  {
+   "type": "single",
+   "topic": "Python: списки",
+   "text": "Что выведет программа с генератором списка?",
+   "code": "a = [x * x for x in range(1, 8) if x % 2 == 0]\nprint(sum(a))",
+   "options": [
+    "84",
+    "140",
+    "56",
+    "12"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Чётные x из 1…7: 2, 4, 6; их квадраты 4, 16, 36; сумма 56."
+  },
+  {
+   "type": "single",
+   "topic": "Python: функции",
+   "text": "Что выведет программа с функцией g?",
+   "code": "def g(a, b):\n    while b != 0:\n        a, b = b, a % b\n    return a\n\nprint(g(84, 36))",
+   "options": [
+    "6",
+    "4",
+    "252",
+    "12"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Функция реализует алгоритм Евклида: \\((84,\\,36) \\to (36,\\,12) \\to (12,\\,0)\\), НОД = 12."
+  },
+  {
+   "type": "single",
+   "topic": "Графы: количество путей",
+   "text": "На рисунке — схема дорог, связывающих города A, B, C, D, E, F, G. По каждой дороге можно двигаться только в направлении, указанном стрелкой. Сколько существует различных путей из города A в город G?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 410 285\" width=\"410\" font-family=\"sans-serif\" font-size=\"14\"><polyline points=\"46.1,139.9 128.9,65.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"128.9,65.1 124.9,73.1 120.4,68.2\" fill=\"currentColor\"/><polyline points=\"50,150 125,150\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"125,150 116.6,153.3 116.6,146.7\" fill=\"currentColor\"/><polyline points=\"46.1,160.1 128.9,234.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"128.9,234.9 120.4,231.8 124.9,226.9\" fill=\"currentColor\"/><polyline points=\"155,55 250,55\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"250,55 241.6,58.3 241.6,51.7\" fill=\"currentColor\"/><polyline points=\"140,135 140,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"140,70 143.3,78.4 136.7,78.4\" fill=\"currentColor\"/><polyline points=\"151.9,140.9 253.1,64.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"253.1,64.1 248.4,71.8 244.4,66.5\" fill=\"currentColor\"/><polyline points=\"151.9,159.1 253.1,235.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"253.1,235.9 244.4,233.5 248.4,228.2\" fill=\"currentColor\"/><polyline points=\"140,230 140,165\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"140,165 143.3,173.4 136.7,173.4\" fill=\"currentColor\"/><polyline points=\"155,245 250,245\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"250,245 241.6,248.3 241.6,241.7\" fill=\"currentColor\"/><polyline points=\"276.4,64.8 363.6,140.2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"363.6,140.2 355.1,137.3 359.5,132.2\" fill=\"currentColor\"/><polyline points=\"265,230 265,70\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"265,70 268.3,78.4 261.7,78.4\" fill=\"currentColor\"/><polyline points=\"276.4,235.2 363.6,159.8\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"363.6,159.8 359.5,167.8 355.1,162.7\" fill=\"currentColor\"/><circle cx=\"35\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"35\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">A</text><circle cx=\"140\" cy=\"55\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">B</text><circle cx=\"140\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">C</text><circle cx=\"140\" cy=\"245\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">D</text><circle cx=\"265\" cy=\"55\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"265\" y=\"60\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">E</text><circle cx=\"265\" cy=\"245\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"265\" y=\"250\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">F</text><circle cx=\"375\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"375\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">G</text></svg>",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "12"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Считаем число путей N до G с конца: N(E) = 1, N(F) = N(E) + 1 = 2, N(B) = 1, N(C) = N(B) + N(E) + N(F) = 4, N(D) = N(C) + N(F) = 6, N(A) = N(B) + N(C) + N(D) = 1 + 4 + 6 = 11.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Электронные таблицы: функции",
+   "text": "В ячейках A1:A6 записаны числа 5, −2, 0, 7, −4, 3. Чему равно значение формулы =СЧЁТЕСЛИ(A1:A6;\">0\")?",
+   "options": [
+    "4",
+    "2",
+    "6",
+    "3"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Функция считает ячейки со значением больше нуля: 5, 7, 3. Ноль условию > 0 не удовлетворяет."
+  },
+  {
+   "type": "single",
+   "topic": "Базы данных: ключи",
+   "text": "В таблице «Заказы» есть поле «Код клиента», значения которого совпадают с первичным ключом таблицы «Клиенты». Как называется это поле таблицы «Заказы»?",
+   "options": [
+    "первичный ключ",
+    "внешний ключ",
+    "индекс записи",
+    "имя таблицы"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Поле, которое ссылается на первичный ключ другой таблицы и связывает таблицы, называется внешним ключом."
+  },
+  {
+   "type": "single",
+   "topic": "Базы данных: связи",
+   "text": "В школе в каждом классе учится много учеников, а каждый ученик учится ровно в одном классе. Какой тип связи между таблицами «Классы» и «Ученики»?",
+   "options": [
+    "один-ко-многим",
+    "один-к-одному",
+    "многие-ко-многим",
+    "связь отсутствует"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Одной записи таблицы «Классы» соответствует много записей таблицы «Ученики», а каждому ученику — один класс."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: маска",
+   "text": "Маска подсети равна 255.255.255.240. Какое наибольшее количество узлов (компьютеров) можно адресовать в такой подсети?",
+   "options": [
+    "16",
+    "14",
+    "15",
+    "240"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(240 = 11110000_2\\), на номер узла остаётся 4 бита: \\(2^4 = 16\\) адресов, из них два (адрес сети и широковещательный) узлам не выдаются: 14."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: протоколы",
+   "text": "Какой протокол используется для отправки электронной почты?",
+   "options": [
+    "FTP",
+    "HTTP",
+    "SMTP",
+    "DNS"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "SMTP — протокол передачи почты. FTP служит для передачи файлов, HTTP — для веб-страниц, DNS — для преобразования доменных имён в IP-адреса."
+  },
+  {
+   "type": "single",
+   "topic": "Устройство компьютера",
+   "text": "Разрядность шины адреса процессора равна 32. Какой наибольший объём памяти может адресовать процессор, если каждый адрес соответствует одному байту?",
+   "options": [
+    "32 Гбайт",
+    "4 Мбайт",
+    "2 Гбайт",
+    "4 Гбайт"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Количество различных адресов \\(2^{32} = 4 \\cdot 2^{30}\\) байт = 4 Гбайт."
+  },
+  {
+   "type": "single",
+   "topic": "Файловая система",
+   "text": "На рисунке показана структура каталогов диска D:. Пользователь находился в каталоге D:\\School\\Physics. Он поднялся на один уровень вверх, перешёл в каталог Info, а затем — в его подкаталог Python. Какой файл находится в каталоге, где оказался пользователь?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 304\" width=\"240\" font-family=\"sans-serif\" font-size=\"14\"><polygon points=\"14,16 20,16 22,19 30,19 30,30 14,30\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"36\" y=\"29\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">D:\\</text><line x1=\"22\" y1=\"31\" x2=\"22\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"40,40 46,40 48,43 56,43 56,54 40,54\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"53\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">School</text><line x1=\"22\" y1=\"48\" x2=\"37\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"48\" y1=\"55\" x2=\"48\" y2=\"168\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"66,64 72,64 74,67 82,67 82,78 66,78\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"88\" y=\"77\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Info</text><line x1=\"48\" y1=\"72\" x2=\"63\" y2=\"72\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"74\" y1=\"79\" x2=\"74\" y2=\"144\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"92,88 98,88 100,91 108,91 108,102 92,102\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"114\" y=\"101\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Python</text><line x1=\"74\" y1=\"96\" x2=\"89\" y2=\"96\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"100\" y1=\"103\" x2=\"100\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"120,112 128,112 132,116 132,127 120,127\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"140\" y=\"125\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">tasks.py</text><line x1=\"100\" y1=\"120\" x2=\"115\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"94,136 102,136 106,140 106,151 94,151\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"114\" y=\"149\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">notes.txt</text><line x1=\"74\" y1=\"144\" x2=\"89\" y2=\"144\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"66,160 72,160 74,163 82,163 82,174 66,174\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"88\" y=\"173\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Physics</text><line x1=\"48\" y1=\"168\" x2=\"63\" y2=\"168\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"74\" y1=\"175\" x2=\"74\" y2=\"192\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"94,184 102,184 106,188 106,199 94,199\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"114\" y=\"197\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">lab.docx</text><line x1=\"74\" y1=\"192\" x2=\"89\" y2=\"192\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"40,208 46,208 48,211 56,211 56,222 40,222\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"62\" y=\"221\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Projects</text><line x1=\"22\" y1=\"216\" x2=\"37\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"48\" y1=\"223\" x2=\"48\" y2=\"288\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"66,232 72,232 74,235 82,235 82,246 66,246\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"88\" y=\"245\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Python</text><line x1=\"48\" y1=\"240\" x2=\"63\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"74\" y1=\"247\" x2=\"74\" y2=\"264\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"94,256 102,256 106,260 106,271 94,271\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"114\" y=\"269\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">game.py</text><line x1=\"74\" y1=\"264\" x2=\"89\" y2=\"264\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"68,280 76,280 80,284 80,295 68,295\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"88\" y=\"293\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">readme.txt</text><line x1=\"48\" y1=\"288\" x2=\"63\" y2=\"288\" stroke=\"currentColor\" stroke-width=\"1\"/></svg>",
+   "options": [
+    "notes.txt",
+    "game.py",
+    "tasks.py",
+    "lab.docx"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Подъём на уровень вверх из D:\\School\\Physics ведёт в D:\\School, затем пользователь попадает в D:\\School\\Info\\Python. В этом каталоге находится файл tasks.py (game.py лежит в другом каталоге Python — D:\\Projects\\Python).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Информационная безопасность",
+   "text": "Как называется вредоносная программа, которая выдаёт себя за полезную, а на самом деле выполняет скрытые вредные действия (например, крадёт пароли)?",
+   "options": [
+    "троянская программа",
+    "сетевой червь",
+    "антивирус",
+    "брандмауэр"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Троянская программа маскируется под полезную. Червь распространяется по сети самостоятельно, антивирус и брандмауэр — средства защиты."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Базы данных: структура таблицы",
+   "text": "Сколько записей и сколько полей содержит таблица participants?",
+   "options": [
+    "5 записей, 8 полей",
+    "8 записей, 4 поля",
+    "9 записей, 5 полей",
+    "8 записей, 5 полей"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Записи — строки таблицы (8 участников), поля — столбцы: id, name, city, grade, score."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "SQL: условия OR",
+   "text": "Какое число вернёт запрос?\nSELECT COUNT(*) FROM participants WHERE grade = 11 OR score > 90;",
+   "options": [
+    "5",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Условию удовлетворяют Жания (11 класс, 92), Асель (11 класс), Ержан (11 класс) и Камила (95 баллов) — 4 записи."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "SQL: сортировка",
+   "text": "В каком порядке будут выведены имена в результате запроса?\nSELECT name FROM participants WHERE city = 'Астана' ORDER BY score DESC;",
+   "options": [
+    "Камила, Асель, Арман",
+    "Арман, Асель, Камила",
+    "Асель, Камила, Арман",
+    "Камила, Арман, Асель"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Из Астаны три участника; DESC сортирует по убыванию баллов: 95, 88, 78."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "SQL: агрегатные функции",
+   "text": "Какое число вернёт запрос?\nSELECT MAX(score) - MIN(score) FROM participants WHERE grade = 10;",
+   "options": [
+    "19",
+    "30",
+    "6",
+    "13"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Ученики 10 класса набрали 78, 65 и 84 балла: 84 − 65 = 19."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "SQL: оператор LIKE",
+   "text": "Какой запрос выведет имена всех участников, чьё имя начинается с буквы «А»?",
+   "options": [
+    "SELECT name FROM participants WHERE name LIKE 'А%';",
+    "SELECT name FROM participants WHERE name LIKE '%А';",
+    "SELECT name FROM participants WHERE name = 'А';",
+    "SELECT А FROM participants WHERE name;"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Шаблон 'А%' означает: первая буква «А», дальше любое количество любых символов. Запрос вернёт Арман и Асель."
+  },
+  {
+   "type": "match",
+   "topic": "Компьютерные сети: протоколы",
+   "text": "Установите соответствие между протоколом и его назначением.",
+   "items": [
+    "FTP",
+    "HTTPS"
+   ],
+   "options": [
+    "передача файлов между компьютерами",
+    "защищённая (зашифрованная) передача веб-страниц",
+    "автоматическая выдача IP-адресов узлам сети",
+    "преобразование доменного имени в IP-адрес"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "FTP (File Transfer Protocol) — протокол передачи файлов. HTTPS — протокол HTTP с шифрованием, служит для защищённой передачи веб-страниц. Выдачей адресов занимается DHCP, преобразованием имён — DNS.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Единицы измерения информации",
+   "text": "Установите соответствие между единицей измерения информации и количеством бит в ней. (1 байт = 8 бит, 1 Кбайт = 1024 байт, 1 Мбайт = 1024 Кбайт)",
+   "items": [
+    "1 Кбайт",
+    "1 Мбайт"
+   ],
+   "options": [
+    "\\(2^{10}\\) бит",
+    "\\(2^{13}\\) бит",
+    "\\(2^{20}\\) бит",
+    "\\(2^{23}\\) бит"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "1 Кбайт \\(= 2^{10}\\) байт \\(= 2^{10} \\cdot 2^3 = 2^{13}\\) бит; 1 Мбайт \\(= 2^{20}\\) байт \\(= 2^{23}\\) бит.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Python: рекурсия",
+   "text": "Дана рекурсивная функция f. Установите соответствие между вызовом функции и возвращаемым значением.",
+   "code": "def f(n):\n    if n <= 2:\n        return 1\n    return f(n - 1) + 2 * f(n - 2)",
+   "items": [
+    "f(4)",
+    "f(5)"
+   ],
+   "options": [
+    "21",
+    "5",
+    "7",
+    "11"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "f(1) = f(2) = 1, f(3) = 1 + 2 · 1 = 3, f(4) = 3 + 2 · 1 = 5, f(5) = 5 + 2 · 3 = 11.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Современные IT: стартап",
+   "text": "Установите соответствие между понятием из мира стартапов и его определением.",
+   "items": [
+    "MVP (минимально жизнеспособный продукт)",
+    "краудфандинг"
+   ],
+   "options": [
+    "краткая презентация идеи стартапа для инвесторов",
+    "сбор средств на проект за счёт небольших взносов большого числа людей через интернет",
+    "передача части работ компании внешнему исполнителю",
+    "первая версия продукта с минимальным набором функций для проверки идеи на реальных пользователях"
+   ],
+   "answer": [
+    3,
+    1
+   ],
+   "explanation": "MVP — первая версия продукта с минимумом функций, на которой проверяют спрос. Краудфандинг — «народное финансирование» через интернет-платформы. Краткая презентация для инвесторов — питч, передача работ внешнему исполнителю — аутсорсинг.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Компьютерные сети: топологии",
+   "text": "На рисунке изображены две схемы соединения компьютеров в локальной сети. Установите соответствие между схемой и названием топологии.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 232\" width=\"450\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"118.8\" y1=\"63\" x2=\"159.7\" y2=\"92.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"168.2\" y1=\"118.9\" x2=\"152.6\" y2=\"167.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"130.3\" y1=\"183.2\" x2=\"79.7\" y2=\"183.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"57.4\" y1=\"167.1\" x2=\"41.8\" y2=\"118.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"50.3\" y1=\"92.8\" x2=\"91.2\" y2=\"63\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"92\" y=\"43\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"105\" y1=\"61\" x2=\"105\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"98\" y1=\"65\" x2=\"112\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"160.5\" y=\"92.8\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"173.5\" y1=\"110.8\" x2=\"173.5\" y2=\"114.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"166.5\" y1=\"114.8\" x2=\"180.5\" y2=\"114.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"134.3\" y=\"173.2\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"147.3\" y1=\"191.2\" x2=\"147.3\" y2=\"195.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"140.3\" y1=\"195.2\" x2=\"154.3\" y2=\"195.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"49.7\" y=\"173.2\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"62.7\" y1=\"191.2\" x2=\"62.7\" y2=\"195.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"55.7\" y1=\"195.2\" x2=\"69.7\" y2=\"195.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"23.5\" y=\"92.8\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"36.5\" y1=\"110.8\" x2=\"36.5\" y2=\"114.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"29.5\" y1=\"114.8\" x2=\"43.5\" y2=\"114.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"105\" y=\"222\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Схема 1</text><line x1=\"232\" y1=\"125\" x2=\"438\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"226\" y=\"119\" width=\"6\" height=\"12\" rx=\"0\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"438\" y=\"119\" width=\"6\" height=\"12\" rx=\"0\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"125\" x2=\"255\" y2=\"93\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"67\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"85\" x2=\"255\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"248\" y1=\"89\" x2=\"262\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"125\" x2=\"300\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"287\" y=\"159\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"177\" x2=\"300\" y2=\"181\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"293\" y1=\"181\" x2=\"307\" y2=\"181\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"345\" y1=\"125\" x2=\"345\" y2=\"93\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"332\" y=\"67\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"345\" y1=\"85\" x2=\"345\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"338\" y1=\"89\" x2=\"352\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"390\" y1=\"125\" x2=\"390\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"377\" y=\"159\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"390\" y1=\"177\" x2=\"390\" y2=\"181\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"383\" y1=\"181\" x2=\"397\" y2=\"181\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"425\" y1=\"125\" x2=\"425\" y2=\"93\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"412\" y=\"67\" width=\"26\" height=\"18\" rx=\"2\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"425\" y1=\"85\" x2=\"425\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"418\" y1=\"89\" x2=\"432\" y2=\"89\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"335\" y=\"222\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\">Схема 2</text></svg>",
+   "items": [
+    "Схема 1",
+    "Схема 2"
+   ],
+   "options": [
+    "шина",
+    "кольцо",
+    "полносвязная (ячеистая)",
+    "звезда"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "В схеме 1 каждый компьютер соединён ровно с двумя соседями, соединения образуют замкнутый контур — кольцо. В схеме 2 все компьютеры подключены к одному общему кабелю — шина.",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Логические выражения",
+   "text": "Укажите все целые значения X, при которых истинно выражение:\n\\(\\lnot((X < 5) \\lor (X > 12)) \\land (X \\bmod 3 = 0)\\)",
+   "options": [
+    "10",
+    "6",
+    "13",
+    "3",
+    "9",
+    "15"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": "Первая часть означает \\(5 \\le X \\le 12\\), вторая — X кратно 3. Из предложенных подходят только 6 и 9."
+  },
+  {
+   "type": "multi",
+   "topic": "Кодирование текста",
+   "text": "Текст из 2048 символов был записан в 8-битной кодировке, а затем перекодирован в 16-битную кодировку. Укажите все верные утверждения. (1 Кбайт = 1024 байт)",
+   "options": [
+    "Объём увеличился на 16 384 бита",
+    "В 8-битной кодировке можно закодировать 512 различных символов",
+    "Исходный объём текста — 2 Кбайт",
+    "Объём увеличился в 16 раз",
+    "После перекодировки объём стал 4 Кбайт",
+    "После перекодировки объём стал 32 Кбайт"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "2048 · 1 байт = 2 Кбайт, 2048 · 2 байта = 4 Кбайт, разница 2048 байт = 16 384 бита. 8 бит позволяют закодировать \\(2^8 = 256\\) символов."
+  },
+  {
+   "type": "multi",
+   "topic": "Python: строки и функции",
+   "text": "Дана функция code. Укажите все выражения, значение которых равно True.",
+   "code": "def code(s):\n    r = \"\"\n    for ch in s:\n        if ch.isdigit():\n            r += str((int(ch) + 1) % 10)\n        else:\n            r = ch + r\n    return r",
+   "options": [
+    "code('12') == '23'",
+    "code('7z') == '8z'",
+    "code('x9') == 'x0'",
+    "code('k9m') == 'mk10'",
+    "code('ab') == 'ab'",
+    "code('a1b2') == 'ba23'"
+   ],
+   "answer": [
+    0,
+    2,
+    5
+   ],
+   "explanation": "Цифра заменяется следующей (\\(9 \\to 0\\)) и дописывается в конец, а буква приписывается в начало r. Поэтому code('ab') = 'ba', code('7z') = 'z8', code('k9m') = 'mk0'."
+  },
+  {
+   "type": "multi",
+   "topic": "Информационная безопасность",
+   "text": "Укажите все верные утверждения об информационной безопасности.",
+   "options": [
+    "Резервные копии помогают восстановить данные после атаки программы-вымогателя",
+    "Брандмауэр (межсетевой экран) предназначен для лечения заражённых файлов",
+    "Протокол HTTP шифрует передаваемые данные",
+    "Сетевой червь может распространяться, только если пользователь сам запустит его на каждом компьютере",
+    "Фишинг — попытка выманить пароли или данные карты с помощью поддельных писем и сайтов",
+    "Антивирусные базы нужно регулярно обновлять, чтобы распознавать новые угрозы"
+   ],
+   "answer": [
+    0,
+    4,
+    5
+   ],
+   "explanation": "Шифрование обеспечивает HTTPS, а не HTTP. Брандмауэр фильтрует сетевой трафик, а не лечит файлы. Черви распространяются по сети самостоятельно."
+  },
+  {
+   "type": "multi",
+   "topic": "Основы HTML",
+   "text": "Укажите все верные утверждения о тегах HTML.",
+   "options": [
+    "Текст тега <title> выводится крупным шрифтом в начале страницы",
+    "Атрибут src тега <img> задаёт адрес изображения",
+    "Тег <ol> создаёт нумерованный список",
+    "Тег <li> вставляет на страницу изображение",
+    "Тег <br> создаёт таблицу",
+    "Тег <h1> задаёт заголовок первого (самого крупного) уровня"
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "<br> — перевод строки, <li> — элемент списка, а содержимое <title> показывается в заголовке вкладки браузера, а не в теле страницы."
+  }
+ ]
+}

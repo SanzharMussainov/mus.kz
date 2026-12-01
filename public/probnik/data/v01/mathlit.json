@@ -1,0 +1,172 @@
+{
+ "subject": "mathlit",
+ "variant": 1,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Тарифы мобильной связи",
+   "text": "Айгерим выбирает тариф мобильной связи. Условия трёх тарифов (оплата за месяц):\n\nТариф | Абонплата | Минут в пакете | Минута сверх пакета | Интернет\nА | 1 990 ₸ | 200 | 15 ₸ | 10 ГБ в пакете\nБ | 2 990 ₸ | 500 | 12 ₸ | 20 ГБ в пакете\nВ | 0 ₸ | 0 | 9 ₸ | 300 ₸ за каждый 1 ГБ\n\nНеизрасходованные минуты и гигабайты на следующий месяц не переносятся."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Тарифы",
+   "text": "Сколько тенге заплатит за месяц по тарифу В абонент, который проговорил 120 минут и израсходовал 4 ГБ интернета?",
+   "options": [
+    "1 080 ₸",
+    "1 200 ₸",
+    "2 280 ₸",
+    "3 000 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Минуты: 120 · 9 = 1 080 ₸, интернет: 4 · 300 = 1 200 ₸, всего 2 280 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Тарифы",
+   "text": "Айгерим разговаривает 350 минут в месяц и расходует 8 ГБ интернета. Сколько тенге она заплатит за месяц по тарифу А?",
+   "options": [
+    "7 240 ₸",
+    "2 250 ₸",
+    "3 790 ₸",
+    "4 240 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Сверх пакета 350 − 200 = 150 минут по 15 ₸, то есть 2 250 ₸; вместе с абонплатой 1 990 + 2 250 = 4 240 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Выбор выгодного варианта",
+   "text": "Абонент пользуется только звонками (интернет ему не нужен) и говорит не больше 500 минут в месяц. При каком наименьшем целом числе минут в месяц тариф Б обойдётся ему дешевле тарифа В?",
+   "options": [
+    "332",
+    "300",
+    "500",
+    "333"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "По тарифу Б плата 2 990 ₸, по тарифу В — \\(9m\\) ₸. Условие \\(9m > 2\\,990\\) даёт \\(m > 332{,}2\\ldots\\), значит наименьшее целое \\(m = 333\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Скидки",
+   "text": "Куртка стоила 24 000 ₸. В магазине на неё сделали скидку 15 %. Сколько стоит куртка со скидкой?",
+   "options": [
+    "3 600 ₸",
+    "27 600 ₸",
+    "20 400 ₸",
+    "21 600 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Скидка 24 000 · 0,15 = 3 600 ₸, цена 20 400 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Площадь",
+   "text": "Прямоугольный участок разделён двумя прямыми дорожками на четыре прямоугольные грядки, как показано на рисунке. Площади трёх грядок указаны на рисунке. Найдите площадь четвёртой грядки (ширину дорожек не учитывайте).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 250\" width=\"340\"><g font-family=\"sans-serif\" font-size=\"14\"><rect x=\"40\" y=\"20\" width=\"260\" height=\"208\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"144\" y1=\"20\" x2=\"144\" y2=\"228\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"40\" y1=\"150\" x2=\"300\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"144\" y=\"150\" width=\"156\" height=\"78\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"92\" y=\"90\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"16\">20 м²</text><text x=\"222\" y=\"90\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"16\">30 м²</text><text x=\"92\" y=\"194\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"16\">12 м²</text><text x=\"222\" y=\"194\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"16\">?</text></g></svg>",
+   "options": [
+    "18 м²",
+    "22 м²",
+    "8 м²",
+    "50 м²"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Грядки одного ряда имеют одинаковую ширину, поэтому площади в ряду относятся как длины: \\(\\frac{30}{20} = 1{,}5\\). Значит, искомая площадь \\(12 \\cdot 1{,}5 = 18\\) м²."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Скорость и время",
+   "text": "Поезд отправляется со станции \\(A\\) в 22:40 и прибывает на конечную станцию \\(D\\) в 13:10 следующего дня. Схема маршрута с расстояниями между станциями показана на рисунке. Какова средняя скорость поезда на всём маршруте?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 110\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"25\" y1=\"62\" x2=\"415\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"4\"/><line x1=\"25\" y1=\"62\" x2=\"415\" y2=\"62\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"62\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"25.0\" cy=\"62\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"25\" y=\"92\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">A</text><circle cx=\"171\" cy=\"62\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"171.0\" cy=\"62\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"171\" y=\"92\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">B</text><circle cx=\"284.4\" cy=\"62\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"284.4\" cy=\"62\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"284.4\" y=\"92\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">C</text><circle cx=\"415\" cy=\"62\" r=\"7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"415.0\" cy=\"62\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.15\"/><text x=\"415\" y=\"92\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"15\" font-weight=\"bold\">D</text><text x=\"98\" y=\"46\" fill=\"currentColor\" text-anchor=\"middle\">380 км</text><text x=\"227.7\" y=\"46\" fill=\"currentColor\" text-anchor=\"middle\">295 км</text><text x=\"349.7\" y=\"46\" fill=\"currentColor\" text-anchor=\"middle\">340 км</text></g></svg>",
+   "options": [
+    "72,5 км/ч",
+    "70 км/ч",
+    "65 км/ч",
+    "75 км/ч"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Длина маршрута 380 + 295 + 340 = 1 015 км. Время в пути с 22:40 до 13:10 следующего дня — 14 ч 30 мин = 14,5 ч. Средняя скорость 1 015 : 14,5 = 70 км/ч."
+  },
+  {
+   "type": "single",
+   "topic": "Депозит",
+   "text": "Вкладчик положил в банк 500 000 ₸ на 2 года под 12 % годовых с капитализацией раз в год (проценты прибавляются к вкладу в конце каждого года). Какая сумма будет на счёте через 2 года?",
+   "options": [
+    "620 000 ₸",
+    "627 200 ₸",
+    "560 000 ₸",
+    "640 000 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Через год 500 000 · 1,12 = 560 000 ₸, через два года 560 000 · 1,12 = 627 200 ₸."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Ремонт",
+   "text": "Пол комнаты, план которой показан на рисунке, застилают ламинатом. В одной упаковке 2,2 м² ламината. С учётом 10 % запаса на подрезку сколько упаковок нужно купить?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"420\"><g font-family=\"sans-serif\" font-size=\"14\"><rect x=\"72\" y=\"35\" width=\"80\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"262\" y=\"35\" width=\"142\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"/><line x1=\"72\" y1=\"35\" x2=\"404\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"45\" x2=\"394\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"152\" y1=\"35\" x2=\"152\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"262\" y1=\"35\" x2=\"262\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"152\" y1=\"40\" x2=\"262\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"72\" y=\"273\" width=\"238\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"/><rect x=\"364\" y=\"273\" width=\"40\" height=\"10\" fill=\"currentColor\" fill-opacity=\"0.35\"/><line x1=\"72\" y1=\"283\" x2=\"310\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"364\" y1=\"283\" x2=\"404\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"273\" x2=\"310\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"364\" y1=\"273\" x2=\"394\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"310\" y1=\"273\" x2=\"310\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"364\" y1=\"273\" x2=\"364\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"364\" y1=\"273\" x2=\"364\" y2=\"219\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polyline points=\"310,273 310.5,266 311.8,259 314.1,252.3 317.2,246 321.2,240.1 325.8,234.8 331.1,230.2 337,226.2 343.3,223.1 350,220.8 357,219.5 364,219\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><rect x=\"72\" y=\"45\" width=\"10\" height=\"228\" fill=\"currentColor\" fill-opacity=\"0.35\"/><line x1=\"72\" y1=\"35\" x2=\"72\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"45\" x2=\"82\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"394\" y=\"45\" width=\"10\" height=\"228\" fill=\"currentColor\" fill-opacity=\"0.35\"/><line x1=\"404\" y1=\"35\" x2=\"404\" y2=\"283\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"394\" y1=\"45\" x2=\"394\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"82\" y1=\"23\" x2=\"394\" y2=\"23\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"82\" y1=\"31\" x2=\"82\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"394\" y1=\"31\" x2=\"394\" y2=\"18\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"82,23 89,20 89,26\" fill=\"currentColor\"/><polygon points=\"394,23 387,20 387,26\" fill=\"currentColor\"/><text x=\"238\" y=\"18\" fill=\"currentColor\" text-anchor=\"middle\">5,2 м</text><line x1=\"60\" y1=\"273\" x2=\"60\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"68\" y1=\"273\" x2=\"55\" y2=\"273\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"68\" y1=\"45\" x2=\"55\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"60,273 57,266 63,266\" fill=\"currentColor\"/><polygon points=\"60,45 57,52 63,52\" fill=\"currentColor\"/><text x=\"54\" y=\"164\" fill=\"currentColor\" text-anchor=\"end\">3,8 м</text></g></svg>",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "8"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Площадь пола 5,2 · 3,8 = 19,76 м², с запасом 19,76 · 1,1 = 21,736 м². 21,736 : 2,2 ≈ 9,88, значит нужно 10 упаковок."
+  },
+  {
+   "type": "single",
+   "topic": "Вероятность",
+   "text": "На школьной ярмарке продали 200 лотерейных билетов. На 12 из них выпадает книга, на 8 — наушники, остальные без выигрыша. Какова вероятность, что случайно купленный билет выигрышный?",
+   "options": [
+    "0,1",
+    "0,06",
+    "0,04",
+    "0,2"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Выигрышных билетов 12 + 8 = 20, вероятность \\(\\frac{20}{200} = 0{,}1\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Логика и множества",
+   "text": "В классе 30 учеников. 18 из них занимаются футболом, 14 — шахматами, а 5 учеников не ходят ни в одну из этих секций. Сколько учеников занимаются и футболом, и шахматами?",
+   "options": [
+    "2",
+    "7",
+    "9",
+    "12"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Хотя бы в одну секцию ходят 30 − 5 = 25 учеников. 18 + 14 − 25 = 7 учеников посещают обе секции."
+  }
+ ]
+}

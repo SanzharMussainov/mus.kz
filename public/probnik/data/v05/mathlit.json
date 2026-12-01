@@ -1,0 +1,173 @@
+{
+ "subject": "mathlit",
+ "variant": 5,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Выбор депозита",
+   "text": "Мадина хочет положить 1 000 000 ₸ на депозит. Условия трёх банков:\n\nБанк | Ставка | Начисление процентов\nБанк 1 | 14 % годовых | простые проценты: каждый год начисляется 14 % от первоначальной суммы\nБанк 2 | 13 % годовых | капитализация раз в год: в конце года 13 % прибавляются к вкладу\nБанк 3 | 12 % годовых | капитализация раз в квартал: каждые 3 месяца к вкладу прибавляется 3 %\n\nСнимать деньги и пополнять вклад Мадина не планирует."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Депозит",
+   "text": "Какая сумма будет на счёте Мадины через 2 года, если она выберет Банк 1?",
+   "options": [
+    "1 299 600 ₸",
+    "1 140 000 ₸",
+    "1 280 000 ₸",
+    "1 028 000 ₸"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Каждый год начисляется 14 % от 1 000 000 ₸, то есть 140 000 ₸. За 2 года: 1 000 000 + 280 000 = 1 280 000 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Сложные проценты",
+   "text": "Какая сумма будет на счёте через 1 год в Банке 3? Ответ округлите до целого числа тенге.",
+   "options": [
+    "1 120 000 ₸",
+    "1 125 509 ₸",
+    "1 092 727 ₸",
+    "1 130 000 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "За год 4 раза начисляется по 3 %: \\(1\\,000\\,000 \\cdot 1{,}03^4 \\approx 1\\,125\\,509\\) ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Выбор выгодного варианта",
+   "text": "В каком банке через 2 года на счёте окажется наибольшая сумма?",
+   "options": [
+    "в Банке 1",
+    "в Банке 2",
+    "в Банке 3",
+    "во всех банках одинаково"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Через 2 года: Банк 1 — 1 280 000 ₸, Банк 2 — \\(1\\,000\\,000 \\cdot 1{,}13^2 = 1\\,276\\,900\\) ₸, Банк 3 — \\(1\\,000\\,000 \\cdot 1{,}03^8 \\approx 1\\,266\\,770\\) ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Сложные проценты",
+   "text": "Через сколько полных лет сумма на счёте в Банке 2 впервые превысит 1 500 000 ₸?",
+   "options": [
+    "через 3 года",
+    "через 5 лет",
+    "через 4 года",
+    "через 6 лет"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(1\\,000\\,000 \\cdot 1{,}13^3 \\approx 1\\,442\\,897 < 1\\,500\\,000\\), а \\(1\\,000\\,000 \\cdot 1{,}13^4 \\approx 1\\,630\\,474 > 1\\,500\\,000\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Единицы измерения",
+   "text": "Файл размером 2,5 ГБ скачивают со скоростью 80 Мбит/с. Сколько секунд займёт скачивание? Считайте 1 ГБ = 1 024 МБ, 1 байт = 8 бит.",
+   "options": [
+    "32 с",
+    "250 с",
+    "2 048 с",
+    "256 с"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "2,5 ГБ = 2 560 МБ = 20 480 Мбит. 20 480 : 80 = 256 с."
+  },
+  {
+   "type": "single",
+   "topic": "Пропорции",
+   "text": "Для строительного раствора смешивают цемент и песок в отношении 3 : 5 по массе. Сколько килограммов песка в 120 кг такой смеси?",
+   "options": [
+    "45 кг",
+    "72 кг",
+    "75 кг",
+    "40 кг"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Всего 3 + 5 = 8 частей, одна часть 120 : 8 = 15 кг, песок — 5 частей: 75 кг."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Движение",
+   "text": "Из сёл \\(A\\) и \\(B\\) одновременно навстречу друг другу выехали два велосипедиста. Расстояние между сёлами и скорости велосипедистов указаны на рисунке. Через какое время велосипедисты встретятся?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 140\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"40\" y1=\"80\" x2=\"400\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"40\" cy=\"80\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"28\" y=\"86\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"15\" font-weight=\"bold\">A</text><circle cx=\"400\" cy=\"80\" r=\"6\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"412\" y=\"86\" fill=\"currentColor\" font-size=\"15\" font-weight=\"bold\">B</text><line x1=\"52\" y1=\"58\" x2=\"132\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"132,58 124.6,61.1 124.6,54.9\" fill=\"currentColor\"/><text x=\"92\" y=\"48\" fill=\"currentColor\" text-anchor=\"middle\">14 км/ч</text><line x1=\"388\" y1=\"58\" x2=\"308\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"308,58 315.4,54.9 315.4,61.1\" fill=\"currentColor\"/><text x=\"348\" y=\"48\" fill=\"currentColor\" text-anchor=\"middle\">16 км/ч</text><line x1=\"40\" y1=\"114\" x2=\"400\" y2=\"114\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"40\" y1=\"92\" x2=\"40\" y2=\"119\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"400\" y1=\"92\" x2=\"400\" y2=\"119\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"40,114 47,117 47,111\" fill=\"currentColor\"/><polygon points=\"400,114 393,117 393,111\" fill=\"currentColor\"/><text x=\"220\" y=\"131\" fill=\"currentColor\" text-anchor=\"middle\">54 км</text></g></svg>",
+   "options": [
+    "1 ч 8 мин",
+    "1 ч 48 мин",
+    "1 ч 30 мин",
+    "2 ч 15 мин"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Скорость сближения 14 + 16 = 30 км/ч, время 54 : 30 = 1,8 ч = 1 ч 48 мин."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Площадь",
+   "text": "Стену в ванной облицовывают прямоугольной плиткой. Размеры стены и одной плитки указаны на рисунке. Сколько плиток понадобится, если не учитывать запас и швы?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><rect x=\"70\" y=\"20\" width=\"216\" height=\"243\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"70\" y=\"236\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"88\" y=\"236\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"106\" y=\"236\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"124\" y=\"236\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"142\" y=\"236\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"70\" y=\"209\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"88\" y=\"209\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"106\" y=\"209\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><rect x=\"70\" y=\"182\" width=\"18\" height=\"27\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"70\" y1=\"277\" x2=\"286\" y2=\"277\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"70\" y1=\"267\" x2=\"70\" y2=\"282\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"286\" y1=\"267\" x2=\"286\" y2=\"282\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"70,277 77,280 77,274\" fill=\"currentColor\"/><polygon points=\"286,277 279,280 279,274\" fill=\"currentColor\"/><text x=\"178\" y=\"294\" fill=\"currentColor\" text-anchor=\"middle\">2,4 м</text><line x1=\"56\" y1=\"263\" x2=\"56\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"66\" y1=\"263\" x2=\"51\" y2=\"263\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"66\" y1=\"20\" x2=\"51\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"56,263 53,256 59,256\" fill=\"currentColor\"/><polygon points=\"56,20 53,27 59,27\" fill=\"currentColor\"/><text x=\"50\" y=\"146.5\" fill=\"currentColor\" text-anchor=\"end\">2,7 м</text><text x=\"340\" y=\"83\" fill=\"currentColor\" text-anchor=\"middle\">плитка</text><rect x=\"310\" y=\"95\" width=\"60\" height=\"90\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"310\" y1=\"197\" x2=\"370\" y2=\"197\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"310\" y1=\"189\" x2=\"310\" y2=\"202\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"370\" y1=\"189\" x2=\"370\" y2=\"202\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"310,197 317,200 317,194\" fill=\"currentColor\"/><polygon points=\"370,197 363,200 363,194\" fill=\"currentColor\"/><text x=\"340\" y=\"214\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">20 см</text><line x1=\"382\" y1=\"185\" x2=\"382\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"374\" y1=\"185\" x2=\"387\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"374\" y1=\"95\" x2=\"387\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"382,185 385,178 379,178\" fill=\"currentColor\"/><polygon points=\"382,95 385,102 379,102\" fill=\"currentColor\"/><text x=\"388\" y=\"145\" fill=\"currentColor\" font-size=\"13\">30 см</text></g></svg>",
+   "options": [
+    "1 080",
+    "108",
+    "96",
+    "120"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Площадь стены 2,4 · 2,7 = 6,48 м² = 64 800 см², площадь плитки 20 · 30 = 600 см². 64 800 : 600 = 108 плиток (по 12 плиток в 9 рядов)."
+  },
+  {
+   "type": "single",
+   "rev": 2,
+   "topic": "Статистика",
+   "text": "На диаграмме показаны баллы пяти учеников за пробный тест. После того как тест написал шестой ученик, средний балл всех шестерых стал 84. Какой балл получил шестой ученик?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 250\" width=\"400\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"44\" y1=\"220\" x2=\"48\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"225\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"48\" y1=\"182.8\" x2=\"388\" y2=\"182.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"182.8\" x2=\"48\" y2=\"182.8\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"187.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">20</text><line x1=\"48\" y1=\"145.6\" x2=\"388\" y2=\"145.6\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"145.6\" x2=\"48\" y2=\"145.6\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"150.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">40</text><line x1=\"48\" y1=\"108.4\" x2=\"388\" y2=\"108.4\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"108.4\" x2=\"48\" y2=\"108.4\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"113.4\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">60</text><line x1=\"48\" y1=\"71.2\" x2=\"388\" y2=\"71.2\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"71.2\" x2=\"48\" y2=\"71.2\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"76.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">80</text><line x1=\"48\" y1=\"34\" x2=\"388\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.35\"/><line x1=\"44\" y1=\"34\" x2=\"48\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"41\" y=\"39\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">100</text><line x1=\"48\" y1=\"220\" x2=\"388\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"220\" x2=\"48\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"8\" y=\"16\" fill=\"currentColor\" font-size=\"13\">Балл</text><rect x=\"61.6\" y=\"74.9\" width=\"40.8\" height=\"145.1\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"82\" y=\"69.9\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">78</text><text x=\"82\" y=\"237\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Айбек</text><rect x=\"129.6\" y=\"61.9\" width=\"40.8\" height=\"158.1\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"150\" y=\"56.9\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">85</text><text x=\"150\" y=\"237\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Дана</text><rect x=\"197.6\" y=\"71.2\" width=\"40.8\" height=\"148.8\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"218\" y=\"66.2\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">80</text><text x=\"218\" y=\"237\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Ерлан</text><rect x=\"265.6\" y=\"52.6\" width=\"40.8\" height=\"167.4\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"286\" y=\"47.6\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">90</text><text x=\"286\" y=\"237\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Жанна</text><rect x=\"333.6\" y=\"76.8\" width=\"40.8\" height=\"143.2\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"354\" y=\"71.8\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">77</text><text x=\"354\" y=\"237\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">Карина</text></g></svg>",
+   "options": [
+    "86",
+    "84",
+    "92",
+    "94"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Сумма баллов пятерых 78 + 85 + 80 + 90 + 77 = 410, шестерых 6 · 84 = 504. Шестой ученик набрал 504 − 410 = 94."
+  },
+  {
+   "type": "single",
+   "topic": "Логические задачи",
+   "text": "Арман старше Берика, Берик старше Дины, Ерлан младше Дины, а Айжан старше Армана. Кто из пятерых третий по старшинству (если считать от самого старшего)?",
+   "options": [
+    "Берик",
+    "Арман",
+    "Дина",
+    "Айжан"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "По старшинству: Айжан, Арман, Берик, Дина, Ерлан. Третий — Берик."
+  }
+ ]
+}

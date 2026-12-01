@@ -1,0 +1,685 @@
+{
+ "subject": "informatics",
+ "variant": 6,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Обработка списка температур",
+   "text": "Ученик написал программу на Python, которая обрабатывает список t с показаниями температуры воздуха (в °C) за семь дней. Текст программы приведён в заданиях 26–30. Переменная pos считает дни с положительной температурой, s — сумму положительных температур, mx — максимальную температуру."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Устройство компьютера",
+   "text": "Какое из перечисленных устройств предназначено только для ввода информации в компьютер?",
+   "options": [
+    "Принтер",
+    "Монитор",
+    "Сканер",
+    "Акустические колонки"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Сканер переводит изображение с бумаги в цифровой вид и передаёт его в компьютер, то есть вводит информацию. Принтер, монитор и колонки — устройства вывода."
+  },
+  {
+   "type": "single",
+   "topic": "Алгоритмы на графах: кратчайший путь",
+   "text": "Между населёнными пунктами A, B, C, D, E, F построены дороги. Протяжённость дорог (в километрах) указана на схеме. Определите длину кратчайшего пути из пункта A в пункт F. Передвигаться можно только по изображённым дорогам.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\"><line x1=\"51.1\" y1=\"139.9\" x2=\"138.9\" y2=\"60.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"102.4\" y=\"113.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"51.1\" y1=\"160.1\" x2=\"138.9\" y2=\"239.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"87.6\" y=\"213.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"150\" y1=\"65\" x2=\"150\" y2=\"235\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"161\" y=\"155\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"165\" y1=\"50\" x2=\"275\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"66\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">5</text><line x1=\"158.6\" y1=\"237.7\" x2=\"281.4\" y2=\"62.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"227.8\" y=\"124.7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">8</text><line x1=\"165\" y1=\"250\" x2=\"275\" y2=\"250\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"266\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">10</text><line x1=\"290\" y1=\"65\" x2=\"290\" y2=\"235\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"279\" y=\"155\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"301.1\" y1=\"60.1\" x2=\"388.9\" y2=\"139.9\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"337.6\" y=\"113.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">6</text><line x1=\"301.1\" y1=\"239.9\" x2=\"388.9\" y2=\"160.1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"352.4\" y=\"213.1\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text><circle cx=\"40\" cy=\"150\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"40\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"40\" y=\"155\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">A</text><circle cx=\"150\" cy=\"50\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"55\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">B</text><circle cx=\"150\" cy=\"250\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"250\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"255\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">C</text><circle cx=\"290\" cy=\"50\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"290\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290\" y=\"55\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">D</text><circle cx=\"290\" cy=\"250\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"290\" cy=\"250\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"290\" y=\"255\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">E</text><circle cx=\"400\" cy=\"150\" r=\"15\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"400\" cy=\"150\" r=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"400\" y=\"155\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">F</text></svg>",
+   "options": [
+    "14",
+    "15",
+    "12",
+    "13"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Кратчайший путь A → C → B → D → E → F: 2 + 1 + 5 + 2 + 3 = 13 км. Пути A → B → D → E → F и A → C → B → D → F имеют длину 14 км, A → C → E → F — 15 км.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование текста",
+   "text": "Сообщение из 80 символов записано с помощью алфавита мощностью 64 символа. Каждый символ кодируется минимально возможным одинаковым числом бит. Каков информационный объём сообщения в байтах?",
+   "options": [
+    "60",
+    "80",
+    "480",
+    "64"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(64 = 2^6\\), значит, на один символ нужно 6 бит. 80 · 6 = 480 бит = 60 байт."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Переведите число \\(101101_2\\) в десятичную систему счисления.",
+   "options": [
+    "43",
+    "46",
+    "55",
+    "45"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(101101_2 = 32 + 8 + 4 + 1 = 45\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Запишите число \\(172_{10}\\) в шестнадцатеричной системе счисления.",
+   "options": [
+    "CA",
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "172 = 10 · 16 + 12; цифра 10 записывается как A, 12 — как C. Получаем \\(\\mathrm{AC}_{16}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети",
+   "text": "Какой протокол используется для передачи веб-страниц в зашифрованном виде?",
+   "options": [
+    "FTP",
+    "HTTPS",
+    "SMTP",
+    "HTTP"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "HTTPS — защищённая версия HTTP, данные между браузером и сервером передаются в зашифрованном виде."
+  },
+  {
+   "type": "single",
+   "topic": "HTML",
+   "text": "Какой тег HTML используется для создания гиперссылки?",
+   "options": [
+    "<href>",
+    "<img>",
+    "<li>",
+    "<a>"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Гиперссылка задаётся тегом <a>, адрес перехода указывается в его атрибуте href."
+  },
+  {
+   "type": "single",
+   "topic": "Информационная безопасность",
+   "text": "Как называется вид интернет-мошенничества, при котором пользователя заманивают на поддельный сайт, чтобы выманить логин и пароль?",
+   "options": [
+    "Спам",
+    "DDoS-атака",
+    "Шифрование",
+    "Фишинг"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Фишинг — получение доступа к конфиденциальным данным через поддельные сайты и письма, похожие на настоящие."
+  },
+  {
+   "type": "single",
+   "topic": "Программное обеспечение",
+   "text": "Что из перечисленного относится к системному программному обеспечению?",
+   "options": [
+    "Операционная система",
+    "Текстовый редактор",
+    "Графический редактор",
+    "Браузер"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Операционная система управляет ресурсами компьютера и относится к системному ПО; редакторы и браузер — прикладные программы."
+  },
+  {
+   "type": "single",
+   "topic": "Логические схемы",
+   "text": "На рисунке изображена логическая схема: & — элемент И (конъюнкция), 1 — элемент ИЛИ (дизъюнкция), кружок на выходе элемента означает отрицание НЕ. Сколько существует наборов значений входов A, B, C, при которых на выходе F получается 1?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 185\" width=\"370\"><text x=\"18\" y=\"45\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">A</text><text x=\"18\" y=\"100\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">B</text><text x=\"18\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">C</text><rect x=\"80\" y=\"22\" width=\"44\" height=\"36\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"102\" y=\"41\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">1</text><circle cx=\"128\" cy=\"40\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"30,40 80,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"175\" y=\"21.3\" width=\"44\" height=\"56\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"197\" y=\"40.3\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">&amp;</text><polyline points=\"132,40 175,40\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"30,95 150,95 150,58.7 175,58.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><rect x=\"270\" y=\"30.7\" width=\"44\" height=\"56\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"292\" y=\"49.7\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"currentColor\">1</text><polyline points=\"219,49.3 270,49.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"30,160 245,160 245,68 270,68\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polyline points=\"314,58.7 350,58.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"356\" y=\"50.7\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"currentColor\">F</text></svg>",
+   "options": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Схема вычисляет \\(F = (\\lnot A \\land B) \\lor C\\). При C = 1 выход равен 1 для всех 4 наборов A, B; при C = 0 нужно A = 0, B = 1 — ещё один набор. Всего 5.",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Python: арифметика",
+   "text": "Что выведет программа с целочисленным делением?",
+   "code": "x = 23\nprint(x // 4 * 2 + x % 4)",
+   "options": [
+    "13",
+    "8",
+    "10",
+    "11"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "23 // 4 = 5, 5 · 2 = 10; 23 % 4 = 3; 10 + 3 = 13."
+  },
+  {
+   "type": "single",
+   "topic": "Python: строки",
+   "text": "Что выведет программа, использующая срез строки?",
+   "code": "s = \"информатика\"\nprint(s[2:6])",
+   "options": [
+    "нфор",
+    "форма",
+    "форм",
+    "орма"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Срез s[2:6] берёт символы с индексами 2, 3, 4, 5 (нумерация с нуля): «ф», «о», «р», «м»."
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование изображения",
+   "text": "Растровое изображение размером 1024 × 768 пикселей использует палитру из 256 цветов. Каков информационный объём изображения без сжатия?",
+   "options": [
+    "96 Кбайт",
+    "384 Кбайт",
+    "768 Кбайт",
+    "6144 Кбайт"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(256 = 2^8\\), на пиксель 8 бит = 1 байт. 1024 · 768 · 1 байт = 786 432 байт = 768 Кбайт."
+  },
+  {
+   "type": "single",
+   "topic": "Python: условия",
+   "text": "Определите, какое число выведет программа с условным оператором.",
+   "code": "a = 7\nb = 12\nif a > b or b % a == 5:\n    c = a + b\nelse:\n    c = b - a\nprint(c)",
+   "options": [
+    "5",
+    "12",
+    "19",
+    "84"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Условие a > b ложно, но 12 % 7 = 5, поэтому всё условие с or истинно и c = 7 + 12 = 19."
+  },
+  {
+   "type": "single",
+   "topic": "Электронные таблицы: адресация",
+   "text": "В ячейке C1 электронной таблицы записана формула =$A1+B$1. Её скопировали в ячейку D3. Какая формула окажется в ячейке D3?",
+   "options": [
+    "=$A1+C$1",
+    "=$A3+C$1",
+    "=$A3+B$1",
+    "=$B3+C$1"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "При копировании на 1 столбец вправо и 2 строки вниз не меняются части со знаком $: в $A1 меняется только номер строки (A3), в B$1 — только столбец (C$1)."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: IP-адрес",
+   "text": "Какая из записей может быть IP-адресом компьютера (IPv4)?",
+   "options": [
+    "192.168.256.1",
+    "192.168.10.254",
+    "10.0.0",
+    "172.16.1.2.3"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "IPv4-адрес — это четыре числа от 0 до 255, разделённых точками. Число 256 недопустимо, а в других записях не четыре числа."
+  },
+  {
+   "type": "single",
+   "topic": "Базы данных",
+   "text": "Как называется поле (или набор полей) таблицы, значения которого однозначно определяют каждую запись?",
+   "options": [
+    "Первичный ключ",
+    "Внешний ключ",
+    "Запрос",
+    "Отчёт"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Первичный ключ уникален для каждой записи таблицы и позволяет однозначно её найти."
+  },
+  {
+   "type": "single",
+   "topic": "Алгоритмы: блок-схема",
+   "text": "Дана блок-схема алгоритма. Что будет выведено в результате его выполнения?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\"><rect x=\"75\" y=\"7\" width=\"110\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"27\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Начало</text><polyline points=\"130,37 130,60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"130,60 133.6,52 126.4,52\" fill=\"currentColor\"/><rect x=\"70\" y=\"60\" width=\"120\" height=\"50\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"81\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">a := 1</text><text x=\"130\" y=\"99\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">k := 0</text><polyline points=\"130,110 130,132\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"130,132 133.6,124 126.4,124\" fill=\"currentColor\"/><polygon points=\"130,132 190,160 130,188 70,160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"130\" y=\"165\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">a &lt; 50</text><polyline points=\"130,188 130,215\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"130,215 133.6,207 126.4,207\" fill=\"currentColor\"/><text x=\"146\" y=\"207\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">да</text><rect x=\"60\" y=\"215\" width=\"140\" height=\"50\" rx=\"0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"236\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">a := 2 · a + 1</text><text x=\"130\" y=\"254\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">k := k + 1</text><polyline points=\"130,265 130,285 30,285 30,121 130,121\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"130,121 122,117.4 122,124.6\" fill=\"currentColor\"/><polyline points=\"190,160 320,160 320,224\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"320,224 323.6,216 316.4,216\" fill=\"currentColor\"/><text x=\"208\" y=\"152\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">нет</text><polygon points=\"270,224 390,224 370,256 250,256\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"245\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">вывод k, a</text><polyline points=\"320,256 320,283\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"320,283 323.6,275 316.4,275\" fill=\"currentColor\"/><rect x=\"270\" y=\"283\" width=\"100\" height=\"30\" rx=\"15\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"320\" y=\"303\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">Конец</text></svg>",
+   "options": [
+    "4 31",
+    "6 127",
+    "5 63",
+    "5 31"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Пока a < 50, выполняется тело цикла: a принимает значения 3, 7, 15, 31, 63, а k — значения 1, 2, 3, 4, 5. При a = 63 условие ложно, выводится «5 63».",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Кодирование звука",
+   "text": "Производится двухканальная (стерео) звукозапись с частотой дискретизации 32 кГц и глубиной кодирования 16 бит. Запись длится 2 минуты, сжатие не используется. Какой размер полученного файла в Мбайт? Ответ округлите до целого.",
+   "options": [
+    "15",
+    "7",
+    "30",
+    "120"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "32 000 · 2 байта · 2 канала · 120 с = 15 360 000 байт ≈ 14,6 Мбайт ≈ 15 Мбайт."
+  },
+  {
+   "type": "single",
+   "topic": "Python: циклы",
+   "text": "Определите значение s, которое выведет программа после выполнения цикла.",
+   "code": "s = 0\nfor i in range(2, 15, 3):\n    s += i\nprint(s)",
+   "options": [
+    "26",
+    "40",
+    "54",
+    "25"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "range(2, 15, 3) даёт числа 2, 5, 8, 11, 14; их сумма равна 40."
+  },
+  {
+   "type": "single",
+   "topic": "Компьютерные сети: маска",
+   "text": "IP-адрес узла 192.168.37.200, маска сети 255.255.255.224. Каков адрес сети?",
+   "options": [
+    "192.168.37.224",
+    "192.168.37.0",
+    "192.168.37.200",
+    "192.168.37.192"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Адрес сети — поразрядная конъюнкция адреса и маски. \\(200 = 11001000_2\\), \\(224 = 11100000_2\\); их поразрядная конъюнкция равна \\(11000000_2 = 192\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Python: списки",
+   "text": "Что выведет программа, работающая со списком a?",
+   "code": "a = [4, 9, 2, 7, 5]\na.sort()\na.append(a[1] * 3)\nprint(a[-1] + a[2])",
+   "options": [
+    "29",
+    "17",
+    "14",
+    "21"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После сортировки a = [2, 4, 5, 7, 9]. Добавляется a[1] · 3 = 12, тогда a[-1] + a[2] = 12 + 5 = 17."
+  },
+  {
+   "type": "single",
+   "topic": "Python: функции и рекурсия",
+   "text": "Что выведет программа с рекурсивной функцией f?",
+   "code": "def f(n):\n    if n <= 1:\n        return 1\n    return n + f(n - 2)\n\nprint(f(9))",
+   "options": [
+    "25",
+    "24",
+    "45",
+    "16"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "f(9) = 9 + f(7) = 9 + 7 + f(5) = … = 9 + 7 + 5 + 3 + f(1) = 24 + 1 = 25."
+  },
+  {
+   "type": "single",
+   "topic": "Логика: число решений",
+   "text": "Сколько существует различных наборов значений логических переменных x, y, z, w, при которых выражение \\((x \\to y) \\land (z \\lor w)\\) истинно?",
+   "options": [
+    "6",
+    "12",
+    "8",
+    "9"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(x \\to y\\) истинна на 3 наборах (x, y) из 4, \\(z \\lor w\\) — на 3 наборах (z, w) из 4. Переменные независимы, поэтому 3 · 3 = 9."
+  },
+  {
+   "type": "single",
+   "topic": "Системы счисления",
+   "text": "Сколько единиц содержится в двоичной записи числа \\(8^5 + 2^7 - 4\\)?",
+   "options": [
+    "5",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(8^5 = 2^{15}\\) даёт одну единицу. \\(2^7 - 4 = 124 = 1111100_2\\) — пять единиц. Всего 6."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: трассировка",
+   "text": "Что выведет исходная программа?",
+   "code": "t = [3, -2, 5, 0, -4, 6, 1]\npos = 0\ns = 0\nmx = t[0]\nfor x in t:\n    if x > 0:\n        pos += 1\n        s += x\n    if x > mx:\n        mx = x\nprint(pos, s, mx)",
+   "options": [
+    "4 15 6",
+    "5 15 6",
+    "4 9 6",
+    "4 15 5"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Положительные элементы: 3, 5, 6, 1 — их 4, сумма 15; наибольший элемент 6."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: трассировка",
+   "text": "Что выведет программа, если условие x > 0 заменить на x >= 0?",
+   "code": "t = [3, -2, 5, 0, -4, 6, 1]\npos = 0\ns = 0\nmx = t[0]\nfor x in t:\n    if x > 0:\n        pos += 1\n        s += x\n    if x > mx:\n        mx = x\nprint(pos, s, mx)",
+   "options": [
+    "4 15 6",
+    "5 16 6",
+    "5 15 6",
+    "7 15 6"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Теперь учитывается и 0: таких элементов 5 (3, 5, 0, 6, 1), сумма не меняется (15), максимум 6."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: циклы",
+   "text": "Сколько раз выполнится тело цикла for в исходной программе?",
+   "code": "t = [3, -2, 5, 0, -4, 6, 1]\npos = 0\ns = 0\nmx = t[0]\nfor x in t:\n    if x > 0:\n        pos += 1\n        s += x\n    if x > mx:\n        mx = x\nprint(pos, s, mx)",
+   "options": [
+    "4",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Цикл for x in t перебирает все элементы списка, а их 7."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: трассировка",
+   "text": "Что выведет программа, если в списке t число 6 заменить на −6?",
+   "code": "t = [3, -2, 5, 0, -4, 6, 1]\npos = 0\ns = 0\nmx = t[0]\nfor x in t:\n    if x > 0:\n        pos += 1\n        s += x\n    if x > mx:\n        mx = x\nprint(pos, s, mx)",
+   "options": [
+    "4 9 5",
+    "3 9 5",
+    "3 9 6",
+    "3 15 5"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Положительными останутся 3, 5, 1: их 3, сумма 9; максимум теперь 5."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Python: модификация программы",
+   "text": "Какой командой нужно заменить последнюю строку программы, чтобы она выводила среднее арифметическое положительных температур?",
+   "code": "t = [3, -2, 5, 0, -4, 6, 1]\npos = 0\ns = 0\nmx = t[0]\nfor x in t:\n    if x > 0:\n        pos += 1\n        s += x\n    if x > mx:\n        mx = x\nprint(pos, s, mx)",
+   "options": [
+    "print(s / len(t))",
+    "print(s / pos)",
+    "print(pos / s)",
+    "print(s // len(t))"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Среднее положительных — сумма положительных s, делённая на их количество pos: \\(\\frac{15}{4} = 3{,}75\\)."
+  },
+  {
+   "type": "match",
+   "topic": "Единицы измерения информации",
+   "text": "Установите соответствие между величиной и её значением в битах.",
+   "items": [
+    "0,5 Кбайт",
+    "64 байта"
+   ],
+   "options": [
+    "4000 бит",
+    "4096 бит",
+    "16 384 бит",
+    "512 бит"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "0,5 Кбайт = 512 байт = 512 · 8 = 4096 бит; 64 байта = 64 · 8 = 512 бит.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Системы счисления",
+   "text": "Число \\(10011100_2\\) записали в других системах счисления. Установите соответствие между системой счисления и записью числа в ней.",
+   "items": [
+    "шестнадцатеричная система",
+    "восьмеричная система"
+   ],
+   "options": [
+    "\\(432_8\\)",
+    "\\(234_8\\)",
+    "\\(\\mathrm{C9}_{16}\\)",
+    "\\(\\mathrm{9C}_{16}\\)"
+   ],
+   "answer": [
+    3,
+    1
+   ],
+   "explanation": "\\(10011100_2 = 156\\). Для перевода в шестнадцатеричную систему разбиваем на четвёрки: 1001 1100 → 9C; в восьмеричную — на тройки справа: 10 011 100 → 234.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Устройство компьютера",
+   "text": "Установите соответствие между устройством компьютера и его назначением.",
+   "items": [
+    "Оперативная память",
+    "Видеокарта"
+   ],
+   "options": [
+    "формирует изображение, которое выводится на монитор",
+    "временно хранит выполняемые программы и данные, с которыми они работают",
+    "хранит файлы и после выключения питания",
+    "подключает компьютер к локальной сети"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "Оперативная память хранит программы и данные во время работы и очищается при выключении. Видеокарта формирует изображение для монитора. Файлы хранит жёсткий диск или SSD, к сети подключает сетевая карта.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Python: выражения",
+   "text": "Установите соответствие между командой Python и числом, которое она выведет.",
+   "items": [
+    "print(17 // 5 + 17 % 5)",
+    "print(int('12') + int('3'))"
+   ],
+   "options": [
+    "123",
+    "6",
+    "5",
+    "15"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "17 // 5 = 3, 17 % 5 = 2, 3 + 2 = 5. int('12') + int('3') = 12 + 3 = 15: строки сначала преобразуются в числа, поэтому они складываются, а не склеиваются.",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Современные IT: 3D-моделирование",
+   "text": "Установите соответствие между понятием трёхмерного моделирования и его определением.",
+   "items": [
+    "Полигон",
+    "Рендеринг"
+   ],
+   "options": [
+    "плоский многоугольник (чаще треугольник или четырёхугольник), из которых складывается поверхность 3D-модели",
+    "изображение (рисунок), которое накладывается на поверхность 3D-модели",
+    "построение итогового изображения сцены с учётом освещения, материалов и положения камеры",
+    "точка в пространстве, заданная тремя координатами"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Поверхность 3D-модели состоит из полигонов — многоугольников. Рендеринг — получение готового изображения сцены. Изображение на поверхности — текстура, точка с тремя координатами — вершина.",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Логические выражения",
+   "text": "Укажите все выражения, тождественно равные импликации \\(A \\to B\\).",
+   "options": [
+    "\\(\\lnot A \\land B\\)",
+    "\\(\\lnot (A \\land \\lnot B)\\)",
+    "\\(\\lnot B \\to \\lnot A\\)",
+    "\\(\\lnot A \\lor B\\)",
+    "\\(B \\to A\\)",
+    "\\(A \\land \\lnot B\\)"
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": "\\(A \\to B\\) ложна только при A = 1, B = 0. Так же ведут себя \\(\\lnot A \\lor B\\), контрапозиция \\(\\lnot B \\to \\lnot A\\) и \\(\\lnot (A \\land \\lnot B)\\). \\(B \\to A\\) — обратная импликация, она ложна при A = 0, B = 1."
+  },
+  {
+   "type": "multi",
+   "topic": "Компьютерные сети",
+   "text": "Укажите все верные утверждения.",
+   "options": [
+    "Протокол FTP предназначен для отправки электронной почты",
+    "Адрес IPv4 имеет длину 32 бита",
+    "В адресе https://edu.kz/test/index.html имя сервера — index.html",
+    "Протокол HTTP шифрует передаваемые данные",
+    "Маска 255.255.255.0 содержит 16 единиц в двоичной записи",
+    "Служба DNS преобразует доменное имя в IP-адрес"
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": "DNS сопоставляет доменные имена и IP-адреса; IPv4-адрес — 4 байта = 32 бита. В маске 255.255.255.0 24 единицы, сервер в URL — edu.kz, почту отправляют по SMTP, шифрование даёт HTTPS, а не HTTP."
+  },
+  {
+   "type": "multi",
+   "topic": "Электронные таблицы: функции",
+   "text": "В ячейках A1:A5 электронной таблицы записаны числа 4, 7, 2, 9, 3 (соответственно). Укажите все формулы, значение которых равно 9.",
+   "options": [
+    "=МИН(A1:A5)*A5",
+    "=СРЗНАЧ(A1:A5)",
+    "=МАКС(A1:A5)",
+    "=A2+A3",
+    "=СУММ(A1:A3)-4",
+    "=СЧЁТ(A1:A5)"
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "МАКС = 9; СУММ(A1:A3) − 4 = 13 − 4 = 9; A2 + A3 = 7 + 2 = 9. СЧЁТ = 5, СРЗНАЧ = \\(\\frac{25}{5} = 5\\), МИН · A5 = 2 · 3 = 6."
+  },
+  {
+   "type": "multi",
+   "topic": "Базы данных: SQL",
+   "text": "Таблица Ученики содержит поля Фамилия, Класс, Балл и пять записей:\nАхметов | 11А | 85\nБеков | 11Б | 92\nКим | 11А | 78\nОмарова | 11Б | 64\nСейткали | 11А | 92\nУкажите все запросы, результат которых содержит ровно 2 записи.",
+   "options": [
+    "SELECT * FROM Ученики WHERE Класс = '11Б'",
+    "SELECT * FROM Ученики WHERE Балл > 85",
+    "SELECT * FROM Ученики WHERE Класс = '11А' AND Балл >= 80",
+    "SELECT * FROM Ученики WHERE Балл < 70",
+    "SELECT * FROM Ученики WHERE Класс = '11А' OR Балл = 92",
+    "SELECT * FROM Ученики WHERE Балл BETWEEN 80 AND 90"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Балл > 85: Беков, Сейткали; класс 11Б: Беков, Омарова; 11А и балл ≥ 80: Ахметов, Сейткали. Остальные запросы возвращают 1, 4 и 1 запись."
+  },
+  {
+   "type": "multi",
+   "topic": "Python: функции и списки",
+   "text": "После выполнения фрагмента программы укажите все верные утверждения о списке b.",
+   "code": "def g(a):\n    res = []\n    for x in a:\n        if x % 3 == 0:\n            res.append(x // 3)\n        elif x % 2 == 0:\n            res.append(x * 2)\n    return res\n\nb = g([9, 4, 7, 12, 10, 5])",
+   "options": [
+    "max(b) равно 12",
+    "Число 7 входит в список b",
+    "b[0] равно 3",
+    "b[-1] равно 10",
+    "len(b) равно 4",
+    "sum(b) равно 35"
+   ],
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "explanation": "9 → 3, 4 → 8, 7 пропускается, 12 → 4, 10 → 20, 5 пропускается; b = [3, 8, 4, 20]. Длина 4, первый элемент 3, сумма 35, максимум 20."
+  }
+ ]
+}

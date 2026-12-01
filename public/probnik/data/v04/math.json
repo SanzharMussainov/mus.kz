@@ -1,0 +1,680 @@
+{
+ "subject": "math",
+ "variant": 4,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Производство деталей",
+   "text": "Цех выпускает одинаковые детали на двух станках. Первый станок изготавливает 50 деталей в час, из них 2 % бракованных. Второй станок изготавливает 75 деталей в час, из них 4 % бракованных. Оба станка работают всю смену — 8 часов.\n\nСебестоимость одной детали (включая бракованные) 500 тг. Годная деталь продаётся за 800 тг, бракованные детали не продаются."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Вычисления",
+   "text": "Вычислите: \\(3{,}6 \\cdot 1\\frac{1}{4} - 2\\frac{1}{2} : 0{,}5\\).",
+   "options": [
+    "0,5",
+    "−0,5",
+    "4",
+    "−1"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(3{,}6 \\cdot 1{,}25 = 4{,}5\\); \\(2{,}5 : 0{,}5 = 5\\); \\(4{,}5 - 5 = -0{,}5\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Проценты",
+   "text": "Товар стоил 8 000 тг, а после снижения цены стал стоить 6 800 тг. На сколько процентов снизили цену?",
+   "options": [
+    "примерно на 17,6 %",
+    "на 12 %",
+    "на 15 %",
+    "на 20 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Цену снизили на 1 200 тг; \\(1\\,200 : 8\\,000 = 0{,}15\\), то есть на 15 %. Проценты считаются от первоначальной цены."
+  },
+  {
+   "type": "single",
+   "topic": "Степени",
+   "text": "Вычислите: \\(16^{\\frac{3}{4}} - 27^{\\frac{2}{3}}\\).",
+   "options": [
+    "−1",
+    "1",
+    "17",
+    "−17"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(16^{\\frac{3}{4}} = (2^{4})^{\\frac{3}{4}} = 2^{3} = 8\\); \\(27^{\\frac{2}{3}} = (3^{3})^{\\frac{2}{3}} = 3^{2} = 9\\); \\(8 - 9 = -1\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Иррациональные уравнения",
+   "text": "Решите уравнение \\(\\sqrt{x + 7} - x = 1\\).",
+   "options": [
+    "3",
+    "−3",
+    "−3; 2",
+    "2"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(\\sqrt{x + 7} = x + 1 \\Rightarrow x + 7 = x^{2} + 2x + 1\\), \\(x^{2} + x - 6 = 0\\), \\(x = 2\\) или \\(x = -3\\). При \\(x = -3\\) правая часть \\(x + 1 < 0\\), корень посторонний. Ответ: 2."
+  },
+  {
+   "type": "single",
+   "topic": "Преобразование выражений",
+   "text": "Найдите значение выражения \\((x + 3)^{2} - (x - 3)^{2}\\) при \\(x = \\frac{1}{6}\\).",
+   "options": [
+    "18",
+    "6",
+    "2",
+    "1"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\((x + 3)^{2} - (x - 3)^{2} = 12x\\) (разность квадратов); \\(12 \\cdot \\frac{1}{6} = 2\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Текстовые задачи",
+   "text": "Катер прошёл 36 км по течению реки за 2 ч, а обратный путь — за 3 ч. Найдите скорость течения реки.",
+   "options": [
+    "3 км/ч",
+    "15 км/ч",
+    "6 км/ч",
+    "2,5 км/ч"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Скорость по течению \\(36 : 2 = 18\\) км/ч, против течения \\(36 : 3 = 12\\) км/ч. Скорость течения \\(\\frac{18 - 12}{2} = 3\\) км/ч."
+  },
+  {
+   "type": "single",
+   "topic": "Квадратные уравнения",
+   "text": "Один из корней уравнения \\(x^{2} - kx + 12 = 0\\) равен 3. Найдите \\(k\\).",
+   "options": [
+    "5",
+    "4",
+    "−7",
+    "7"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Подставим \\(x = 3\\): \\(9 - 3k + 12 = 0\\), \\(k = 7\\) (второй корень \\(12 : 3 = 4\\))."
+  },
+  {
+   "type": "single",
+   "topic": "Системы уравнений",
+   "text": "Пары чисел \\((x;\\,y)\\) удовлетворяют системе \\(\\begin{cases}xy = 6, \\\\ x + y = 5.\\end{cases}\\) Найдите \\(x^2 + y^2\\).",
+   "options": [
+    "25",
+    "13",
+    "37",
+    "12"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(x^{2} + y^{2} = (x + y)^{2} - 2xy = 25 - 12 = 13\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Квадратные неравенства",
+   "text": "Найдите наибольшее целое решение неравенства \\(x^{2} + 3x - 10 \\le 0\\).",
+   "options": [
+    "2",
+    "5",
+    "−5",
+    "3"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Корни трёхчлена −5 и 2, решение неравенства \\([-5;\\,2]\\). Наибольшее целое решение 2."
+  },
+  {
+   "type": "single",
+   "topic": "Модуль",
+   "text": "Решите уравнение \\(|x - 1| = 2x + 4\\).",
+   "options": [
+    "\\(\\frac{5}{3}\\)",
+    "−5",
+    "−5; −1",
+    "−1"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "При \\(x \\ge 1\\): \\(x - 1 = 2x + 4\\), \\(x = -5\\) — не подходит. При \\(x < 1\\): \\(1 - x = 2x + 4\\), \\(x = -1\\) — подходит. Проверка: \\(|-2| = 2 = 2 \\cdot (-1) + 4\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Арифметическая прогрессия",
+   "text": "Найдите сумму всех двузначных натуральных чисел, кратных 7.",
+   "options": [
+    "686",
+    "735",
+    "728",
+    "784"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Это прогрессия 14, 21, …, 98 из 13 членов; \\(S = \\frac{14 + 98}{2} \\cdot 13 = 728\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Показательные неравенства",
+   "text": "Решите неравенство \\(0{,}2^{x - 1} \\ge 25\\).",
+   "options": [
+    "\\([3;\\,+\\infty)\\)",
+    "\\([-1;\\,+\\infty)\\)",
+    "\\((-\\infty;\\,3]\\)",
+    "\\((-\\infty;\\,-1]\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(0{,}2 = 5^{-1}\\), поэтому \\(5^{1 - x} \\ge 5^{2}\\); основание больше 1: \\(1 - x \\ge 2\\), \\(x \\le -1\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Логарифмические уравнения",
+   "text": "Найдите сумму корней уравнения \\(\\log_{2}(x^{2} - 3x) = 2\\).",
+   "options": [
+    "−1",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(x^{2} - 3x = 4\\), \\(x = 4\\) или \\(x = -1\\); для обоих \\(x^{2} - 3x = 4 > 0\\), оба корня подходят. Сумма 3."
+  },
+  {
+   "type": "single",
+   "topic": "Тригонометрия",
+   "text": "Вычислите: \\(\\sin 75^\\circ \\cdot \\cos 15^\\circ + \\cos 75^\\circ \\cdot \\sin 15^\\circ\\).",
+   "options": [
+    "1",
+    "\\(\\frac{1}{2}\\)",
+    "\\(\\frac{\\sqrt{3}}{2}\\)",
+    "0"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "По формуле синуса суммы выражение равно \\(\\sin (75^\\circ + 15^\\circ) = \\sin 90^\\circ = 1\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Тригонометрические уравнения",
+   "text": "Найдите наибольший корень уравнения \\(2\\sin^{2}x + 3\\sin x - 2 = 0\\) на отрезке \\([0;\\,2\\pi]\\).",
+   "options": [
+    "\\(\\frac{11\\pi}{6}\\)",
+    "\\(\\frac{5\\pi}{6}\\)",
+    "\\(\\frac{\\pi}{6}\\)",
+    "\\(\\frac{7\\pi}{6}\\)"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(\\sin x = \\frac{1}{2}\\) или \\(\\sin x = -2\\) (не подходит). На \\([0;\\,2\\pi]\\): \\(x = \\frac{\\pi}{6}\\) и \\(x = \\frac{5\\pi}{6}\\); наибольший \\(\\frac{5\\pi}{6}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Производная",
+   "text": "Найдите \\(f'\\left(\\frac{\\pi}{2}\\right)\\), если \\(f(x) = \\sin 2x + \\cos x\\).",
+   "options": [
+    "1",
+    "−1",
+    "−3",
+    "3"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(f'(x) = 2\\cos 2x - \\sin x\\); \\(f'\\left(\\frac{\\pi}{2}\\right) = 2\\cos \\pi - \\sin \\frac{\\pi}{2} = -2 - 1 = -3\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Касательная",
+   "text": "Касательная к графику функции \\(y = x^{3}\\) в точке с абсциссой \\(x_{0} = 1\\) пересекает ось \\(Ox\\) в точке с абсциссой …",
+   "options": [
+    "\\(\\frac{3}{2}\\)",
+    "\\(\\frac{1}{3}\\)",
+    "−2",
+    "\\(\\frac{2}{3}\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Касательная: \\(y = 1 + 3(x - 1) = 3x - 2\\); \\(y = 0\\) при \\(x = \\frac{2}{3}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Наибольшее и наименьшее значения",
+   "text": "Найдите наименьшее значение функции \\(y = 2x^{3} - 3x^{2} - 12x + 1\\) на отрезке \\([0;\\,3]\\).",
+   "options": [
+    "−19",
+    "−8",
+    "1",
+    "−20"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(y' = 6x^{2} - 6x - 12 = 6(x - 2)(x + 1)\\); на \\([0;\\,3]\\) критическая точка \\(x = 2\\). \\(y(0) = 1\\), \\(y(2) = -19\\), \\(y(3) = -8\\). Наименьшее −19."
+  },
+  {
+   "type": "single",
+   "topic": "Интеграл",
+   "text": "Вычислите интеграл \\(\\int_{1}^{4} (3\\sqrt{x} - 1)\\,dx\\).",
+   "options": [
+    "8",
+    "14",
+    "13",
+    "11"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Первообразная \\(2x\\sqrt{x} - x\\). \\((2 \\cdot 8 - 4) - (2 - 1) = 12 - 1 = 11\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Интеграл и площадь",
+   "text": "На рисунке изображён график функции \\(y = f(x)\\), определённой на отрезке \\([-3;\\,4]\\). Вычислите \\(\\int_{-3}^{4} f(x)\\,dx\\).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 302 224\" width=\"302\"><line x1=\"46\" y1=\"202\" x2=\"46\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"76\" y1=\"202\" x2=\"76\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"106\" y1=\"202\" x2=\"106\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"136\" y1=\"202\" x2=\"136\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"166\" y1=\"202\" x2=\"166\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"196\" y1=\"202\" x2=\"196\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"226\" y1=\"202\" x2=\"226\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"256\" y1=\"202\" x2=\"256\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"178\" x2=\"280\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"148\" x2=\"280\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"118\" x2=\"280\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"88\" x2=\"280\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"58\" x2=\"280\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"28\" x2=\"280\" y2=\"28\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"118\" x2=\"280\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"136\" y1=\"202\" x2=\"136\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polygon points=\"280,118 272,121.2 272,114.8\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"136,22 139.2,30 132.8,30\" fill=\"currentColor\" stroke=\"none\"/><text x=\"274\" y=\"137\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"148\" y=\"31\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y</text><text x=\"126\" y=\"113\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">O</text><line x1=\"166\" y1=\"118\" x2=\"166\" y2=\"118\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"166\" y=\"135\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">1</text><text x=\"124\" y=\"93\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">1</text><polyline points=\"46,118 106,178 166,58 226,58 256,118\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"46\" cy=\"118\" r=\"3\" fill=\"currentColor\"/><circle cx=\"256\" cy=\"118\" r=\"3\" fill=\"currentColor\"/></svg>",
+   "options": [
+    "9",
+    "3",
+    "6",
+    "−3"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Интеграл равен площади части над осью \\(Ox\\) минус площадь части под осью. На \\([-3;\\,0]\\) график ниже оси: треугольник площадью \\(\\frac{3 \\cdot 2}{2} = 3\\). На \\([0;\\,4]\\) — трапеция над осью площадью \\(\\frac{4 + 2}{2} \\cdot 2 = 6\\). Интеграл равен \\(6 - 3 = 3\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Статистика",
+   "text": "Найдите медиану ряда чисел: 4, 9, 1, 7, 3, 8, 6, 12.",
+   "options": [
+    "7",
+    "6,25",
+    "6,5",
+    "5"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Упорядочим ряд: 1, 3, 4, 6, 7, 8, 9, 12. Медиана — среднее двух средних чисел: \\(\\frac{6 + 7}{2} = 6{,}5\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Векторы",
+   "text": "Найдите косинус угла между векторами \\(\\vec{a}(3;\\,4)\\) и \\(\\vec{b}(4;\\,0)\\).",
+   "options": [
+    "\\(\\frac{3}{5}\\)",
+    "\\(\\frac{4}{5}\\)",
+    "\\(\\frac{12}{25}\\)",
+    "\\(\\frac{3}{4}\\)"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(\\cos\\varphi = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| \\cdot |\\vec{b}|} = \\frac{3 \\cdot 4 + 4 \\cdot 0}{5 \\cdot 4} = \\frac{3}{5}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Параллелограмм",
+   "text": "Биссектриса угла \\(A\\) параллелограмма \\(ABCD\\) пересекает сторону \\(BC\\) в точке \\(K\\), \\(BK = 5\\), \\(KC = 3\\) (см. рисунок). Найдите периметр параллелограмма.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 199\" width=\"330\"><polygon points=\"44.4,150.1 101.8,50.6 285.6,50.6 228.2,150.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"44.4\" y1=\"150.1\" x2=\"216.7\" y2=\"50.6\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"32.4\" y=\"160\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"91.6\" y=\"47.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"297.6\" y=\"50.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"238.4\" y=\"163.1\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">D</text><text x=\"216.7\" y=\"42.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">K</text><text x=\"159.3\" y=\"67.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">5</text><text x=\"251.2\" y=\"67.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">3</text><path d=\"M56.4,129.3 A24,24 0 0,1 65.2,138.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><path d=\"M68.6,136.1 A28,28 0 0,1 72.4,150.1\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/></svg>",
+   "options": [
+    "26",
+    "21",
+    "16",
+    "31"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(\\angle BKA = \\angle KAD\\) (накрест лежащие при \\(BC \\parallel AD\\)), а \\(\\angle KAD = \\angle BAK\\), поэтому треугольник \\(ABK\\) равнобедренный: \\(AB = BK = 5\\). \\(BC = 5 + 3 = 8\\), периметр \\(2 \\cdot (5 + 8) = 26\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Планиметрия",
+   "text": "Стороны треугольника \\(ABC\\) равны 13, 14 и 15 (см. рисунок). Найдите его площадь.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 283 260\" width=\"283\"><polygon points=\"40.4,216.7 112.7,43.3 242.7,216.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><text x=\"29.5\" y=\"228.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"110.5\" y=\"35.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"254.2\" y=\"227.7\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"65.5\" y=\"130.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">13</text><text x=\"187.3\" y=\"127.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">15</text><text x=\"141.6\" y=\"233.7\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">14</text></svg>",
+   "options": [
+    "42",
+    "84",
+    "91",
+    "105"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "По формуле Герона: \\(p = 21\\), \\(S = \\sqrt{21 \\cdot 8 \\cdot 7 \\cdot 6} = \\sqrt{7056} = 84\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "topic": "Стереометрия",
+   "text": "Измерения прямоугольного параллелепипеда равны 2, 3 и 6 (см. рисунок). Найдите его диагональ.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 197\" width=\"330\"><line x1=\"53.2\" y1=\"143.8\" x2=\"234.5\" y2=\"143.8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"234.5\" y1=\"143.8\" x2=\"271.6\" y2=\"117.8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"53.2\" y1=\"143.8\" x2=\"53.2\" y2=\"83.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"234.5\" y1=\"143.8\" x2=\"234.5\" y2=\"83.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"271.6\" y1=\"117.8\" x2=\"271.6\" y2=\"57.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"53.2\" y1=\"83.4\" x2=\"234.5\" y2=\"83.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"234.5\" y1=\"83.4\" x2=\"271.6\" y2=\"57.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"271.6\" y1=\"57.4\" x2=\"90.3\" y2=\"57.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"90.3\" y1=\"57.4\" x2=\"53.2\" y2=\"83.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"53.2\" y1=\"143.8\" x2=\"90.3\" y2=\"117.8\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"90.3\" y1=\"117.8\" x2=\"271.6\" y2=\"117.8\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"90.3\" y1=\"117.8\" x2=\"90.3\" y2=\"57.4\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><line x1=\"53.2\" y1=\"143.8\" x2=\"271.6\" y2=\"57.4\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/><text x=\"143.8\" y=\"160.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"259.4\" y=\"144.9\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">3</text><text x=\"43.2\" y=\"118.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">2</text></svg>",
+   "options": [
+    "7",
+    "11",
+    "\\(\\sqrt{41}\\)",
+    "6"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(d = \\sqrt{2^{2} + 3^{2} + 6^{2}} = \\sqrt{49} = 7\\).",
+   "rev": 2
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Вычисления",
+   "text": "Сколько деталей изготавливают оба станка за смену?",
+   "options": [
+    "800",
+    "125",
+    "600",
+    "1 000"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\((50 + 75) \\cdot 8 = 1\\,000\\) деталей."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Проценты",
+   "text": "Сколько бракованных деталей изготавливают оба станка за смену?",
+   "options": [
+    "6",
+    "32",
+    "30",
+    "24"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Первый станок: 2 % от \\(400 = 8\\); второй: 4 % от \\(600 = 24\\); всего 32."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Проценты",
+   "text": "Сколько процентов от всех деталей, изготовленных за смену, составляет брак?",
+   "options": [
+    "6 %",
+    "3 %",
+    "3,2 %",
+    "2,4 %"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(32 : 1\\,000 = 0{,}032\\), то есть 3,2 %."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Вероятность",
+   "text": "Из всех бракованных деталей смены наугад выбирают одну. Какова вероятность, что она изготовлена на втором станке?",
+   "options": [
+    "0,04",
+    "0,6",
+    "0,75",
+    "0,5"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Бракованных деталей 32, из них 24 — со второго станка: \\(24 : 32 = 0{,}75\\)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Вычисления",
+   "text": "Найдите прибыль цеха за смену (выручка от продажи годных деталей минус себестоимость всех деталей).",
+   "options": [
+    "300 000 тг",
+    "274 400 тг",
+    "290 400 тг",
+    "258 400 тг"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Годных деталей 968, выручка \\(968 \\cdot 800 = 774\\,400\\) тг; себестоимость \\(1\\,000 \\cdot 500 = 500\\,000\\) тг; прибыль 274 400 тг."
+  },
+  {
+   "type": "match",
+   "topic": "Неравенства",
+   "text": "Установите соответствие между неравенством и множеством его решений.",
+   "items": [
+    "\\(x^2 - 4 < 0\\)",
+    "\\(\\frac{x + 2}{x - 2} \\le 0\\)"
+   ],
+   "options": [
+    "\\([-2;\\,2)\\)",
+    "\\((-\\infty;\\,-2) \\cup (2;\\,+\\infty)\\)",
+    "\\((-2;\\,2)\\)",
+    "\\([-2;\\,2]\\)"
+   ],
+   "answer": [
+    2,
+    0
+   ],
+   "explanation": "\\(x^2 < 4 \\Leftrightarrow -2 < x < 2\\). Дробь \\(\\frac{x + 2}{x - 2}\\) обращается в нуль при \\(x = -2\\) и не определена при \\(x = 2\\); она неположительна при \\(-2 \\le x < 2\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Прямоугольный треугольник",
+   "text": "В прямоугольном треугольнике \\(ABC\\) с прямым углом \\(C\\) проведена высота \\(CH\\), \\(AH = 4\\), \\(HB = 9\\) (см. рисунок). Установите соответствие между величинами и промежутками, которым принадлежат их значения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 313 200\" width=\"313\"><polygon points=\"43.4,151.4 269.8,151.4 113.1,46.9\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"113.1\" y1=\"46.9\" x2=\"113.1\" y2=\"151.4\" stroke=\"currentColor\" stroke-width=\"1.6\"/><polyline points=\"108.6,53.6 115.3,58 119.7,51.3\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polyline points=\"121.1,151.4 121.1,143.4 113.1,143.4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"31.2\" y=\"160.7\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"282.3\" y=\"159.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"108.1\" y=\"39.9\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"113.1\" y=\"169.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">H</text><text x=\"74.8\" y=\"168.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">4</text><text x=\"191.4\" y=\"168.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">9</text></svg>",
+   "items": [
+    "высота \\(CH\\)",
+    "катет \\(AC\\)"
+   ],
+   "options": [
+    "\\([8;\\,11)\\)",
+    "\\([5;\\,6)\\)",
+    "\\([7;\\,8)\\)",
+    "\\([6;\\,7)\\)"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "\\(CH^2 = AH \\cdot HB = 36\\), \\(CH = 6\\). \\(AC = \\sqrt{AH^2 + CH^2} = \\sqrt{16 + 36} = \\sqrt{52} \\approx 7{,}2\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Квадратичная функция",
+   "text": "На рисунке изображён график функции \\(y = ax^2 + bx + c\\); отмеченные точки имеют целые координаты. Установите соответствие между коэффициентом и его значением.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 255\" width=\"228\"><line x1=\"32.8\" y1=\"232.6\" x2=\"32.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"59.8\" y1=\"232.6\" x2=\"59.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"86.8\" y1=\"232.6\" x2=\"86.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"113.8\" y1=\"232.6\" x2=\"113.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"140.8\" y1=\"232.6\" x2=\"140.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"167.8\" y1=\"232.6\" x2=\"167.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"194.8\" y1=\"232.6\" x2=\"194.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"221.8\" x2=\"205.6\" y2=\"221.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"194.8\" x2=\"205.6\" y2=\"194.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"167.8\" x2=\"205.6\" y2=\"167.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"140.8\" x2=\"205.6\" y2=\"140.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"113.8\" x2=\"205.6\" y2=\"113.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"86.8\" x2=\"205.6\" y2=\"86.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"59.8\" x2=\"205.6\" y2=\"59.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"32.8\" x2=\"205.6\" y2=\"32.8\" stroke=\"currentColor\" stroke-width=\"0.7\" stroke-opacity=\"0.22\"/><line x1=\"22\" y1=\"167.8\" x2=\"205.6\" y2=\"167.8\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"86.8\" y1=\"232.6\" x2=\"86.8\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.3\"/><polygon points=\"205.6,167.8 197.6,171 197.6,164.6\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"86.8,22 90,30 83.6,30\" fill=\"currentColor\" stroke=\"none\"/><text x=\"199.6\" y=\"186.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">x</text><text x=\"98.8\" y=\"31\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">y</text><text x=\"77.8\" y=\"184.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">O</text><line x1=\"113.8\" y1=\"167.8\" x2=\"113.8\" y2=\"167.8\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"113.8\" y=\"184.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">1</text><polyline points=\"45.9,230.7 46.3,228.4 46.8,226.1 47.2,223.9 47.7,221.6 48.2,219.4 48.6,217.1 49.1,214.9 49.5,212.7 50,210.6 50.5,208.4 50.9,206.3 51.4,204.1 51.8,202 52.3,199.9 52.8,197.8 53.2,195.8 53.7,193.7 54.1,191.7 54.6,189.6 55,187.6 55.5,185.7 56,183.7 56.4,181.7 56.9,179.8 57.3,177.9 57.8,175.9 58.3,174 58.7,172.2 59.2,170.3 59.6,168.4 60.1,166.6 60.6,164.8 61,163 61.5,161.2 61.9,159.4 62.4,157.7 62.9,155.9 63.3,154.2 63.8,152.5 64.2,150.8 64.7,149.1 65.1,147.5 65.6,145.8 66.1,144.2 66.5,142.6 67,141 67.4,139.4 67.9,137.8 68.4,136.3 68.8,134.7 69.3,133.2 69.7,131.7 70.2,130.2 70.7,128.7 71.1,127.3 71.6,125.8 72,124.4 72.5,123 72.9,121.6 73.4,120.2 73.9,118.9 74.3,117.5 74.8,116.2 75.2,114.9 75.7,113.6 76.2,112.3 76.6,111 77.1,109.7 77.5,108.5 78,107.3 78.5,106.1 78.9,104.9 79.4,103.7 79.8,102.5 80.3,101.4 80.8,100.3 81.2,99.1 81.7,98 82.1,97 82.6,95.9 83,94.8 83.5,93.8 84,92.8 84.4,91.8 84.9,90.8 85.3,89.8 85.8,88.8 86.3,87.9 86.7,87 87.2,86 87.6,85.2 88.1,84.3 88.6,83.4 89,82.6 89.5,81.7 89.9,80.9 90.4,80.1 90.9,79.3 91.3,78.5 91.8,77.8 92.2,77 92.7,76.3 93.1,75.6 93.6,74.9 94.1,74.2 94.5,73.6 95,72.9 95.4,72.3 95.9,71.7 96.4,71.1 96.8,70.5 97.3,69.9 97.7,69.4 98.2,68.8 98.7,68.3 99.1,67.8 99.6,67.3 100,66.8 100.5,66.4 100.9,65.9 101.4,65.5 101.9,65.1 102.3,64.7 102.8,64.3 103.2,63.9 103.7,63.6 104.2,63.2 104.6,62.9 105.1,62.6 105.5,62.3 106,62.1 106.5,61.8 106.9,61.6 107.4,61.3 107.8,61.1 108.3,60.9 108.8,60.7 109.2,60.6 109.7,60.4 110.1,60.3 110.6,60.2 111,60.1 111.5,60 112,59.9 112.4,59.9 112.9,59.8 113.3,59.8 113.8,59.8 114.3,59.8 114.7,59.8 115.2,59.9 115.6,59.9 116.1,60 116.6,60.1 117,60.2 117.5,60.3 117.9,60.4 118.4,60.6 118.8,60.7 119.3,60.9 119.8,61.1 120.2,61.3 120.7,61.6 121.1,61.8 121.6,62.1 122.1,62.3 122.5,62.6 123,62.9 123.4,63.2 123.9,63.6 124.4,63.9 124.8,64.3 125.3,64.7 125.7,65.1 126.2,65.5 126.7,65.9 127.1,66.4 127.6,66.8 128,67.3 128.5,67.8 128.9,68.3 129.4,68.8 129.9,69.4 130.3,69.9 130.8,70.5 131.2,71.1 131.7,71.7 132.2,72.3 132.6,72.9 133.1,73.6 133.5,74.2 134,74.9 134.5,75.6 134.9,76.3 135.4,77 135.8,77.8 136.3,78.5 136.8,79.3 137.2,80.1 137.7,80.9 138.1,81.7 138.6,82.6 139,83.4 139.5,84.3 140,85.2 140.4,86 140.9,87 141.3,87.9 141.8,88.8 142.3,89.8 142.7,90.8 143.2,91.8 143.6,92.8 144.1,93.8 144.6,94.8 145,95.9 145.5,97 145.9,98 146.4,99.1 146.8,100.3 147.3,101.4 147.8,102.5 148.2,103.7 148.7,104.9 149.1,106.1 149.6,107.3 150.1,108.5 150.5,109.7 151,111 151.4,112.3 151.9,113.6 152.4,114.9 152.8,116.2 153.3,117.5 153.7,118.9 154.2,120.2 154.7,121.6 155.1,123 155.6,124.4 156,125.8 156.5,127.3 156.9,128.7 157.4,130.2 157.9,131.7 158.3,133.2 158.8,134.7 159.2,136.3 159.7,137.8 160.2,139.4 160.6,141 161.1,142.6 161.5,144.2 162,145.8 162.5,147.5 162.9,149.1 163.4,150.8 163.8,152.5 164.3,154.2 164.7,155.9 165.2,157.7 165.7,159.4 166.1,161.2 166.6,163 167,164.8 167.5,166.6 168,168.4 168.4,170.3 168.9,172.2 169.3,174 169.8,175.9 170.3,177.9 170.7,179.8 171.2,181.7 171.6,183.7 172.1,185.7 172.6,187.6 173,189.6 173.5,191.7 173.9,193.7 174.4,195.8 174.8,197.8 175.3,199.9 175.8,202 176.2,204.1 176.7,206.3 177.1,208.4 177.6,210.6 178.1,212.7 178.5,214.9 179,217.1 179.4,219.4 179.9,221.6 180.4,223.9 180.8,226.1 181.3,228.4 181.7,230.7\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"59.8\" cy=\"167.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"167.8\" cy=\"167.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"86.8\" cy=\"86.8\" r=\"2.6\" fill=\"currentColor\"/><circle cx=\"113.8\" cy=\"59.8\" r=\"2.6\" fill=\"currentColor\"/></svg>",
+   "items": [
+    "\\(a\\)",
+    "\\(b\\)"
+   ],
+   "options": [
+    "2",
+    "−2",
+    "1",
+    "−1"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Вершина параболы — точка \\((1;\\,4)\\), поэтому \\(y = a(x - 1)^2 + 4\\). График проходит через \\((0;\\,3)\\): \\(a + 4 = 3\\), \\(a = -1\\). Тогда \\(y = -(x - 1)^2 + 4 = -x^2 + 2x + 3\\), \\(b = 2\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Арифметическая прогрессия",
+   "text": "В арифметической прогрессии \\((a_n)\\) известно, что \\(a_3 = 11\\) и \\(a_7 = 27\\). Установите соответствие между выражением и его значением.",
+   "items": [
+    "\\(a_{12}\\)",
+    "\\(S_{12}\\)"
+   ],
+   "options": [
+    "51",
+    "47",
+    "300",
+    "253"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "\\(4d = a_7 - a_3 = 16\\), \\(d = 4\\), \\(a_1 = 11 - 2 \\cdot 4 = 3\\). \\(a_{12} = 3 + 11 \\cdot 4 = 47\\); \\(S_{12} = \\frac{3 + 47}{2} \\cdot 12 = 300\\).",
+   "rev": 2
+  },
+  {
+   "type": "match",
+   "topic": "Показательные и логарифмические уравнения",
+   "text": "Установите соответствие между уравнением и его корнем.",
+   "items": [
+    "\\(2^{x-1} = 16\\)",
+    "\\(\\log_3(2x + 1) = 2\\)"
+   ],
+   "options": [
+    "4",
+    "8",
+    "3",
+    "5"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "\\(2^{x-1} = 2^4\\), \\(x - 1 = 4\\), \\(x = 5\\). \\(2x + 1 = 3^2 = 9\\), \\(x = 4\\) (при этом \\(2x + 1 > 0\\)).",
+   "rev": 2
+  },
+  {
+   "type": "multi",
+   "topic": "Комбинаторика и вероятность",
+   "text": "В классе 12 мальчиков и 8 девочек. Случайным образом выбирают двух дежурных. Укажите все верные утверждения.",
+   "options": [
+    "Всего способов выбрать двух дежурных 190",
+    "Вероятность того, что среди дежурных есть хотя бы одна девочка, равна \\(\\frac{1}{2}\\)",
+    "Способов выбрать двух мальчиков 132",
+    "Вероятность того, что выбраны мальчик и девочка, равна \\(\\frac{12}{25}\\)",
+    "Вероятность того, что оба дежурных — мальчики, равна \\(\\frac{33}{95}\\)",
+    "Способов выбрать двух девочек 28"
+   ],
+   "answer": [
+    0,
+    4,
+    5
+   ],
+   "explanation": "\\(C_{20}^2 = 190\\), \\(C_8^2 = 28\\), \\(C_{12}^2 = 66\\), \\(P(\\text{два мальчика}) = \\frac{66}{190} = \\frac{33}{95}\\). \\(P(\\text{мальчик и девочка}) = \\frac{12 \\cdot 8}{190} = \\frac{48}{95}\\); \\(P(\\text{хотя бы одна девочка}) = 1 - \\frac{33}{95} = \\frac{62}{95}\\)."
+  },
+  {
+   "type": "multi",
+   "topic": "Логарифмические неравенства",
+   "text": "Дано неравенство \\(\\lg^{2}x - \\lg x - 2 \\le 0\\). Укажите все верные утверждения.",
+   "options": [
+    "Множество решений: \\([-1;\\,2]\\)",
+    "Неравенство имеет ровно 100 целых решений",
+    "\\(x = 1000\\) — решение неравенства",
+    "\\(x = 0{,}01\\) — решение неравенства",
+    "Множество решений: \\([0{,}1;\\,100]\\)",
+    "\\(x = 1\\) — решение неравенства"
+   ],
+   "answer": [
+    1,
+    4,
+    5
+   ],
+   "explanation": "Замена \\(t = \\lg x\\): \\(t^{2} - t - 2 \\le 0\\), \\(-1 \\le t \\le 2\\), то есть \\(0{,}1 \\le x \\le 100\\). Целые решения 1, 2, …, 100 — их 100. \\([-1;\\,2]\\) — это множество значений \\(\\lg x\\), а не \\(x\\)."
+  },
+  {
+   "type": "multi",
+   "topic": "Тригонометрические функции",
+   "text": "Дана функция \\(y = \\sin 2x\\). Укажите все верные утверждения.",
+   "options": [
+    "\\(y\\left(\\frac{\\pi}{12}\\right) = \\frac{1}{2}\\)",
+    "Наименьший положительный период функции равен \\(\\pi\\)",
+    "Функция возрастает на отрезке \\([0;\\,\\frac{\\pi}{2}]\\)",
+    "Нули функции: \\(x = \\pi k\\), \\(k \\in \\mathbb{Z}\\)",
+    "Функция нечётная",
+    "Множество значений функции — отрезок \\([-2;\\,2]\\)"
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "explanation": "Период \\(\\frac{2\\pi}{2} = \\pi\\); \\(\\sin (-2x) = -\\sin 2x\\); \\(y\\left(\\frac{\\pi}{12}\\right) = \\sin \\frac{\\pi}{6} = \\frac{1}{2}\\). Множество значений \\([-1;\\,1]\\); нули \\(x = \\frac{\\pi k}{2}\\); на \\([\\frac{\\pi}{4};\\,\\frac{\\pi}{2}]\\) функция убывает."
+  },
+  {
+   "type": "multi",
+   "topic": "Производная",
+   "text": "Дана функция \\(f(x) = x \\cdot e^{x}\\). Укажите все верные утверждения.",
+   "options": [
+    "Функция возрастает на промежутке \\([-1;\\,+\\infty)\\)",
+    "\\(f(0) = 1\\)",
+    "Наименьшее значение функции равно \\(-e\\)",
+    "\\(f'(x) = e^{x}(x + 1)\\)",
+    "\\(x = -1\\) — точка минимума",
+    "\\(f'(0) = 0\\)"
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "explanation": "\\(f'(x) = e^{x} + xe^{x} = e^{x}(x + 1)\\): \\(f' < 0\\) при \\(x < -1\\) и \\(f' > 0\\) при \\(x > -1\\), поэтому −1 — точка минимума, \\(f(-1) = -\\frac{1}{e}\\). \\(f(0) = 0\\), \\(f'(0) = 1\\)."
+  },
+  {
+   "type": "multi",
+   "topic": "Стереометрия",
+   "text": "Сторона основания правильной треугольной призмы \\(ABCA_1B_1C_1\\) равна 6, высота призмы равна 10 (см. рисунок). Укажите все верные утверждения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 206 300\" width=\"206\"><line x1=\"46.8\" y1=\"231.4\" x2=\"102.5\" y2=\"249.7\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"102.5\" y1=\"249.7\" x2=\"159.2\" y2=\"220.2\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"46.8\" y1=\"231.4\" x2=\"46.8\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"102.5\" y1=\"249.7\" x2=\"102.5\" y2=\"76.3\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"159.2\" y1=\"220.2\" x2=\"159.2\" y2=\"46.8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"46.8\" y1=\"58\" x2=\"102.5\" y2=\"76.3\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"102.5\" y1=\"76.3\" x2=\"159.2\" y2=\"46.8\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"159.2\" y1=\"46.8\" x2=\"46.8\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1.6\"/><line x1=\"46.8\" y1=\"231.4\" x2=\"159.2\" y2=\"220.2\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><text x=\"34.8\" y=\"238.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">A</text><text x=\"102.5\" y=\"268.7\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">B</text><text x=\"171.2\" y=\"227.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">C</text><text x=\"32.8\" y=\"63\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">A₁</text><text x=\"88.5\" y=\"91.3\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">B₁</text><text x=\"173.2\" y=\"51.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">C₁</text><text x=\"70.9\" y=\"256.9\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">6</text><text x=\"34.8\" y=\"149.7\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">10</text></svg>",
+   "options": [
+    "Площадь боковой поверхности равна 180",
+    "Объём призмы равен \\(90\\sqrt{3}\\)",
+    "Площадь полной поверхности равна \\(180 + 18\\sqrt{3}\\)",
+    "Площадь боковой поверхности равна 60",
+    "Объём призмы равен \\(180\\sqrt{3}\\)",
+    "Площадь основания равна \\(36\\sqrt{3}\\)"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Площадь основания \\(\\frac{\\sqrt{3}}{4} \\cdot 36 = 9\\sqrt{3}\\), \\(V = 9\\sqrt{3} \\cdot 10 = 90\\sqrt{3}\\). \\(S_{\\text{бок}} = 3 \\cdot 6 \\cdot 10 = 180\\), \\(S_{\\text{полн}} = 180 + 2 \\cdot 9\\sqrt{3} = 180 + 18\\sqrt{3}\\).",
+   "rev": 2
+  }
+ ]
+}
