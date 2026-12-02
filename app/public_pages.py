@@ -4,10 +4,14 @@ Courses, prices and teachers live here, not in the cabinet database, so the publ
 site always shows exactly these offers. Events still come from the cabinet export.
 The previous personal teacher pages are kept in archive/teacher-profiles/.
 """
+from urllib.parse import quote
 
 TELEGRAM_URL = 'https://t.me/+XStYs5VgwLRmOTcy'
 SIGNUP_FORM_URL = 'https://forms.gle/sQU8Ba7ngVowuxZM9'
 PROBNIK_URL = '/probnik/'
+# Prices are not shown on the site: visitors ask in Telegram or WhatsApp.
+WHATSAPP_PHONE = '+7 777 110 25 85'
+WHATSAPP_URL = 'https://wa.me/77771102585?text=' + quote('Здравствуйте! Хочу узнать цены на курсы MUS.KZ')
 REVIEW_DISCOUNT = 2000
 
 
@@ -27,7 +31,7 @@ COURSES = [
     dict(title='Пакет из двух профильных', symbol='2', lessons='24 урока по 1 часу в месяц', price=37000, tutors=('sanzhar', 'islam', 'aiym', 'akhmetbek'),
          text='Математика и физика, математика и география, математика и информатика или география и английский. Выгоднее, чем два предмета по отдельности.'),
     dict(title='Всё в одном', symbol='ЕНТ', lessons='40 уроков по 1 часу в месяц', price=55000, tutors=(),
-         text='Два профильных предмета, математическая грамотность и история Казахстана — вся подготовка к ЕНТ. На 6 000 ₸ выгоднее, чем по отдельности.', featured=True),
+         text='Два профильных предмета, математическая грамотность и история Казахстана — вся подготовка к ЕНТ. Выгоднее, чем брать предметы по отдельности.', featured=True),
     dict(title='История Казахстана', symbol='KZ', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('aiym',),
          text='Обязательный предмет для всех: периоды, даты, личности и работа с историческим текстом. 20 заданий на ЕНТ.'),
     dict(title='Математическая грамотность', symbol='%', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('sanzhar', 'islam', 'akhmetbek'),
@@ -56,6 +60,7 @@ def landing_context():
                 sanzhar_courses=teacher_courses('sanzhar'), aiym_courses=teacher_courses('aiym'),
                 islam_courses=teacher_courses('islam'), akhmetbek_courses=teacher_courses('akhmetbek'),
                 telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
+                whatsapp_url=WHATSAPP_URL, whatsapp_phone=WHATSAPP_PHONE,
                 review_discount=price_label(REVIEW_DISCOUNT), subject='ent')
 
 

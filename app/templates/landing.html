@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% block title %}Подготовка к ЕНТ онлайн · MUS.KZ{% endblock %}
-{% block head %}<link rel="stylesheet" href="/static/ent.css?v=2"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, информатике, английскому языку, истории Казахстана и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/ent.css?v=3"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, информатике, английскому языку, истории Казахстана и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
 {% block public %}
 <section class="hero section ent-hero">
   <div>
@@ -29,7 +29,7 @@
 
 <section class="section" id="courses">
   <div class="section-heading">
-    <h2>Курсы и цены</h2>
+    <h2>Курсы</h2>
     <p>Оплата помесячно. Первый урок бесплатно.</p>
   </div>
   <div class="cards ent-courses">
@@ -38,12 +38,17 @@
       <p class="course-number" aria-hidden="true">{{c.symbol}}</p>
       <h3>{{c.title}}</h3>
       <p>{{c.text}}</p>
-      <p class="price-value"><strong>{{c.price_label}}</strong> в месяц</p>
-      <p class="ent-small">{{c.lessons}}. С отзывом — {{c.review_label}}.</p>
+      <p class="price-value ent-small">{{c.lessons}}</p>
     </article>
     {% endfor %}
   </div>
-  <p class="ent-note">Скидка {{review_discount}} в месяц действует со второго месяца, если ученик оставит отзыв и разрешит показать свои баллы. Если ученику нет 18 лет, согласие даёт родитель.</p>
+  <div class="ent-price-ask">
+    <p><strong>Цены и скидки</strong> — в нашем Telegram-канале или в WhatsApp: <a href="{{whatsapp_url}}" target="_blank" rel="noopener noreferrer">{{whatsapp_phone}}</a>. Ответим и подберём курс под ваш профиль.</p>
+    <div class="ent-cta-actions">
+      <a class="button" href="{{whatsapp_url}}" target="_blank" rel="noopener noreferrer">Узнать цены в WhatsApp</a>
+      <a class="button outline" href="{{telegram_url}}" target="_blank" rel="noopener noreferrer">Telegram-канал</a>
+    </div>
+  </div>
 </section>
 
 <section class="section format" id="how">
@@ -71,7 +76,7 @@
       <p>В начале обучения я всегда провожу диагностику знаний ученика и составляю индивидуальный план занятий. На уроках мы подробно разбираем теорию и решаем практики. Большое внимание я уделяю регулярной домашней работе и её самостоятельному выполнению.</p>
       <p><strong>Образование:</strong> Назарбаев Университет, 2027 год. Специальность — компьютерные науки (программист).</p>
       <div class="ent-teacher-prices">
-        {% for c in sanzhar_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+        {% for c in sanzhar_courses %}<p class="price-line">{{c.title}}, {{c.lessons}}</p>{% endfor %}
       </div>
       <p><a href="https://wa.me/77771102585">Санжар Русланович · WhatsApp: +7 777 110 25 85</a></p>
     </div>
@@ -83,7 +88,7 @@
       <p>Ведёт информатику и английский язык для профилей «Математика — информатика» и «География — английский», а также историю Казахстана, которую сдают все.</p>
       <p>На английском с хорошим произношением: ученики сразу слышат живой язык, а не только правила из учебника.</p>
       <div class="ent-teacher-prices">
-        {% for c in aiym_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+        {% for c in aiym_courses %}<p class="price-line">{{c.title}}, {{c.lessons}}</p>{% endfor %}
       </div>
       <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
     </div>
@@ -95,7 +100,7 @@
       <p>Ведёт математику и математическую грамотность, а также географию для профиля «Математика — география».</p>
       <p>Сам сдавал ЕНТ, поэтому знает, где на экзамене теряют баллы и как распределить время.</p>
       <div class="ent-teacher-prices">
-        {% for c in akhmetbek_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+        {% for c in akhmetbek_courses %}<p class="price-line">{{c.title}}, {{c.lessons}}</p>{% endfor %}
       </div>
       <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
     </div>
@@ -106,7 +111,7 @@
       <p><strong>Математика · Математическая грамотность · Физика</strong></p>
       <p>Ведёт профильную математику, математическую грамотность и физику для профиля «Математика — физика»: задачи всех типов ЕНТ, графики и схемы.</p>
       <div class="ent-teacher-prices">
-        {% for c in islam_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+        {% for c in islam_courses %}<p class="price-line">{{c.title}}, {{c.lessons}}</p>{% endfor %}
       </div>
       <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
     </div>

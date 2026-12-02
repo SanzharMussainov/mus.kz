@@ -32,3 +32,5 @@
 .ent-teacher-prices{margin:18px 0;padding:14px 16px;border-radius:10px;background:var(--wash)}
 .ent-photo-placeholder{display:grid;place-items:center;background:#173e79;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:24px 24px}
 .ent-photo-placeholder span{font-family:'Caveat','Segoe Print','Comic Sans MS',cursive;font-size:160px;line-height:1;color:var(--apricot);transform:rotate(-5deg)}
+.ent-price-ask{margin-top:28px;padding:24px 28px;border-radius:14px;background:#fff;border:2px solid var(--apricot);display:flex;flex-direction:column;gap:16px}
+.ent-price-ask p{margin:0}
