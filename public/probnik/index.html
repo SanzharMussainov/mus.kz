@@ -235,6 +235,13 @@ pre.code { margin: 0; font-family: var(--mono); font-size: 14px; line-height: 1.
 .pill.ok { background: var(--green-soft); color: var(--green); }
 .pill.bad { background: var(--red-soft); color: var(--red); }
 .table-wrap { overflow-x: auto; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 18px; padding: 6px 12px; }
+.weak { display: grid; gap: 10px; }
+.weak-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
+.weak-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 16px 18px; }
+.weak-card h3 { margin: 0 0 10px; font-size: 16px; }
+.weak-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+.weak-card li { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+.weak-card li .num { white-space: nowrap; color: var(--red); font-weight: 600; }
 .cta { background: var(--navy-deep); color: var(--on-navy); border-radius: 20px; padding: 28px; display: grid; gap: 14px; }
 @media (max-width: 520px) { .cta { padding: 20px 16px; } }
 .cta h2 { font-size: clamp(22px, 3vw, 28px); }
@@ -294,7 +301,8 @@ mjx-container[display="false"] { margin: 0 .08em; }
 (function () {
   var CONFIG = {
     formUrl: 'https://forms.gle/sQU8Ba7ngVowuxZM9',
-    channelUrl: 'https://t.me/+XStYs5VgwLRmOTcy'
+    channelUrl: 'https://t.me/+XStYs5VgwLRmOTcy',
+    whatsapp: '77771102585'
   };
   var LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#173e79"/><path d="M64 24H36v7l13 19-13 19v7h28v-9H48l12-17-12-17h16z" fill="#ffb66d"/><path d="M30 25c-9-7-10 5-10 13v27c0 10-2 16-9 10M74 25c9 0 7 8 7 15 0 6 3 10 8 10-5 0-8 4-8 10 0 7 2 15-7 15" fill="none" stroke="#fff8ed" stroke-width="5" stroke-linecap="round"/></svg>';
 
@@ -690,12 +698,32 @@ mjx-container[display="false"] { margin: 0 .08em; }
     var max = rows.reduce(function (a, r) { return a + r.max; }, 0);
     var failed = rows.filter(function (r) { return !r.pass; });
 
+    // Topics where points were lost, per subject, worst first.
+    var weak = rows.map(function (r) {
+      var qs = data[r.code].questions, a = st.answers[r.code] || {}, by = {}, order = [];
+      qs.forEach(function (q, i) {
+        var lost = maxPoints(q) - points(q, a[i] || []);
+        if (lost <= 0) return;
+        var t = q.topic || 'Без темы';
+        if (!by[t]) { by[t] = { topic: t, lost: 0 }; order.push(t); }
+        by[t].lost += lost;
+      });
+      var list = order.map(function (t) { return by[t]; });
+      list.sort(function (x, y) { return y.lost - x.lost; });
+      return { code: r.code, list: list };
+    }).filter(function (w) { return w.list.length; });
+
     var lines = ['Пробник ЕНТ MUS.KZ, вариант ' + st.variant + (st.mode === 'full' ? ', ' + pairName().toLowerCase() : '')];
     if (st.name) lines.push('Имя: ' + st.name);
     rows.forEach(function (r) { lines.push(SUBJ[r.code].name + ': ' + r.score + ' из ' + r.max); });
     lines.push('Итого: ' + total + ' из ' + max);
     if (st.startedAt && st.finishedAt) lines.push('Время: ' + Math.max(1, Math.round((st.finishedAt - st.startedAt) / 60000)) + ' мин');
+    if (weak.length) {
+      lines.push('Слабые темы:');
+      weak.forEach(function (w) { lines.push('- ' + SUBJ[w.code].short + ': ' + w.list.slice(0, 3).map(function (t) { return t.topic; }).join(', ')); });
+    }
     var text = lines.join('\n');
+    var waUrl = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(text + '\n\nХочу разобрать ошибки на бесплатном уроке.');
 
     var main = h('main', { class: 'wrap result' });
     var mark = h('div', { class: 'mark', 'aria-label': total + ' баллов из ' + max });
@@ -719,13 +747,32 @@ mjx-container[display="false"] { margin: 0 .08em; }
     main.appendChild(h('div', { class: 'table-wrap' }, [h('table', { class: 'scores' }, [
       h('thead', null, [h('tr', null, [h('th', { text: 'Предмет' }), h('th', { class: 'n', text: 'Баллы' }), h('th', { class: 'n', text: 'Порог' }), h('th', { text: 'Итог' })])]), tb])]));
 
+    if (weak.length) {
+      var grid = h('div', { class: 'weak-grid' });
+      weak.forEach(function (w) {
+        var ul = h('ul');
+        w.list.slice(0, 6).forEach(function (t) {
+          ul.appendChild(h('li', null, [h('span', { text: t.topic }), h('span', { class: 'num', text: '−' + t.lost + ' ' + plural(t.lost, 'балл', 'балла', 'баллов') })]));
+        });
+        var rest = w.list.length - 6;
+        if (rest > 0) ul.appendChild(h('li', { class: 'muted' }, [h('span', { text: 'и ещё ' + rest + ' ' + plural(rest, 'тема', 'темы', 'тем') })]));
+        grid.appendChild(h('div', { class: 'weak-card' }, [h('h3', { text: SUBJ[w.code].name }), ul]));
+      });
+      main.appendChild(h('section', { class: 'weak' }, [
+        h('h2', { text: 'Над чем поработать' }),
+        h('p', { class: 'muted small', text: 'Темы, в которых потеряны баллы. Начните с тех, что выше в списке: там потеряно больше всего.' }),
+        grid
+      ]));
+    }
+
     var ta = h('textarea', { readonly: true, 'aria-label': 'Текст результата' }); ta.value = text;
     var msg = h('span', { class: 'copy-msg', 'aria-live': 'polite' });
     main.appendChild(h('section', { class: 'cta' }, [
       h('h2', { text: 'Разберём ошибки на бесплатном уроке' }),
-      h('p', { text: 'Скопируйте результат и вставьте его в форму записи. Преподаватель MUS.KZ посмотрит, где теряются баллы, и подскажет, с каких тем начать.' }),
+      h('p', { text: 'Отправьте результат преподавателю MUS.KZ в WhatsApp: он посмотрит, где теряются баллы, подскажет, с каких тем начать, и пригласит на бесплатный урок.' }),
       h('div', { class: 'actions' }, [
-        h('button', { type: 'button', class: 'btn btn-apricot', onclick: function () {
+        h('a', { class: 'btn btn-apricot', href: waUrl, target: '_blank', rel: 'noopener' }, ['Отправить результат в WhatsApp']),
+        h('button', { type: 'button', class: 'btn btn-line', onclick: function () {
           var ok = function () { msg.textContent = 'Результат скопирован'; };
           var fb = function () { det.open = true; ta.focus(); ta.select(); msg.textContent = 'Текст выделен, скопируйте его'; };
           try { navigator.clipboard.writeText(text).then(ok, fb); } catch (e) { fb(); }
