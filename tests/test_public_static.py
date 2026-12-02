@@ -57,7 +57,7 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     for text in ('20 000 ₸', '37 000 ₸', '12 000 ₸', '18 000 ₸', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
                  'https://t.me/+XStYs5VgwLRmOTcy', 'href="/probnik/"', 'theme-ent',
                  'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу',
-                 'Айым', 'IELTS 7', 'Английский язык', 'Информатика', 'История Казахстана', 'Ислам', 'Ахметбек'):
+                 'Айым', 'IELTS 7', 'Английский язык', 'Информатика', 'История Казахстана', 'Ислам', 'Ахметбек', 'Всё в одном', '55 000 ₸', '53 000 ₸'):
         assert text in landing
     for gone in ('buki', 'teacher-aigul.jpg', 'Айгуль', 'wa.me/77012562010', 'href="/russian/"', 'href="/math/"'):
         assert gone not in landing
