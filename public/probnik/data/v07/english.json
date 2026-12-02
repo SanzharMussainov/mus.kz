@@ -1,0 +1,664 @@
+{
+ "subject": "english",
+ "variant": 7,
+ "contexts": [
+  {
+   "id": "t1",
+   "title": "Bars Comes Home",
+   "text": "On a cold Sunday afternoon in November, nine-year-old Ernur took his family’s dog, Bars, for a walk in the park near their flat in Pavlodar. Bars was a friendly brown dog with one white ear, and he usually stayed close to the boy. That day, however, a loud firework went off somewhere nearby. Frightened by the noise, Bars pulled his lead out of Ernur’s hand and ran away.\n\nErnur searched the park until it got dark, but there was no sign of the dog. When he got home, he was in tears. His mother, Gulnara, immediately posted a photo of Bars in the neighbourhood chat group, which had more than three hundred members. Within an hour, dozens of people had shared the message.\n\nThe next morning, several neighbours offered to help. An elderly man from the fifth floor printed fifty posters, and two teenage sisters put them up at bus stops and shops. A woman who ran a small bakery on the corner promised to keep an eye on the street.\n\nFor two days nothing happened. Then, on Wednesday evening, the bakery owner noticed a dog with one white ear hiding behind the rubbish bins. She recognised him from the poster at once. She gave him a piece of bread to keep him calm and called Gulnara.\n\nTen minutes later, Ernur and his mother arrived. As soon as Bars saw the boy, he jumped up and licked his face. He was hungry and dirty, but otherwise he was fine.\n\nThe family thanked everyone who had helped. “I didn’t know most of our neighbours before,” Gulnara said. “Now I feel as if we live in one big family.”"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Synonyms",
+   "text": "Similar meaning of the word\n“furious”",
+   "options": [
+    "very tired",
+    "very angry",
+    "very happy",
+    "very busy"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Furious — «разъярённый», то есть very angry."
+  },
+  {
+   "type": "single",
+   "topic": "Antonyms",
+   "text": "Antonym of “accept”",
+   "options": [
+    "receive",
+    "allow",
+    "refuse",
+    "agree"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Accept — «принимать, соглашаться», антоним — refuse («отказываться»)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nOur car broke ___ on the way to Taraz, so we called a mechanic.",
+   "options": [
+    "up",
+    "out",
+    "down",
+    "off"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Break down — «сломаться» (о машине, технике)."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nLast summer we went to … Altai Mountains and stayed in … small hotel.",
+   "options": [
+    "the, a",
+    "-, a",
+    "a, the",
+    "-, the"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Названия горных цепей употребляются с the (the Altai Mountains); отель упоминается впервые — a small hotel."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct preposition to fill the gap\nWe are proud ___ our national football team.",
+   "options": [
+    "at",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Устойчивое сочетание: be proud of somebody/something."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nHow ___ sugar do you take in your tea?",
+   "options": [
+    "many",
+    "much",
+    "few",
+    "a few"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Sugar — неисчисляемое существительное, поэтому how much."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Plural form of the noun “tooth”",
+   "options": [
+    "tooths",
+    "teeths",
+    "teeth",
+    "toothes"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Tooth — существительное-исключение: множественное число teeth."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "The correct form of construction\nMy brother runs ___ I do; we always finish together.",
+   "options": [
+    "faster as",
+    "as fast than",
+    "so fast that",
+    "as fast as"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Равенство выражается конструкцией as + прилагательное/наречие + as."
+  },
+  {
+   "type": "single",
+   "topic": "Future Perfect",
+   "text": "Correct form of the verb\nCall me after nine: by then I ___ my homework.",
+   "options": [
+    "have finished",
+    "had finished",
+    "finish",
+    "will have finished"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Действие завершится к определённому моменту в будущем (by then — к девяти) — Future Perfect: will have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect Continuous",
+   "text": "Correct form of the verb\nSaule ___ since 9 o’clock this morning, and she still isn’t tired.",
+   "options": [
+    "has been running",
+    "runs",
+    "ran",
+    "is running"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Действие началось в прошлом (since 9 o’clock) и продолжается до сих пор — Present Perfect Continuous."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Correct form of the verb\nThe new school ___ next year.",
+   "options": [
+    "will build",
+    "is built",
+    "will be built",
+    "was built"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Школу построят (кто-то), значит пассив; next year — будущее: will be + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Reported speech\n“Do you speak Kazakh?” the tourist asked me.",
+   "options": [
+    "The tourist asked me if I spoke Kazakh.",
+    "The tourist asked me do I speak Kazakh.",
+    "The tourist asked me if did I speak Kazakh.",
+    "The tourist asked me that I spoke Kazakh."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Общий вопрос в косвенной речи вводится словом if/whether, порядок слов прямой, время сдвигается: speak → spoke."
+  },
+  {
+   "type": "single",
+   "topic": "First Conditional",
+   "text": "Correct form of the verb\nIf you ___ to the shop, will you buy me some bread?",
+   "options": [
+    "will go",
+    "go",
+    "went",
+    "would go"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Первый тип: в придаточном после if — Present Simple, в главном — will + V1."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "The right variant\nI don’t have a brother. I wish I ___ a brother.",
+   "options": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сожаление о настоящем после wish — Past Simple: I wish I had."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs",
+   "text": "Correct modal verb\nVisitors ___ feed the animals in the zoo; it can make them ill.",
+   "options": [
+    "don’t have to",
+    "needn’t",
+    "mustn’t",
+    "can"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Запрет выражается mustn’t. Don’t have to и needn’t означают «нет необходимости», can — разрешение."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of “used to”\nNurlan is a nurse, so he ___ working at night.",
+   "options": [
+    "is used to",
+    "used to",
+    "use to",
+    "is using to"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Be used to + -ing — «привык к чему-то»: he is used to working at night."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Suitable form of the verb\nThe children promised ___ quiet during the film.",
+   "options": [
+    "being",
+    "be",
+    "been",
+    "to be"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После promise употребляется инфинитив с to."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nMadina lives in Aktau, …?",
+   "options": [
+    "isn’t she",
+    "does she",
+    "didn’t she",
+    "doesn’t she"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Present Simple в утвердительной части → отрицательный хвостик с doesn’t."
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nIs this the café ___ you left your umbrella?",
+   "options": [
+    "which",
+    "where",
+    "who",
+    "when"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Where вводит придаточное места (= in which)."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nYou can’t watch TV ___ you finish your homework.",
+   "options": [
+    "if",
+    "unless",
+    "because",
+    "although"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Unless = if not: нельзя смотреть телевизор, если не сделаешь уроки."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe doctor spoke ___ to the frightened child.",
+   "options": [
+    "gentle",
+    "gentleness",
+    "gently",
+    "gentler"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Глагол spoke описывается наречием: gentle → gently."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Noun",
+   "options": [
+    "decide",
+    "decisive",
+    "decisively",
+    "decision"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Суффикс -ion образует существительное: decision. Decide — глагол, decisive — прилагательное, decisively — наречие."
+  },
+  {
+   "type": "single",
+   "topic": "Collocations",
+   "text": "Correct word to fill the gap\nOur team ___ its best, but we still lost the match.",
+   "options": [
+    "did",
+    "made",
+    "took",
+    "had"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Устойчивое выражение — do one’s best («сделать всё возможное»)."
+  },
+  {
+   "type": "single",
+   "topic": "Past Perfect",
+   "text": "Correct form of the verb\nTimur couldn’t pay for lunch because he ___ his wallet at home.",
+   "options": [
+    "has left",
+    "had left",
+    "leaves",
+    "was leaving"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Действие произошло раньше другого прошедшего действия (couldn’t pay) — Past Perfect: had left."
+  },
+  {
+   "type": "single",
+   "topic": "Mixed Conditional",
+   "text": "Correct form of the verb\nIf we had bought the tickets last week, we ___ in this long queue now.",
+   "options": [
+    "wouldn’t have stood",
+    "won’t stand",
+    "wouldn’t be standing",
+    "don’t stand"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Смешанный тип: условие в прошлом (had bought), результат в настоящем (now) — would + V1 (здесь would be standing)."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, Bars ran away because …",
+   "options": [
+    "he saw another dog",
+    "he was frightened by a firework",
+    "Ernur let go of the lead",
+    "he was hungry"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В тексте: «Frightened by the noise, Bars pulled his lead out of Ernur’s hand and ran away» — шум фейерверка.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the dog was found by …",
+   "options": [
+    "an elderly man from the fifth floor",
+    "two teenage sisters",
+    "Ernur’s mother",
+    "the owner of a bakery"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Собаку за мусорными баками заметила хозяйка пекарни (the bakery owner).",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Synonym of “frightened”",
+   "options": [
+    "scared",
+    "tired",
+    "angry",
+    "excited"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Frightened — «испуганный», синоним — scared.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\nA woman who ran a small bakery on the corner promised to keep an eye on the street.",
+   "options": [
+    "Non-defining relative clause",
+    "Third Conditional",
+    "Defining relative clause",
+    "Reported speech"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Придаточное who ran a small bakery без запятых уточняет, о какой женщине речь, — определительное (defining) придаточное.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "The phrase “keep an eye on” in the text means …",
+   "options": [
+    "watch carefully",
+    "close one’s eyes",
+    "find something lost",
+    "stop watching"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Keep an eye on — «присматривать, внимательно следить за чем-то».",
+   "context": "t1"
+  },
+  {
+   "type": "match",
+   "topic": "Tenses",
+   "text": "Match the sentences to the tense",
+   "items": [
+    "It has been snowing since early morning.",
+    "We visited Turkistan two years ago."
+   ],
+   "options": [
+    "Present Perfect Continuous",
+    "Past Simple",
+    "Present Perfect",
+    "Past Continuous"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Have/has been + V-ing с since — Present Perfect Continuous; законченное действие с ago — Past Simple."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Adjective suffixes",
+   "items": [
+    "hope",
+    "wash"
+   ],
+   "options": [
+    "-ic",
+    "-ful",
+    "-able",
+    "-al"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "hope + -ful = hopeful (полный надежды), wash + -able = washable (моющийся). Слов hopeable, hopic, hopal нет."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Don’t run in the corridor!”",
+    "“Have you ever been to Japan?”"
+   ],
+   "options": [
+    "The teacher told us not to run in the corridor.",
+    "She asked me if I had ever been to Japan.",
+    "The teacher told us don’t run in the corridor.",
+    "She asked me had I ever been to Japan."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Отрицательный приказ — told + not to + V1; общий вопрос — asked if + прямой порядок слов, Present Perfect → Past Perfect."
+  },
+  {
+   "type": "match",
+   "topic": "Phrasal verbs",
+   "text": "Match the phrasal verb to its meaning",
+   "items": [
+    "put off",
+    "come across"
+   ],
+   "options": [
+    "recover",
+    "refuse",
+    "find by chance",
+    "postpone"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "Put off — «откладывать» (postpone); come across — «случайно найти, наткнуться»."
+  },
+  {
+   "type": "match",
+   "topic": "Used to",
+   "text": "Match the meaning to the sentence",
+   "items": [
+    "a past habit that is no longer true",
+    "being accustomed to something"
+   ],
+   "options": [
+    "I am used to sleeping with the window open.",
+    "My father used to play football every weekend.",
+    "I’m using my laptop now.",
+    "She uses a dictionary at every lesson."
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "Used to + V1 — прошлая привычка; be used to + -ing — «привык к чему-то»."
+  },
+  {
+   "type": "multi",
+   "topic": "Gerund / infinitive",
+   "text": "Correct sentence(s) with gerund or infinitive",
+   "options": [
+    "She suggested visiting the new museum.",
+    "We hope seeing you soon.",
+    "She refused helping me.",
+    "They want to travel to Turkistan.",
+    "He avoided to answer the question.",
+    "I enjoy reading detective stories."
+   ],
+   "answer": [
+    0,
+    3,
+    5
+   ],
+   "explanation": "После enjoy, avoid, suggest — герундий; после want, refuse, hope — инфинитив с to (refused to help, avoided answering, hope to see)."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported speech",
+   "text": "Sentence(s) in Reported Speech",
+   "options": [
+    "Tidy your room!",
+    "What is your name?",
+    "“I’ve missed the train,” he said.",
+    "Mum told me to tidy my room.",
+    "She asked me what my name was.",
+    "He said that he had missed the train."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "Косвенная речь передаёт чужие слова без кавычек с помощью said/asked/told и сдвига времён: he said that he had missed…, she asked me what my name was, Mum told me to tidy…"
+  },
+  {
+   "type": "multi",
+   "topic": "Артикли",
+   "text": "Correct sentence(s) with articles",
+   "options": [
+    "She has a beautiful voice.",
+    "I go to school by the bus.",
+    "Can you play a chess?",
+    "We went to the Paris last summer.",
+    "He is the tallest boy in our class.",
+    "I’d like an orange, please."
+   ],
+   "answer": [
+    0,
+    4,
+    5
+   ],
+   "explanation": "An перед гласным звуком (an orange), a при первом упоминании (a beautiful voice), the с превосходной степенью. С названиями городов, в выражении by bus и с играми артикль не нужен."
+  },
+  {
+   "type": "multi",
+   "topic": "Present Perfect",
+   "text": "Sentence(s) with Present Perfect used correctly",
+   "options": [
+    "Have you ever been to Turkistan?",
+    "I have lost my keys, so I can’t open the door.",
+    "He has finished the work two hours ago.",
+    "I have seen him yesterday.",
+    "We have gone to the cinema last week.",
+    "My aunt has worked as a nurse since 2012."
+   ],
+   "answer": [
+    0,
+    1,
+    5
+   ],
+   "explanation": "Present Perfect не употребляется с точными указаниями прошедшего времени (yesterday, last week, ago); с since, ever и при результате в настоящем — употребляется."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a chart",
+   "text": "True statement(s) according to the pie chart\n40 students were asked about their main after-school activity.",
+   "options": [
+    "Music is twice as popular as languages.",
+    "Over a third of the students choose sport.",
+    "Eight students go to art classes.",
+    "Art and languages together are more popular than sport.",
+    "Fewer students do coding than any other activity.",
+    "Half of the students do sport or music."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "explanation": "Спорт — 35% (14 из 40), больше трети; искусство — 20% = 8 учеников; программирование — 5%, меньше всех. Музыка 10 против 6 у языков — не вдвое; спорт и музыка вместе 60%; искусство и языки вместе 14 = спорту, а не больше.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" width=\"460\"><text x=\"230.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">What do you do after school? (40 students)</text><path d=\"M 230 162 L 230.0 57.0 A 105 105 0 0 1 314.9 223.7 Z\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"332.5\" y=\"113.9\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\" font-weight=\"bold\">sport 35%</text><path d=\"M 230 162 L 314.9 223.7 A 105 105 0 0 1 168.3 246.9 Z\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"248.0\" y=\"282.6\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">music 25%</text><path d=\"M 230 162 L 168.3 246.9 A 105 105 0 0 1 130.1 129.6 Z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"120.6\" y=\"203.2\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">art 20%</text><path d=\"M 230 162 L 130.1 129.6 A 105 105 0 0 1 197.6 62.1 Z\" fill=\"currentColor\" fill-opacity=\"0.1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"148.7\" y=\"84.3\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\" font-weight=\"bold\">languages 15%</text><path d=\"M 230 162 L 197.6 62.1 A 105 105 0 0 1 230.0 57.0 Z\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"212.0\" y=\"51.4\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">coding 5%</text></svg>"
+  }
+ ]
+}

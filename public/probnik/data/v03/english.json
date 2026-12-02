@@ -1,0 +1,662 @@
+{
+ "subject": "english",
+ "variant": 3,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Why Teenagers Need More Sleep",
+   "text": "Many parents complain that their teenage children stay up late and are almost impossible to wake up in the morning. It is easy to think that teenagers are simply lazy, but scientists say that the real reason is biology.\n\nDuring the teenage years, the body’s internal clock changes. The brain starts to produce melatonin, the hormone that makes us feel sleepy, later in the evening than it did in childhood. As a result, a fifteen-year-old often does not feel tired until eleven o’clock or even later. However, school usually starts early, so many teenagers get much less sleep than they need. Most experts agree that young people of this age need between eight and ten hours of sleep every night.\n\nLack of sleep affects much more than mood. While we sleep, the brain sorts the information it has received during the day and stores important memories. A student who sleeps badly before an exam may find it harder to remember what he or she has learnt. Tired teenagers also have slower reactions, which can be dangerous, for example when they ride a bicycle. In addition, poor sleep can weaken the immune system, so people catch colds more easily.\n\nPhones and computers make the problem worse. The bright light from screens tells the brain that it is still daytime, and this delays sleep even further.\n\nSo what can teenagers do? Doctors recommend going to bed at the same time every night, even at weekends. They also advise putting phones away an hour before bedtime and keeping the bedroom dark and cool. These small changes might seem boring, but they can make a big difference to how you feel and how well you learn."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “difficult”",
+   "options": [
+    "easy",
+    "quick",
+    "hard",
+    "cheap"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Difficult и hard значат «трудный»; easy — антоним."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “cheerful”",
+   "options": [
+    "happy",
+    "lively",
+    "sad",
+    "friendly"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Cheerful — весёлый, противоположное — sad (грустный)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nThe plane took ___ at exactly 7 a.m.",
+   "options": [
+    "up",
+    "off",
+    "out",
+    "on"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Take off — взлетать (о самолёте)."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nShe is … honest person and … excellent doctor.",
+   "options": [
+    "a, an",
+    "an, a",
+    "an, an",
+    "a, a"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "An ставится перед гласным звуком: an honest (h не читается), an excellent."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги времени",
+   "text": "Correct prepositions\nI usually do my homework … the evening, but … Sundays I relax.",
+   "options": [
+    "at, in",
+    "on, at",
+    "in, on",
+    "in, in"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "In the evening (часть суток), on Sundays (дни недели)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nThere are only ___ students in the classroom because many are ill.",
+   "options": [
+    "a few",
+    "a little",
+    "much",
+    "a lot"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Students — исчисляемое во множественном числе, поэтому a few (несколько); a little и much — с неисчисляемыми, a lot требует of."
+  },
+  {
+   "type": "single",
+   "topic": "Множественное число",
+   "text": "Correct plural form\nThere are three ___ in the picture.",
+   "options": [
+    "womans",
+    "woman",
+    "womens",
+    "women"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Woman — существительное-исключение: множественное число women."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nMount Everest is ___ mountain in the world.",
+   "options": [
+    "higher",
+    "the most high",
+    "highest",
+    "the highest"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Превосходная степень односложного прилагательного: the + high + -est = the highest."
+  },
+  {
+   "type": "single",
+   "topic": "Too / enough",
+   "text": "Correct option\nThe water isn’t ___ to swim in.",
+   "options": [
+    "enough warm",
+    "warmer enough",
+    "warm too",
+    "warm enough"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Enough ставится после прилагательного: warm enough to swim in."
+  },
+  {
+   "type": "single",
+   "topic": "Past Continuous",
+   "text": "Correct form of the verb\nWhile I ___ dinner, the lights suddenly went out.",
+   "options": [
+    "was cooking",
+    "am cooking",
+    "have cooked",
+    "cook"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Длительное действие в прошлом, которое прервало другое (went out), — Past Continuous: was cooking."
+  },
+  {
+   "type": "single",
+   "topic": "Future Perfect",
+   "text": "Correct form of the verb\nBy next June, I ___ school.",
+   "options": [
+    "have finished",
+    "will have finished",
+    "had finished",
+    "finished"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "By + момент в будущем — Future Perfect: will have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Correct passive form\nThe results of the test ___ tomorrow.",
+   "options": [
+    "will announce",
+    "will be announced",
+    "are announcing",
+    "were announced"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Результаты объявят (их объявляют) — пассив будущего времени: will be + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“Don’t touch the paintings,” the guide said to us.",
+   "options": [
+    "The guide told us not to touch the paintings.",
+    "The guide told us don’t touch the paintings.",
+    "The guide said us not to touch the paintings.",
+    "The guide told us not touching the paintings."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Отрицательный приказ передаётся told + дополнение + not to + V1."
+  },
+  {
+   "type": "single",
+   "topic": "Third Conditional",
+   "text": "Correct form of the verb\nIf we ___ earlier, we wouldn’t have missed the bus.",
+   "options": [
+    "left",
+    "had left",
+    "would leave",
+    "have left"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Third Conditional: If + Past Perfect, would have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI can’t play the guitar. I wish I ___ play it.",
+   "options": [
+    "could",
+    "can",
+    "will",
+    "would"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сожаление о неумении в настоящем: I wish I could + V1."
+  },
+  {
+   "type": "single",
+   "topic": "Модальные глаголы",
+   "text": "Correct modal verb\nYou ___ use your phone during the exam. It’s against the rules.",
+   "options": [
+    "don’t have to",
+    "mustn’t",
+    "needn’t",
+    "should"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Mustn’t выражает запрет: это против правил."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of “used to”\n… you … walk to school when you lived in the village?",
+   "options": [
+    "Did, used to",
+    "Did, use to",
+    "Do, use to",
+    "Were, used to"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В вопросе с did глагол стоит в начальной форме: Did you use to …?"
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nYou should avoid ___ junk food.",
+   "options": [
+    "to eat",
+    "eat",
+    "eating",
+    "ate"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "После avoid употребляется герундий: avoid eating."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nNobody phoned while I was out, …?",
+   "options": [
+    "didn’t they",
+    "didn’t he",
+    "did they",
+    "wasn’t it"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Nobody делает предложение отрицательным, поэтому хвостик положительный, местоимение — they: did they?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nOur school, ___ was built in 1975, has a big library.",
+   "options": [
+    "which",
+    "that",
+    "who",
+    "where"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В выделенном запятыми (non-defining) придаточном о предмете используется which; that здесь не употребляется."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nMy sister loves classical music, ___ I prefer rock.",
+   "options": [
+    "while",
+    "because",
+    "unless",
+    "so that"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "While здесь выражает противопоставление: сестра любит классику, а я — рок."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe test was so long that it seemed almost ___ to finish it in one hour.",
+   "options": [
+    "unpossible",
+    "impossible",
+    "dispossible",
+    "inpossible"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Перед p отрицательная приставка in- превращается в im-: impossible."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Verb",
+   "options": [
+    "widen",
+    "width",
+    "wide",
+    "widely"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Widen — глагол (суффикс -en: расширять); width — существительное, wide — прилагательное, widely — наречие."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Similar meaning of the phrasal verb\n“find out”",
+   "options": [
+    "discover",
+    "lose",
+    "forget",
+    "hide"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Find out = discover (узнать, выяснить)."
+  },
+  {
+   "type": "single",
+   "topic": "Future Continuous",
+   "text": "Correct form of the verb\nThis time tomorrow we ___ over the Caspian Sea.",
+   "options": [
+    "are flown",
+    "have flown",
+    "will be flying",
+    "flew"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "This time tomorrow — действие в процессе в определённый момент будущего: Future Continuous (will be + V-ing)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, teenagers feel sleepy late in the evening because …",
+   "options": [
+    "they are lazy",
+    "school starts late",
+    "they drink too much tea",
+    "their brain produces melatonin later"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В тексте: the brain starts to produce melatonin … later in the evening than it did in childhood."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, the light from screens …",
+   "options": [
+    "helps teenagers fall asleep",
+    "improves memory",
+    "makes the bedroom cool",
+    "makes the brain think it is still daytime"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В тексте: The bright light from screens tells the brain that it is still daytime."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "Effect of lack of sleep that is NOT mentioned in the text",
+   "options": [
+    "slower reactions",
+    "problems with memory",
+    "catching colds more easily",
+    "poor eyesight"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Текст называет проблемы с памятью, медленную реакцию и простуды; о зрении ничего не сказано."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The word “weaken” is …",
+   "options": [
+    "a noun",
+    "a verb",
+    "an adjective",
+    "an adverb"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Weaken (can weaken the immune system) — глагол, образован от weak с помощью суффикса -en."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The sentence functions\nA student who sleeps badly before an exam may find it harder to remember what he or she has learnt.",
+   "options": [
+    "Non-defining relative clause",
+    "First Conditional",
+    "Passive voice",
+    "Defining relative clause"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Придаточное who sleeps badly без запятых определяет, о каком ученике речь, — defining relative clause."
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If I won the lottery, I would buy a house by the sea.",
+    "If you don’t hurry, you will be late."
+   ],
+   "options": [
+    "third conditional",
+    "zero conditional",
+    "first conditional",
+    "second conditional"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "A — If + Past Simple, would + V1 — second conditional; B — If + Present Simple, will + V1 — first conditional."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Adjective suffixes",
+   "items": [
+    "comfort",
+    "nation"
+   ],
+   "options": [
+    "-ment",
+    "-able",
+    "-ness",
+    "-al"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Comfort + -able = comfortable; nation + -al = national."
+  },
+  {
+   "type": "match",
+   "topic": "Модальные глаголы",
+   "text": "Match the modal verb to its meaning",
+   "items": [
+    "You must wear a helmet when you ride a bike.",
+    "You should see a doctor about your cough."
+   ],
+   "options": [
+    "ability",
+    "advice",
+    "obligation",
+    "permission"
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Must выражает обязанность (obligation), should — совет (advice)."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Do you like jazz?”",
+    "“Why are you crying?”"
+   ],
+   "options": [
+    "He asked me why I was crying.",
+    "He asked me why was I crying.",
+    "He asked me do I like jazz.",
+    "He asked me if I liked jazz."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Общий вопрос — asked if + прямой порядок слов; специальный — asked why + прямой порядок, Present → Past."
+  },
+  {
+   "type": "match",
+   "topic": "Countable / uncountable",
+   "text": "Match the nouns",
+   "items": [
+    "countable nouns",
+    "uncountable nouns"
+   ],
+   "options": [
+    "money, chair, rice",
+    "apple, cup, student",
+    "bread, water, information",
+    "tea, child, news"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Apple, cup, student — исчисляемые; bread, water, information — неисчисляемые; в двух других наборах слова смешаны."
+  },
+  {
+   "type": "multi",
+   "topic": "Conditionals",
+   "text": "Sentence(s) with Third Conditional",
+   "options": [
+    "If they had taken a taxi, they wouldn’t be late now.",
+    "If he were here, he would help us.",
+    "If she had asked me, I would have helped her.",
+    "If you heat water to 100 degrees, it boils.",
+    "We would have won if our goalkeeper hadn’t been injured.",
+    "If I see him, I will tell him."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": "Third Conditional: If + Past Perfect, would have + V3 — нереальное условие в прошлом."
+  },
+  {
+   "type": "multi",
+   "topic": "Артикли",
+   "text": "Correct use of article(s)",
+   "options": [
+    "We visited the Kazakhstan last year.",
+    "I bought a umbrella yesterday.",
+    "She plays the violin very well.",
+    "I usually have the breakfast at seven.",
+    "The sun rises in the east.",
+    "He is an engineer."
+   ],
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "explanation": "The — с музыкальными инструментами, уникальными объектами и сторонами света; an — перед гласным звуком; с приёмами пищи и названиями большинства стран артикль не нужен."
+  },
+  {
+   "type": "multi",
+   "topic": "Gerund",
+   "text": "Correct sentence(s) with gerund",
+   "options": [
+    "He wants going home.",
+    "I’m looking forward to seeing you.",
+    "We can’t afford going abroad.",
+    "She is good at drawing.",
+    "They decided buying a new car.",
+    "My father gave up smoking."
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": "Герундий — после предлогов (look forward to, good at) и после give up; want, decide, afford требуют to-инфинитива."
+  },
+  {
+   "type": "multi",
+   "topic": "Present Perfect Continuous",
+   "text": "Sentence(s) with Present Perfect Continuous",
+   "options": [
+    "We are living here now.",
+    "How long have you been living here?",
+    "She has learnt English for six years.",
+    "They had been waiting for an hour.",
+    "I have been learning English for six years.",
+    "It has rained all day."
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": "Present Perfect Continuous образуется have/has been + V-ing."
+  },
+  {
+   "type": "multi",
+   "topic": "Чтение диаграммы",
+   "text": "True statement(s) according to the bar chart",
+   "options": [
+    "Erlan read more books than Zarina.",
+    "Bekzat read half as many books as Aliya.",
+    "Bekzat read more books than anyone else.",
+    "Aliya and Zarina read the same number of books.",
+    "Dana read the most books.",
+    "Altogether the five students read 50 books."
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "explanation": "Больше всех прочитала Дана (15), Бекзат (6) — вдвое меньше Алии (12), у Алии и Зарины по 12; всего 54 книги.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" width=\"440\"><text x=\"220.0\" y=\"24.0\" font-family=\"sans-serif\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Books read by five students last year</text><line x1=\"60\" y1=\"275.0\" x2=\"425\" y2=\"275.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"54.0\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"60\" y1=\"246.9\" x2=\"425\" y2=\"246.9\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"251.9\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">2</text><line x1=\"60\" y1=\"218.8\" x2=\"425\" y2=\"218.8\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"223.8\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">4</text><line x1=\"60\" y1=\"190.6\" x2=\"425\" y2=\"190.6\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"195.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">6</text><line x1=\"60\" y1=\"162.5\" x2=\"425\" y2=\"162.5\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"167.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">8</text><line x1=\"60\" y1=\"134.4\" x2=\"425\" y2=\"134.4\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"139.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">10</text><line x1=\"60\" y1=\"106.2\" x2=\"425\" y2=\"106.2\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"111.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">12</text><line x1=\"60\" y1=\"78.1\" x2=\"425\" y2=\"78.1\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"83.1\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">14</text><line x1=\"60\" y1=\"50.0\" x2=\"425\" y2=\"50.0\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"54.0\" y=\"55.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">16</text><line x1=\"60\" y1=\"45\" x2=\"60\" y2=\"275\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"76.4\" y=\"106.2\" width=\"40.2\" height=\"168.8\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"96.5\" y=\"100.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">12</text><text x=\"96.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Aliya</text><rect x=\"149.4\" y=\"190.6\" width=\"40.2\" height=\"84.4\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"169.5\" y=\"184.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">6</text><text x=\"169.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Bekzat</text><rect x=\"222.4\" y=\"64.1\" width=\"40.2\" height=\"210.9\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"242.5\" y=\"58.1\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">15</text><text x=\"242.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Dana</text><rect x=\"295.4\" y=\"148.4\" width=\"40.2\" height=\"126.6\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"315.5\" y=\"142.4\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">9</text><text x=\"315.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Erlan</text><rect x=\"368.4\" y=\"106.2\" width=\"40.2\" height=\"168.8\" fill=\"currentColor\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"388.5\" y=\"100.2\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">12</text><text x=\"388.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Zarina</text><text x=\"16\" y=\"162.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 162.5)\">Number of books</text></svg>"
+  }
+ ]
+}

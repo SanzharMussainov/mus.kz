@@ -50,12 +50,14 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     probnik = client.get('/probnik/')
     assert probnik.status_code == 200 and 'Пробник ЕНТ' in probnik.text
     assert client.get('/probnik/data/v01/math.json').status_code == 200
+    assert "english:" in probnik.text and "География и английский язык" in probnik.text
     monkeypatch.delenv('PUBLIC_CONTENT_URL', raising=False)
     build('https://cabinet.example.com', tmp_path)
     landing = (tmp_path/'index.html').read_text(encoding='utf-8')
     for text in ('20 000 ₸', '37 000 ₸', '12 000 ₸', '18 000 ₸', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
                  'https://t.me/+XStYs5VgwLRmOTcy', 'href="/probnik/"', 'theme-ent',
-                 'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу'):
+                 'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу',
+                 'Айым', 'IELTS 7', 'Английский язык', 'Информатика', 'История Казахстана'):
         assert text in landing
     for gone in ('Ислам', 'Ахметбек', 'buki', 'teacher-aigul.jpg', 'Айгуль', 'wa.me/77012562010', 'href="/russian/"', 'href="/math/"'):
         assert gone not in landing

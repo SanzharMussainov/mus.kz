@@ -1,0 +1,663 @@
+{
+ "subject": "english",
+ "variant": 2,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "A Day in Charyn Canyon",
+   "text": "Last summer Aruzhan’s family decided to spend a weekend outside the city. Her father suggested Charyn Canyon, a place that Aruzhan had only seen in photographs. They left Almaty very early in the morning, while the streets were still empty, and drove east for several hours.\n\nWhen they finally arrived, Aruzhan could hardly believe her eyes. Red and orange rocks rose on both sides of a deep valley. Wind and water had shaped them into strange forms that looked like towers, walls and even old castles. “It’s like being on another planet,” her younger brother Nurlan whispered.\n\nThe family walked down a narrow path to the bottom of the canyon. It was hot, so everyone carried a bottle of water and wore a hat. Their father kept reminding the children to stay on the path and not to climb the rocks. On the way they stopped many times to take pictures. Aruzhan noticed that the colours of the stones changed as the sun moved across the sky.\n\nAt the end of the path they reached a river with cold, fast water. Trees grew along its banks, and the shade felt wonderful after the long walk. The family had a picnic there and listened to the sound of the river. Nurlan tried to count the birds, but he soon gave up.\n\nIn the evening they climbed back up slowly. Everyone was tired, but nobody complained. On the way home Aruzhan looked through her photos and decided to make a small album for her grandmother, who had never been to the canyon. “Next time,” she said, “we must take Grandma with us.”"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “huge”",
+   "options": [
+    "tiny",
+    "enormous",
+    "narrow",
+    "weak"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Huge и enormous значат «огромный»; tiny — крошечный, narrow — узкий, weak — слабый."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “ancient”",
+   "options": [
+    "old",
+    "modern",
+    "famous",
+    "historic"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Ancient — древний, противоположное — modern (современный)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nI can’t find my keys. Can you help me look ___ them?",
+   "options": [
+    "after",
+    "for",
+    "up",
+    "into"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Look for — искать; look after — присматривать, look up — искать в словаре, look into — расследовать."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\n… Moon goes round … Earth.",
+   "options": [
+    "A, the",
+    "-, -",
+    "The, the",
+    "The, an"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Уникальные объекты (the Moon, the Earth) употребляются с определённым артиклем."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct prepositions\nDaulet is very good … maths, but he is afraid … public speaking.",
+   "options": [
+    "in, of",
+    "at, from",
+    "at, of",
+    "on, about"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Устойчивые сочетания: good at (хорошо удаётся), afraid of (бояться)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nHurry up! We have very ___ time before the train leaves.",
+   "options": [
+    "few",
+    "little",
+    "many",
+    "a few"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Time в значении «время» неисчисляемое, поэтому little (мало); few, many, a few — с исчисляемыми."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Uncountable noun",
+   "options": [
+    "apple",
+    "coin",
+    "advice",
+    "idea"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Advice неисчисляемое (нельзя an advice, advices); apple, coin, idea — исчисляемые."
+  },
+  {
+   "type": "single",
+   "topic": "As … as",
+   "text": "Correct form of construction\nMy new phone is not as ___ as my old one.",
+   "options": [
+    "expensive",
+    "more expensive",
+    "most expensive",
+    "expensiver"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В конструкции as … as прилагательное стоит в положительной степени: as expensive as."
+  },
+  {
+   "type": "single",
+   "topic": "Too / enough",
+   "text": "Correct word to fill the gap\nThe soup is ___ hot to eat. Let’s wait a few minutes.",
+   "options": [
+    "enough",
+    "very",
+    "so",
+    "too"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Too + прилагательное + to-инфинитив — «слишком …, чтобы»: too hot to eat."
+  },
+  {
+   "type": "single",
+   "topic": "Present Continuous",
+   "text": "Correct form of the verb\nListen! Somebody ___ at the door.",
+   "options": [
+    "knock",
+    "are knocking",
+    "has knocked",
+    "is knocking"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Listen! указывает на действие в момент речи — Present Continuous; somebody требует is."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect",
+   "text": "Correct form of the verb\nI ___ this film three times, so I don’t want to watch it again.",
+   "options": [
+    "was seeing",
+    "had seen",
+    "have seen",
+    "am seeing"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Опыт к настоящему моменту (three times) и связь с настоящим — Present Perfect: have seen."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Correct form of the verb\nThe Mona Lisa ___ by Leonardo da Vinci.",
+   "options": [
+    "was painted",
+    "painted",
+    "is painting",
+    "has painted"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Картину написал художник — пассив в прошедшем времени: was + V3, by Leonardo da Vinci."
+  },
+  {
+   "type": "single",
+   "topic": "Reported questions",
+   "text": "Correct sentence in Reported Speech\n“Have you finished your project?” the teacher asked Dana.",
+   "options": [
+    "The teacher asked Dana if she had finished her project.",
+    "The teacher asked Dana if had she finished her project.",
+    "The teacher asked Dana that she had finished her project.",
+    "The teacher asked Dana had she finished her project."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Общий вопрос передаётся через if/whether с прямым порядком слов; Present Perfect меняется на Past Perfect."
+  },
+  {
+   "type": "single",
+   "topic": "First Conditional",
+   "text": "Correct form of the verb\nIf it ___ tomorrow, we will stay at home.",
+   "options": [
+    "will rain",
+    "rained",
+    "rains",
+    "would rain"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "First Conditional: в придаточном с if — Present Simple, в главном — will + V1."
+  },
+  {
+   "type": "single",
+   "topic": "If only",
+   "text": "Correct form of the verb\nIf only I ___ how to swim! Then I could join my friends at the lake.",
+   "options": [
+    "know",
+    "will know",
+    "would know",
+    "knew"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "If only о настоящем — Past Simple: If only I knew."
+  },
+  {
+   "type": "single",
+   "topic": "Модальные глаголы",
+   "text": "Correct modal verb\nAibek ___ have stolen the money. He was with me all evening.",
+   "options": [
+    "must",
+    "can’t",
+    "should",
+    "needn’t"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Can’t have + V3 — уверенность, что в прошлом этого не было: он весь вечер был со мной."
+  },
+  {
+   "type": "single",
+   "topic": "Be used to",
+   "text": "Correct form of “used to”\nI have lived in Astana for five years, so I ___ the cold winters.",
+   "options": [
+    "used to",
+    "am used to",
+    "use to",
+    "get used"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Be used to + существительное/V-ing — «привык к»: I am used to the cold winters."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nWe decided ___ a taxi because it was late.",
+   "options": [
+    "taking",
+    "take",
+    "took",
+    "to take"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После decide употребляется инфинитив с to: decided to take."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nThere is a bank near here, …?",
+   "options": [
+    "is there",
+    "isn’t it",
+    "isn’t there",
+    "doesn’t it"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В предложении с there is хвостик строится с there: isn’t there?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThe town ___ I was born is in the north of Kazakhstan.",
+   "options": [
+    "which",
+    "who",
+    "where",
+    "whose"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Where вводит придаточное места (= in which): the town where I was born."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nYou won’t pass the exam ___ you study harder.",
+   "options": [
+    "unless",
+    "if",
+    "although",
+    "because"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Unless = if not: ты не сдашь экзамен, если не будешь заниматься усерднее."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nShe answered all the questions ___ .",
+   "options": [
+    "correctly",
+    "correct",
+    "correction",
+    "correctness"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Глагол answered определяется наречием: correct + -ly = correctly."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Noun",
+   "options": [
+    "happy",
+    "happily",
+    "unhappy",
+    "happiness"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Happiness — существительное (суффикс -ness); happy и unhappy — прилагательные, happily — наречие."
+  },
+  {
+   "type": "single",
+   "topic": "Устойчивые выражения",
+   "text": "Correct word to fill the gap\nCould you ___ me a favour?",
+   "options": [
+    "do",
+    "make",
+    "give",
+    "take"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Устойчивое выражение — do somebody a favour (оказать услугу)."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund",
+   "text": "Correct form of the verb\nThank you for ___ me with my homework.",
+   "options": [
+    "help",
+    "helping",
+    "to help",
+    "helped"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После предлога (thank you for) глагол стоит в форме герундия: for helping."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, the rocks in the canyon looked like …",
+   "options": [
+    "towers, walls and castles",
+    "trees and rivers",
+    "animals and birds",
+    "mountains covered with snow"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В тексте: strange forms that looked like towers, walls and even old castles."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, the family had a picnic …",
+   "options": [
+    "at the top of the canyon",
+    "in the car",
+    "at their grandmother’s house",
+    "near the river"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Семья дошла до реки: The family had a picnic there and listened to the sound of the river."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "Antonym of “narrow”",
+   "options": [
+    "long",
+    "wide",
+    "steep",
+    "dark"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Narrow — узкий, противоположное — wide (широкий)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "In the sentence “It was hot, so everyone carried a bottle of water”, the word “so” introduces …",
+   "options": [
+    "a reason",
+    "a contrast",
+    "a purpose",
+    "a result"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "So вводит следствие: было жарко, поэтому все взяли воду."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The verb form in “Wind and water had shaped them into strange forms” is …",
+   "options": [
+    "Past Perfect",
+    "Present Perfect",
+    "Past Continuous",
+    "Past Simple Passive"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Had + V3 (had shaped) — Past Perfect: действие произошло раньше другого момента в прошлом."
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If I had studied medicine, I would be a doctor now.",
+    "If you press this button, the machine stops."
+   ],
+   "options": [
+    "mixed conditional",
+    "third conditional",
+    "second conditional",
+    "zero conditional"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "A — условие в прошлом (had studied), результат в настоящем (would be … now) — mixed; B — Present Simple в обеих частях — zero."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Adjective suffixes",
+   "items": [
+    "danger",
+    "use"
+   ],
+   "options": [
+    "-al",
+    "-ive",
+    "-ous",
+    "-ful"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "Danger + -ous = dangerous; use + -ful = useful."
+  },
+  {
+   "type": "match",
+   "topic": "Passive voice",
+   "text": "Match the correct passive form",
+   "items": [
+    "Past Continuous Passive",
+    "Present Perfect Passive"
+   ],
+   "options": [
+    "The road was being repaired when we arrived.",
+    "The road is repaired every year.",
+    "The road has just been repaired.",
+    "The road will be repaired next month."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Past Continuous Passive — was/were being + V3; Present Perfect Passive — has/have been + V3."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“I am watching TV,” said Marat.",
+    "“I watched TV yesterday,” said Marat."
+   ],
+   "options": [
+    "Marat said that he watches TV.",
+    "Marat said that he had been watched TV.",
+    "Marat said that he was watching TV.",
+    "Marat said that he had watched TV the day before."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "Present Continuous → Past Continuous; Past Simple → Past Perfect, yesterday → the day before."
+  },
+  {
+   "type": "match",
+   "topic": "Gerund / infinitive",
+   "text": "Match the verbs",
+   "items": [
+    "Verbs followed by a gerund",
+    "Verbs followed by a to-infinitive"
+   ],
+   "options": [
+    "enjoy, want, mind",
+    "want, hope, decide",
+    "can, must, should",
+    "enjoy, avoid, finish"
+   ],
+   "answer": [
+    3,
+    1
+   ],
+   "explanation": "После enjoy, avoid, finish — герундий; после want, hope, decide — to-инфинитив; после модальных — инфинитив без to."
+  },
+  {
+   "type": "multi",
+   "topic": "Passive voice",
+   "text": "Sentence(s) in Passive Voice",
+   "options": [
+    "She has cleaned the windows.",
+    "They were writing a letter.",
+    "The letter was written in English.",
+    "The windows are cleaned every week.",
+    "He is going to build a house.",
+    "The bridge is going to be built next year."
+   ],
+   "answer": [
+    2,
+    3,
+    5
+   ],
+   "explanation": "Пассив — be в нужной форме + V3: are cleaned, was written, is going to be built."
+  },
+  {
+   "type": "multi",
+   "topic": "Question tags",
+   "text": "Correct question tag(s)",
+   "options": [
+    "I’m late, aren’t I?",
+    "They have finished, haven’t it?",
+    "He can swim, doesn’t he?",
+    "Nobody came, did they?",
+    "You didn’t call me, didn’t you?",
+    "She’s from Kazakhstan, isn’t she?"
+   ],
+   "answer": [
+    0,
+    3,
+    5
+   ],
+   "explanation": "Хвостик повторяет вспомогательный глагол с противоположным знаком; после I am — aren’t I, после nobody — положительный хвостик с they."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported questions",
+   "text": "Correct reported question(s)",
+   "options": [
+    "She asked me did I like pizza.",
+    "He asked me what time is it.",
+    "They asked if we were hungry.",
+    "She asked me where I lived.",
+    "Mum asked where had I been.",
+    "He wanted to know why I was late."
+   ],
+   "answer": [
+    2,
+    3,
+    5
+   ],
+   "explanation": "В косвенном вопросе прямой порядок слов (подлежащее + сказуемое), без вспомогательного do/did."
+  },
+  {
+   "type": "multi",
+   "topic": "Past Perfect",
+   "text": "Correct form(s) of the verb\nBy the time we got to the station, the train …",
+   "options": [
+    "have left",
+    "will leave",
+    "had left",
+    "has left",
+    "had already left",
+    "leaves"
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": "By the time + Past Simple — в главной части Past Perfect: the train had (already) left."
+  },
+  {
+   "type": "multi",
+   "topic": "Чтение диаграммы",
+   "text": "True statement(s) according to the pie chart\n40 students were asked how they get to school.",
+   "options": [
+    "The bus is the most popular way of getting to school.",
+    "Eight students go to school by car.",
+    "Fewer students walk than go by bus.",
+    "Twice as many students go by car as by bicycle.",
+    "Half of the students go to school by bus.",
+    "More than a third of the students walk to school."
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": "Пешком ходят 35% (больше трети), на машине 20% от 40 = 8 учеников, на велосипеде 10% = 4, то есть вдвое меньше.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 330\" width=\"440\"><text x=\"220.0\" y=\"24.0\" font-family=\"sans-serif\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">How do you get to school?</text><path d=\"M220.0,182.0 L220.0,77.0 A105,105 0 0 1 304.9,243.7 Z\" fill=\"currentColor\" fill-opacity=\"0.55\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"317.1\" y1=\"132.5\" x2=\"333.2\" y2=\"124.3\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"337.2\" y=\"129.3\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"start\">Walk 35%</text><path d=\"M220.0,182.0 L304.9,243.7 A105,105 0 0 1 135.1,243.7 Z\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"220.0\" y1=\"291.0\" x2=\"220.0\" y2=\"309.0\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"220.0\" y=\"322.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Bus 30%</text><path d=\"M220.0,182.0 L135.1,243.7 A105,105 0 0 1 135.1,120.3 Z\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"111.0\" y1=\"182.0\" x2=\"93.0\" y2=\"182.0\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"89.0\" y=\"187.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">Car 20%</text><path d=\"M220.0,182.0 L135.1,120.3 A105,105 0 0 1 187.6,82.1 Z\" fill=\"currentColor\" fill-opacity=\"0.08\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"155.9\" y1=\"93.8\" x2=\"145.4\" y2=\"79.3\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"141.4\" y=\"84.3\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">Bicycle 10%</text><path d=\"M220.0,182.0 L187.6,82.1 A105,105 0 0 1 220.0,77.0 Z\" fill=\"currentColor\" fill-opacity=\"0.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"202.9\" y1=\"74.3\" x2=\"200.1\" y2=\"56.6\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"196.1\" y=\"55.6\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">Other 5%</text></svg>"
+  }
+ ]
+}

@@ -1,0 +1,663 @@
+{
+ "subject": "english",
+ "variant": 4,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "The App That Changed a School",
+   "text": "Alibek lives in Shymkent and goes to an ordinary school near his home. Two years ago he could hardly use a computer for anything except games. Everything changed when his older cousin showed him a free online course in programming.\n\nAt first Alibek found the lessons confusing. The words on the screen looked like a secret language, and his programs never worked the first time. Sometimes he wanted to give up. However, his cousin told him that every programmer makes mistakes and that the important thing is to learn from them. So Alibek kept trying. He practised for an hour every evening after he had done his homework.\n\nAfter several months he was able to write simple games. Then he noticed a real problem at his school. Students often missed changes in the timetable because the information was written only on a board in the main corridor. “If the timetable were on our phones,” Alibek thought, “nobody would miss a lesson.”\n\nHe spent the whole summer building an app. It showed the timetable, sent a message when a lesson was moved and reminded students about their homework. When it was ready, Alibek showed it to the head teacher, who was impressed and agreed to test it with two classes. The students liked it so much that soon the whole school was using it.\n\nAlibek has become quite famous in his town. A local newspaper wrote an article about him, and younger children now ask him for advice. He says he is proud of the app, but he is even prouder of the fact that he did not give up. Now he dreams of studying computer science at university."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “rapid”",
+   "options": [
+    "slow",
+    "fast",
+    "heavy",
+    "quiet"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Rapid и fast значат «быстрый»; slow — антоним."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “polite”",
+   "options": [
+    "rude",
+    "kind",
+    "shy",
+    "calm"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Polite — вежливый, противоположное — rude (грубый)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nMy grandmother brought me ___ because my parents worked abroad.",
+   "options": [
+    "out",
+    "in",
+    "up",
+    "down"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Bring up — растить, воспитывать."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nLast year we travelled to … United Kingdom and visited … London.",
+   "options": [
+    "-, the",
+    "a, -",
+    "the, the",
+    "the, -"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "The United Kingdom — название страны со словом kingdom употребляется с the; названия городов — без артикля."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги времени",
+   "text": "Correct prepositions\nThe meeting will start … 9 o’clock … Monday morning.",
+   "options": [
+    "at, on",
+    "in, on",
+    "at, in",
+    "on, at"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "At — с точным временем (at 9 o’clock), on — с днями недели, в том числе Monday morning."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nHow ___ apples did you buy?",
+   "options": [
+    "much",
+    "many",
+    "little",
+    "any"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Apples — исчисляемое во множественном числе: How many …?"
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Correct form of the noun\nThe teacher gave us some useful ___ .",
+   "options": [
+    "informations",
+    "advices",
+    "information",
+    "homeworks"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Information, advice, homework — неисчисляемые и не имеют формы множественного числа."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct word to fill the gap\nThe ___ you practise, the better you play.",
+   "options": [
+    "most",
+    "more",
+    "much",
+    "many"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Конструкция the + сравнительная степень …, the + сравнительная степень: the more …, the better."
+  },
+  {
+   "type": "single",
+   "topic": "So / such",
+   "text": "Correct word to fill the gap\nIt was ___ a beautiful day that we went to the mountains.",
+   "options": [
+    "so",
+    "too",
+    "such",
+    "enough"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Перед a/an + прилагательное + существительное употребляется such: such a beautiful day."
+  },
+  {
+   "type": "single",
+   "topic": "Present Simple",
+   "text": "Correct form of the verb\nWater ___ at 100 degrees Celsius.",
+   "options": [
+    "is boiling",
+    "boil",
+    "boils",
+    "has boiled"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Научный факт, общая истина — Present Simple: water boils."
+  },
+  {
+   "type": "single",
+   "topic": "Past Perfect Continuous",
+   "text": "Correct form of the verb\nShe was tired because she ___ for hours.",
+   "options": [
+    "had been running",
+    "has been running",
+    "is running",
+    "runs"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Длительное действие до момента в прошлом (was tired) — Past Perfect Continuous: had been running."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Correct passive form\nThis homework must ___ by tomorrow.",
+   "options": [
+    "done",
+    "be doing",
+    "been done",
+    "be done"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Пассив с модальным глаголом: must + be + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“Could you help me with my bag?” the old woman asked Timur.",
+   "options": [
+    "The old woman asked Timur to help her with her bag.",
+    "The old woman asked Timur helping her with her bag.",
+    "The old woman asked Timur to help me with my bag.",
+    "The old woman told Timur could he help her with her bag."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Вежливая просьба передаётся asked + дополнение + to + V1; местоимения меняются: me → her, my → her."
+  },
+  {
+   "type": "single",
+   "topic": "Zero Conditional",
+   "text": "Correct form of the verb\nIf you mix blue and yellow, you ___ green.",
+   "options": [
+    "get",
+    "got",
+    "would get",
+    "had got"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Общая истина — zero conditional: Present Simple в обеих частях."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI failed my maths test. I wish I ___ harder.",
+   "options": [
+    "studied",
+    "had studied",
+    "would study",
+    "have studied"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Сожаление о прошлом: I wish + Past Perfect — had studied."
+  },
+  {
+   "type": "single",
+   "topic": "Модальные глаголы",
+   "text": "Correct modal verb\nWhen she was five, she ___ already read and write.",
+   "options": [
+    "can",
+    "must",
+    "should",
+    "could"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Умение в прошлом выражается could."
+  },
+  {
+   "type": "single",
+   "topic": "Get used to",
+   "text": "Correct form of “used to”\nAt first the new students found the uniform uncomfortable, but soon they ___ wearing it.",
+   "options": [
+    "got used to",
+    "used to",
+    "use to",
+    "are used to"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Get used to + V-ing — постепенно привыкнуть; в прошлом — got used to wearing."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nMy parents made me ___ my room.",
+   "options": [
+    "to tidy",
+    "tidy",
+    "tidying",
+    "tidied"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После make somebody (заставить) — инфинитив без to: made me tidy."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nI’m your new classmate, …?",
+   "options": [
+    "am not I",
+    "isn’t I",
+    "aren’t I",
+    "don’t I"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "После I am разделительный вопрос — aren’t I?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThe book ___ you gave me is very interesting.",
+   "options": [
+    "who",
+    "whose",
+    "where",
+    "which"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Which относится к предметам: the book which you gave me."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\n… it was getting dark, we decided to go home.",
+   "options": [
+    "Although",
+    "Unless",
+    "As",
+    "So"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "As здесь значит «так как» и вводит причину."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe ___ of the telephone changed the world.",
+   "options": [
+    "invention",
+    "invent",
+    "inventive",
+    "invented"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "После артикля the нужно существительное: invent + -ion = invention."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Adjective",
+   "options": [
+    "beautiful",
+    "beauty",
+    "beautifully",
+    "beautify"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Beautiful — прилагательное (суффикс -ful); beauty — существительное, beautifully — наречие, beautify — глагол."
+  },
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “purchase”",
+   "options": [
+    "sell",
+    "buy",
+    "borrow",
+    "lend"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Purchase = buy (покупать)."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“I have lost my keys,” said Asel.",
+   "options": [
+    "Asel said that she had lost my keys.",
+    "Asel said me that she had lost her keys.",
+    "Asel said that she had lost her keys.",
+    "Asel told that she had lost her keys."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Present Perfect → Past Perfect, my → her; said без дополнения, told — с дополнением (told me)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, students often missed changes in the timetable because …",
+   "options": [
+    "teachers forgot to tell them",
+    "the information was only on a board in the corridor",
+    "they didn’t have phones",
+    "the school had no timetable"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В тексте: the information was written only on a board in the main corridor."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, Alibek’s cousin …",
+   "options": [
+    "wrote the app for him",
+    "taught at Alibek’s school",
+    "worked for a local newspaper",
+    "told him that mistakes are a normal part of learning"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Двоюродный брат сказал, что every programmer makes mistakes и главное — учиться на них."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The sentence functions\n“If the timetable were on our phones, nobody would miss a lesson.”",
+   "options": [
+    "First Conditional",
+    "Third Conditional",
+    "Zero Conditional",
+    "Second Conditional"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "If + Past Simple (were), would + V1 — второй тип условных предложений."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "Antonym of “confusing”",
+   "options": [
+    "difficult",
+    "strange",
+    "boring",
+    "clear"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Confusing — запутанный, непонятный; противоположное — clear (понятный)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The word “prouder” is …",
+   "options": [
+    "a superlative adjective",
+    "a comparative adjective",
+    "an adverb",
+    "a noun"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Prouder — сравнительная степень прилагательного proud (proud — prouder — the proudest)."
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If I had brought my umbrella, I wouldn’t have got wet.",
+    "If I had more free time, I would learn to draw."
+   ],
+   "options": [
+    "second conditional",
+    "third conditional",
+    "first conditional",
+    "zero conditional"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "A — If + Past Perfect, would have + V3 — third; B — If + Past Simple, would + V1 — second."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Noun suffixes",
+   "items": [
+    "govern",
+    "free"
+   ],
+   "options": [
+    "-ity",
+    "-ment",
+    "-ion",
+    "-dom"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Govern + -ment = government; free + -dom = freedom."
+  },
+  {
+   "type": "match",
+   "topic": "Passive voice",
+   "text": "Match the correct passive form",
+   "items": [
+    "Present Perfect Passive",
+    "Future Simple Passive"
+   ],
+   "options": [
+    "The tickets have been sold.",
+    "The tickets will be sold online.",
+    "The tickets are being sold now.",
+    "The tickets were sold yesterday."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Present Perfect Passive — have/has been + V3; Future Simple Passive — will be + V3."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Please sit down.”",
+    "“Where is the station?”"
+   ],
+   "options": [
+    "He asked us to sit down.",
+    "He asked where the station was.",
+    "He asked where was the station.",
+    "He said us to sit down."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Просьба — asked + to + V1; вопрос — прямой порядок слов: where the station was."
+  },
+  {
+   "type": "match",
+   "topic": "Модальные глаголы",
+   "text": "Match the meaning to the sentence",
+   "items": [
+    "lack of necessity",
+    "prohibition"
+   ],
+   "options": [
+    "You mustn’t use your phone during the test.",
+    "You should drink more water.",
+    "You can leave now.",
+    "You don’t have to come early."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Don’t have to — нет необходимости; mustn’t — запрет."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported speech",
+   "text": "Correct sentence(s) in Reported Speech",
+   "options": [
+    "She told that she would come.",
+    "The doctor advised me to stay in bed.",
+    "She said me to wait.",
+    "He asked me what did I want.",
+    "They asked me where I was going.",
+    "He said that he was hungry."
+   ],
+   "answer": [
+    1,
+    4,
+    5
+   ],
+   "explanation": "Said that / told me that; в косвенном вопросе прямой порядок слов; совет и просьба — глагол + дополнение + to + V1."
+  },
+  {
+   "type": "multi",
+   "topic": "Степени сравнения",
+   "text": "Correct form(s) of adjectives",
+   "options": [
+    "This is the goodest cake I have ever eaten.",
+    "This is the worst day of my life.",
+    "Astana is bigger than Pavlodar.",
+    "She is the cleverer girl in the class.",
+    "My brother is more tall than me.",
+    "Today is as hot as yesterday."
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "Верно: the worst, bigger than, as hot as. Ошибки: more tall (taller), goodest (the best), the cleverer вместо превосходной степени."
+  },
+  {
+   "type": "multi",
+   "topic": "Used to",
+   "text": "Correct sentence(s) with “used to”",
+   "options": [
+    "She is used to getting up early.",
+    "Did you use to play the piano?",
+    "He didn’t used to like fish.",
+    "We are used to work late.",
+    "They use to go fishing every summer when they were young.",
+    "I used to live in Taraz."
+   ],
+   "answer": [
+    0,
+    1,
+    5
+   ],
+   "explanation": "Used to + V1 — прошлая привычка (в вопросе и отрицании use to); be used to + V-ing — «привык к»."
+  },
+  {
+   "type": "multi",
+   "topic": "Relative clauses",
+   "text": "Correct relative pronoun(s)\nThe man … lives next door is a doctor.",
+   "options": [
+    "whom",
+    "that",
+    "which",
+    "where",
+    "who",
+    "whose"
+   ],
+   "answer": [
+    1,
+    4
+   ],
+   "explanation": "О человеке в роли подлежащего придаточного — who или that (в определительном придаточном без запятых)."
+  },
+  {
+   "type": "multi",
+   "topic": "Чтение таблицы",
+   "text": "True statement(s) according to the table",
+   "options": [
+    "A boxing session lasts two hours.",
+    "Climbing lasts longer than any other activity.",
+    "Tennis is the most expensive activity at weekends.",
+    "Swimming is cheaper than yoga on weekdays.",
+    "Yoga costs the same on weekdays and at weekends.",
+    "All activities are more expensive at weekends."
+   ],
+   "answer": [
+    1,
+    2,
+    4
+   ],
+   "explanation": "Йога стоит 2 000 ₸ в любой день, теннис в выходные дороже всего (5 000 ₸), скалолазание длится дольше всего (120 мин).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 230\" width=\"440\"><text x=\"220.0\" y=\"24.0\" font-family=\"sans-serif\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Sunny Sports Centre: price per visit</text><rect x=\"10\" y=\"40\" width=\"420\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"10\" y=\"40\" width=\"420\" height=\"180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"70\" x2=\"430\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"100\" x2=\"430\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"130\" x2=\"430\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"160\" x2=\"430\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"190\" x2=\"430\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"120\" y1=\"40\" x2=\"120\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"325\" y1=\"40\" x2=\"325\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"65.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Activity</text><text x=\"170.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Duration</text><text x=\"272.5\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Weekdays</text><text x=\"377.5\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Weekends</text><text x=\"65.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Swimming</text><text x=\"170.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">60 min</text><text x=\"272.5\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">2,500 ₸</text><text x=\"377.5\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">3,000 ₸</text><text x=\"65.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Tennis</text><text x=\"170.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">90 min</text><text x=\"272.5\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">4,000 ₸</text><text x=\"377.5\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">5,000 ₸</text><text x=\"65.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Yoga</text><text x=\"170.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">60 min</text><text x=\"272.5\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">2,000 ₸</text><text x=\"377.5\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">2,000 ₸</text><text x=\"65.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Climbing</text><text x=\"170.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">120 min</text><text x=\"272.5\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">3,500 ₸</text><text x=\"377.5\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">4,500 ₸</text><text x=\"65.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Boxing</text><text x=\"170.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">90 min</text><text x=\"272.5\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">3,000 ₸</text><text x=\"377.5\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">3,500 ₸</text></svg>"
+  }
+ ]
+}

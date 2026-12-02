@@ -307,18 +307,26 @@ mjx-container[display="false"] { margin: 0 .08em; }
     math:        { name: 'Математика', short: 'Математика', max: 50, thr: 5, n: 40 },
     physics:     { name: 'Физика', short: 'Физика', max: 50, thr: 5, n: 40 },
     geography:   { name: 'География', short: 'География', max: 50, thr: 5, n: 40 },
-    informatics: { name: 'Информатика', short: 'Информатика', max: 50, thr: 5, n: 40 }
+    informatics: { name: 'Информатика', short: 'Информатика', max: 50, thr: 5, n: 40 },
+    english:     { name: 'Английский язык', short: 'Английский', max: 50, thr: 5, n: 40 }
   };
   var PAIRS = [
     { id: 'mf', name: 'Математика и физика', subj: ['math', 'physics'] },
     { id: 'mg', name: 'Математика и география', subj: ['math', 'geography'] },
-    { id: 'mi', name: 'Математика и информатика', subj: ['math', 'informatics'] }
+    { id: 'mi', name: 'Математика и информатика', subj: ['math', 'informatics'] },
+    { id: 'ge', name: 'География и английский язык', subj: ['geography', 'english'] }
   ];
   var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
   var INSTR = {
     single: 'Выберите один правильный ответ из четырёх.',
     multi: 'Выберите один или несколько правильных ответов.',
     match: 'Установите соответствие: для каждой строки выберите номер ответа.'
+  };
+  // The official English test gives its instructions in English.
+  var INSTR_EN = {
+    single: 'You are offered the test items with one correct answer from four proposed ones.',
+    multi: 'You are offered the test items with one or more correct answers.',
+    match: 'You are offered test items to matching. Choose one answer for each row.'
   };
 
   var app = document.getElementById('app');
@@ -571,10 +579,11 @@ mjx-container[display="false"] { margin: 0 .08em; }
       h('div', { class: 'qnum' }, [h('b', { text: String(qi + 1) }), h('span', { text: SUBJ[code].name + ', задание ' + (qi + 1) + ' из ' + qs.length })]),
       h('span', { class: 'pts', text: maxPoints(q) === 1 ? '1 балл' : 'до 2 баллов' })
     ]));
-    ui.q.appendChild(h('p', { class: 'instr', text: INSTR[q.type] || INSTR.single }));
+    var EN = code === 'english' ? 'en' : null, instr = EN ? INSTR_EN : INSTR;
+    ui.q.appendChild(h('p', { class: 'instr', lang: EN, text: instr[q.type] || instr.single }));
     var ctx = contextFor(code, q);
-    if (ctx) ui.q.appendChild(h('div', { class: 'context' }, [ctx.title ? h('div', { class: 'ctitle', text: ctx.title }) : null, h('div', { class: 'pre', text: ctx.text }), figure(ctx.figure)]));
-    ui.q.appendChild(h('div', { class: 'qtext pre', text: q.text }));
+    if (ctx) ui.q.appendChild(h('div', { class: 'context', lang: EN }, [ctx.title ? h('div', { class: 'ctitle', text: ctx.title }) : null, h('div', { class: 'pre', text: ctx.text }), figure(ctx.figure)]));
+    ui.q.appendChild(h('div', { class: 'qtext pre', lang: EN, text: q.text }));
     var fig = figure(q.figure); if (fig) ui.q.appendChild(fig);
     if (q.code) ui.q.appendChild(h('pre', { class: 'code', text: q.code }));
 
@@ -582,10 +591,10 @@ mjx-container[display="false"] { margin: 0 .08em; }
 
     if (q.type === 'match') {
       var cur = sel.length ? sel.slice() : q.items.map(function () { return -1; });
-      var list = h('div', { class: 'match-opts' });
+      var list = h('div', { class: 'match-opts', lang: EN });
       q.options.forEach(function (o, oi) { list.appendChild(h('div', null, [h('b', { text: (oi + 1) + ')' }), h('span', { class: 'otext', text: String(o) })])); });
       ui.q.appendChild(list);
-      var box = h('div');
+      var box = h('div', { lang: EN });
       q.items.forEach(function (it, ii) {
         var row = h('div', { class: 'match-row', role: 'radiogroup', 'aria-label': 'Строка ' + LETTERS[ii] });
         row.appendChild(h('div', { class: 'mlabel' }, [h('b', { text: LETTERS[ii] + ')' }), h('span', { text: String(it) })]));
@@ -601,7 +610,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
       ui.q.appendChild(box);
     } else {
       var multi = q.type === 'multi';
-      var opts = h('div', { class: 'options', role: multi ? 'group' : 'radiogroup', 'aria-label': 'Варианты ответа' });
+      var opts = h('div', { class: 'options', lang: EN, role: multi ? 'group' : 'radiogroup', 'aria-label': 'Варианты ответа' });
       q.options.forEach(function (o, oi) {
         var id = 'o-' + code + '-' + qi + '-' + oi;
         var inp = h('input', { type: multi ? 'checkbox' : 'radio', name: 'q-' + code + '-' + qi, id: id });

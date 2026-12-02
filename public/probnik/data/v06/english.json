@@ -1,0 +1,664 @@
+{
+ "subject": "english",
+ "variant": 6,
+ "contexts": [
+  {
+   "id": "t1",
+   "title": "A Week Among the Stars",
+   "text": "Last July, fourteen-year-old Dana Seitkali spent a week at a summer space camp near Karaganda. Twenty-four students from different parts of Kazakhstan took part, and most of them had never met before.\n\nOn the first day, the campers were divided into four teams of six. Each team was given the name of a planet, and Dana’s team became “Mars”. Their instructor, a former engineer who had worked on satellite projects, explained that every team would have to design, build and launch its own model rocket by the end of the week.\n\nThe days were busy. In the mornings the students attended lectures about gravity, orbits and the history of space travel. In the afternoons they worked in the camp’s workshop, where they cut, glued and painted their rockets. On Wednesday they tried a flight simulator, which Dana found the most exciting part of the week. “I felt as if I were really flying above the Earth,” she said later.\n\nThe nights were just as interesting. Because the camp was far from the city lights, the sky was very dark, and the students could watch the stars through a large telescope. On Thursday night they saw Saturn and its rings, which many of them had only seen in books before.\n\nOn Saturday morning the teams launched their rockets. Team “Mars” did not win: their rocket rose only eighty metres, while the winning rocket, built by team “Jupiter”, flew more than a hundred and fifty metres. However, Dana was not disappointed. “We made mistakes, but we learned from them,” she explained. She is already planning to apply to the camp again next year."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Synonyms",
+   "text": "Synonym of “wealthy”",
+   "options": [
+    "poor",
+    "healthy",
+    "rich",
+    "busy"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Wealthy — «богатый», синоним — rich."
+  },
+  {
+   "type": "single",
+   "topic": "Antonyms",
+   "text": "Antonym of “ordinary”",
+   "options": [
+    "common",
+    "simple",
+    "typical",
+    "unusual"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Ordinary — «обычный», антоним — unusual («необычный»). Common и typical близки к ordinary по значению."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nThe meeting was called ___ because the director was ill.",
+   "options": [
+    "off",
+    "up",
+    "out",
+    "in"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Call off — «отменить». Собрание отменили, потому что директор заболел."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nMy cousin plays ___ violin, and she wants to become ___ professional musician.",
+   "options": [
+    "a, the",
+    "the, an",
+    "an, a",
+    "the, a"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "С музыкальными инструментами после play употребляется the (play the violin); профессия в единственном числе — с неопределённым артиклем a (a professional musician)."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct prepositions\nI’ll meet you … the bus stop … 5 o’clock.",
+   "options": [
+    "in, at",
+    "on, in",
+    "at, at",
+    "at, on"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "At употребляется с конкретным местом-точкой (at the bus stop) и с точным временем (at 5 o’clock)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nOur grandparents spent ___ money on their new house.",
+   "options": [
+    "many",
+    "a great deal of",
+    "a few",
+    "a number of"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Money — неисчисляемое существительное, с ним употребляется a great deal of. Many, a few, a number of — только с исчисляемыми."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Uncountable noun",
+   "options": [
+    "suitcase",
+    "ticket",
+    "passenger",
+    "luggage"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Luggage — неисчисляемое существительное (нельзя сказать a luggage, luggages); suitcase, ticket, passenger — исчисляемые."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nOf all the planets in the Solar System, Jupiter is ___ .",
+   "options": [
+    "the bigger",
+    "biggest",
+    "the most big",
+    "the biggest"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "При сравнении с группой (of all the planets) нужна превосходная степень с артиклем: big → the biggest (согласная удваивается)."
+  },
+  {
+   "type": "single",
+   "topic": "Enough / too",
+   "text": "Correct option\nThe ladder wasn’t ___ to reach the roof.",
+   "options": [
+    "long enough",
+    "enough long",
+    "so long",
+    "as long"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Enough ставится после прилагательного: long enough to do something."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect",
+   "text": "Correct form of the verb\nAskar ___ for this company since he left university.",
+   "options": [
+    "has worked",
+    "works",
+    "is working",
+    "worked"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Действие началось в прошлом и продолжается сейчас (since …) — Present Perfect: has worked."
+  },
+  {
+   "type": "single",
+   "topic": "Past Continuous",
+   "text": "Correct form of the verb\nAliya ___ a bath when the doorbell rang.",
+   "options": [
+    "was having",
+    "is having",
+    "has had",
+    "has"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Длительное действие в прошлом, которое было прервано другим (rang), — Past Continuous: was having."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nThe workers painted the fence last week.",
+   "options": [
+    "The fence has been painted last week.",
+    "The fence is painted last week.",
+    "The fence was painted last week.",
+    "The fence was paint last week."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Past Simple Passive: was/were + V3 (painted). С last week Present Perfect не употребляется."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“I can repair your bike today,” Yerlan said to me.",
+   "options": [
+    "Yerlan said me that he could repair my bike that day.",
+    "Yerlan told me that I could repair his bike that day.",
+    "Yerlan told me that he could repair my bike that day.",
+    "Yerlan told to me that he could repair my bike that day."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Can → could, today → that day, I → he, your → my. После told дополнение без to (told me); said me — неверно."
+  },
+  {
+   "type": "single",
+   "topic": "Second Conditional",
+   "text": "Correct form of the verb\nIf our flat ___ bigger, we would get a dog.",
+   "options": [
+    "is",
+    "will be",
+    "were",
+    "would be"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Второй тип условных предложений (нереальное настоящее): If + Past Simple (were), would + V1."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI wish I ___ that third piece of cake. Now I feel sick.",
+   "options": [
+    "didn’t eat",
+    "hadn’t eaten",
+    "haven’t eaten",
+    "wouldn’t eat"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Сожаление о прошлом после wish выражается через Past Perfect: I wish I hadn’t eaten."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs (deduction)",
+   "text": "Correct modal verb\nArman’s lights are off and his car isn’t here. He ___ have gone out.",
+   "options": [
+    "can’t",
+    "must",
+    "couldn’t",
+    "mustn’t"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Уверенное предположение о прошлом — must have + V3. Can’t/couldn’t have противоречат фактам, а mustn’t have для предположений не используется."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct variant of construction\nWhen we lived in Shymkent, we ___ go swimming in the river every summer.",
+   "options": [
+    "used to",
+    "were used to",
+    "are used to",
+    "use to"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Прошлая привычка, которой больше нет, — used to + V1. Be used to требует -ing и означает «привыкнуть»."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nAruzhan is thinking of ___ a new phone.",
+   "options": [
+    "to buy",
+    "buy",
+    "buying",
+    "bought"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "После предлога (think of) употребляется герундий: thinking of buying."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nLet’s go to the park, …?",
+   "options": [
+    "shall we",
+    "will we",
+    "don’t we",
+    "aren’t we"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "После предложения с Let’s разделительный вопрос всегда shall we?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nWe visited a village ___ name I can’t remember.",
+   "options": [
+    "which",
+    "whose",
+    "who",
+    "where"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Whose указывает на принадлежность: деревня, чьё название я не помню."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nI’ll lend you my bike ___ you bring it back by Friday.",
+   "options": [
+    "unless",
+    "although",
+    "because",
+    "as long as"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "As long as — «при условии, что». Unless (= if not), although (уступка) и because (причина) не подходят по смыслу."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe ___ between the twins is amazing: even their teacher can’t tell them apart.",
+   "options": [
+    "similar",
+    "similarity",
+    "similarly",
+    "dissimilar"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После артикля the и перед between нужно существительное: similar + -ity → similarity."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Adjective",
+   "options": [
+    "comfortable",
+    "comfort",
+    "comfortably",
+    "discomfort"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Суффикс -able образует прилагательное: comfortable. Comfort, discomfort — существительные, comfortably — наречие."
+  },
+  {
+   "type": "single",
+   "topic": "Collocations",
+   "text": "Correct word to fill the gap\nPlease ___ your homework before you go out.",
+   "options": [
+    "make",
+    "take",
+    "play",
+    "do"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Устойчивое сочетание — do homework."
+  },
+  {
+   "type": "single",
+   "topic": "Third Conditional",
+   "text": "Correct form of the verb\nIf you ___ the instructions, you wouldn’t have broken the printer.",
+   "options": [
+    "followed",
+    "would follow",
+    "had followed",
+    "have followed"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Третий тип условных предложений: If + Past Perfect, would have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, on the first day the campers were divided into …",
+   "options": [
+    "four teams of six",
+    "six teams of four",
+    "two teams of twelve",
+    "three teams of eight"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В тексте: «the campers were divided into four teams of six».",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the most exciting part of the week for Dana was …",
+   "options": [
+    "the lectures about gravity",
+    "watching Saturn",
+    "launching the rocket",
+    "the flight simulator"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В тексте сказано, что именно flight simulator Dana назвала самой захватывающей частью недели.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the students could see the stars well because …",
+   "options": [
+    "they built their own telescope",
+    "the camp was far from the city lights",
+    "the nights were very warm",
+    "their instructor was an engineer"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "«Because the camp was far from the city lights, the sky was very dark» — поэтому звёзды было хорошо видно.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Synonym of “former” (in the text)",
+   "options": [
+    "future",
+    "previous",
+    "famous",
+    "strict"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Former engineer — «бывший инженер»; синоним — previous («прежний»).",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The verb form in “… which many of them had only seen in books before” is …",
+   "options": [
+    "Past Simple",
+    "Past Perfect",
+    "Present Perfect",
+    "Past Continuous"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Had + V3 (had seen) — Past Perfect: действие произошло раньше другого прошедшего действия.",
+   "context": "t1"
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If I eat too much chocolate, I get a headache.",
+    "If I lived near the sea, I would swim every day."
+   ],
+   "options": [
+    "zero conditional",
+    "second conditional",
+    "first conditional",
+    "third conditional"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "A — то, что происходит всегда (If + Present Simple, Present Simple), — нулевой тип; B — нереальная ситуация в настоящем (If + Past Simple, would + V1) — второй тип."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Noun suffixes",
+   "items": [
+    "friend",
+    "possible"
+   ],
+   "options": [
+    "-ship",
+    "-ment",
+    "-ness",
+    "-ity"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "Friend + -ship → friendship; possible + -ity → possibility."
+  },
+  {
+   "type": "match",
+   "topic": "Passive voice",
+   "text": "Match the correct passive form",
+   "items": [
+    "Present Continuous Passive",
+    "Past Perfect Passive"
+   ],
+   "options": [
+    "The bridge had been repaired before the storm.",
+    "The bridge was repaired last year.",
+    "The bridge will be repaired next year.",
+    "The bridge is being repaired now."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Present Continuous Passive: am/is/are being + V3; Past Perfect Passive: had been + V3."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Turn off your phones,” the teacher said to us.",
+    "“When does the concert start?” she asked me."
+   ],
+   "options": [
+    "The teacher said us to turn off our phones.",
+    "She asked me when the concert started.",
+    "The teacher told us to turn off our phones.",
+    "She asked me when does the concert start."
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Приказ передаётся через told + to-инфинитив; в косвенном вопросе прямой порядок слов без does и сдвиг времени: started."
+  },
+  {
+   "type": "match",
+   "topic": "Modal verbs",
+   "text": "Match the modal verb to its meaning",
+   "items": [
+    "You can borrow my dictionary.",
+    "You should take a warm jacket; it’s cold outside."
+   ],
+   "options": [
+    "ability",
+    "advice",
+    "permission",
+    "obligation"
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Can здесь выражает разрешение (permission), should — совет (advice)."
+  },
+  {
+   "type": "multi",
+   "topic": "Passive voice",
+   "text": "Sentence(s) in Passive Voice",
+   "options": [
+    "She has opened the window.",
+    "They were watching a film.",
+    "The baker bakes fresh bread every morning.",
+    "The museum was opened in 1998.",
+    "The cake is being baked by my aunt.",
+    "Fresh bread is baked here every morning."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "Пассив — be + V3: is baked, was opened, is being baked. Остальные предложения в активном залоге."
+  },
+  {
+   "type": "multi",
+   "topic": "Степени сравнения",
+   "text": "Correct form(s) of adjectives",
+   "options": [
+    "He is the more famous singer in our country.",
+    "Kazakhstan is larger than Uzbekistan.",
+    "Yesterday was the most hot day of the year.",
+    "This is the less expensive phone in the shop.",
+    "This puzzle is far more difficult than that one.",
+    "My grandmother is older than my grandfather."
+   ],
+   "answer": [
+    1,
+    4,
+    5
+   ],
+   "explanation": "Верно: larger than, older than, far more difficult than. В превосходной степени нужно the least expensive, the hottest, the most famous."
+  },
+  {
+   "type": "multi",
+   "topic": "Question tags",
+   "text": "Correct question tag(s)",
+   "options": [
+    "Don’t forget your passport, will you?",
+    "You were at home, weren’t you?",
+    "He has a car, isn’t he?",
+    "There are some apples, aren’t they?",
+    "Sanzhar plays the dombra, doesn’t he?",
+    "She won’t be late, won’t she?"
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "explanation": "Хвостик повторяет вспомогательный глагол с противоположным знаком: doesn’t he, weren’t you; после отрицательного повелительного — will you. Правильно: will she, aren’t there, doesn’t he."
+  },
+  {
+   "type": "multi",
+   "topic": "Modal verbs (deduction)",
+   "text": "Correct Modal structure(s)\nAidana isn’t answering her phone. She … her phone at home.",
+   "options": [
+    "may have left",
+    "might have left",
+    "must left",
+    "should had left",
+    "must have left",
+    "can have left"
+   ],
+   "answer": [
+    0,
+    1,
+    4
+   ],
+   "explanation": "Предположение о прошлом — must/may/might + have + V3. Формы must left, should had left неграмматичны, can have в утвердительных предположениях не используется."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a table",
+   "text": "True statement(s) according to the table",
+   "options": [
+    "Train No. 081 takes less time than train No. 044.",
+    "The most expensive ticket costs over 10,000 tenge more than the cheapest one.",
+    "Only one train leaves Astana in the morning.",
+    "The most expensive train is also the fastest one.",
+    "Train No. 077 is the cheapest train.",
+    "All the trains arrive in Almaty the next day."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "Самый дорогой поезд No. 012 (18,500) идёт быстрее всех (12 ч 30 мин); самый дешёвый — No. 077; утром отправляется только No. 081. No. 081 прибывает в тот же день и идёт дольше No. 044; разница в цене 8,700 тенге.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 192\" width=\"480\"><text x=\"240.0\" y=\"20.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Trains from Astana to Almaty</text><rect x=\"10\" y=\"34\" width=\"460\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"10\" y1=\"34\" x2=\"470\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"60\" x2=\"470\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"470\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"470\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"470\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"470\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"10\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"82\" y1=\"34\" x2=\"82\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"158\" y1=\"34\" x2=\"158\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"254\" y1=\"34\" x2=\"254\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"364\" y1=\"34\" x2=\"364\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"470\" y1=\"34\" x2=\"470\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"46.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Train</text><text x=\"120.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Departs</text><text x=\"206.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Arrives</text><text x=\"309.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Journey time</text><text x=\"417.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Price (tenge)</text><text x=\"46.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">No. 012</text><text x=\"120.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">18:40</text><text x=\"206.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">07:10 (+1)</text><text x=\"309.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">12 h 30 min</text><text x=\"417.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">18,500</text><text x=\"46.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">No. 044</text><text x=\"120.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">21:15</text><text x=\"206.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">10:55 (+1)</text><text x=\"309.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">13 h 40 min</text><text x=\"417.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">14,200</text><text x=\"46.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">No. 077</text><text x=\"120.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">16:05</text><text x=\"206.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">08:35 (+1)</text><text x=\"309.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">16 h 30 min</text><text x=\"417.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">9,800</text><text x=\"46.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">No. 081</text><text x=\"120.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">07:30</text><text x=\"206.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">23:20</text><text x=\"309.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15 h 50 min</text><text x=\"417.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">11,300</text><text x=\"10.0\" y=\"184.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">(+1) = arrives the next day</text></svg>"
+  }
+ ]
+}

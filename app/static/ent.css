@@ -30,3 +30,5 @@
 .ent-cta-actions{display:flex;flex-wrap:wrap;gap:14px}
 @media(max-width:700px){.ent-board{box-shadow:6px 6px 0 var(--apricot);padding:22px}.ent-board-mark b{font-size:60px}.ent-cta-actions .button{width:100%}}
 .ent-teacher-prices{margin:18px 0;padding:14px 16px;border-radius:10px;background:var(--wash)}
+.ent-photo-placeholder{display:grid;place-items:center;background:#173e79;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:24px 24px}
+.ent-photo-placeholder span{font-family:'Caveat','Segoe Print','Comic Sans MS',cursive;font-size:160px;line-height:1;color:var(--apricot);transform:rotate(-5deg)}

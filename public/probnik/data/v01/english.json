@@ -1,0 +1,662 @@
+{
+ "subject": "english",
+ "variant": 1,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "A Weekend at the Shelter",
+   "text": "Madina had always loved animals, but her family lived in a small flat in Pavlodar, so she could not have a pet of her own. Last autumn her biology teacher mentioned that the local animal shelter was looking for volunteers. Madina, who was fifteen at the time, decided to try.\n\nOn her first Saturday she was a little nervous. The shelter was noisy, and dozens of dogs barked as soon as she walked in. The manager, a calm woman called Svetlana, gave her a pair of gloves and showed her how to clean the cages and fill the water bowls. “The work is not exciting,” she said, “but the animals depend on us.”\n\nAt first Madina only cleaned and fed the animals. Soon, however, she was allowed to take the dogs for walks in the park next to the shelter. Her favourite was an old grey dog named Bars. He had been found on the street in winter, and he was afraid of people. For weeks he hid in the corner of his cage whenever someone came near. Madina sat beside the cage every Saturday and spoke to him quietly. One day Bars came up to her and took a piece of bread from her hand.\n\nIn spring a young couple visited the shelter. They wanted to adopt a calm, friendly dog, and Svetlana suggested Bars. Madina was happy for him, but she also felt sad when he left.\n\nNow Madina volunteers every weekend and helps the new volunteers. She says that the shelter has taught her patience and responsibility. She hopes to become a vet one day."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “brave”",
+   "options": [
+    "careless",
+    "polite",
+    "honest",
+    "courageous"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Brave и courageous значат «смелый»; careless — небрежный, polite — вежливый, honest — честный."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “generous”",
+   "options": [
+    "kind",
+    "mean",
+    "honest",
+    "clever"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Generous — щедрый, противоположное по смыслу — mean (жадный, скупой)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nPlease turn ___ the lights when you leave the classroom.",
+   "options": [
+    "in",
+    "at",
+    "off",
+    "over"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Turn off — выключать; уходя из класса, свет выключают."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nAigerim plays … piano, and her brother plays … football.",
+   "options": [
+    "the, -",
+    "a, the",
+    "-, the",
+    "the, the"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "С музыкальными инструментами употребляется the (play the piano), с видами спорта артикль не нужен (play football)."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги времени",
+   "text": "Correct prepositions\nMy grandparents were born … 1958 and got married … 12 May 1980.",
+   "options": [
+    "in, on",
+    "on, in",
+    "at, on",
+    "in, at"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "С годами — in (in 1958), с датами — on (on 12 May)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nThere isn’t ___ milk left in the fridge. Can you buy some?",
+   "options": [
+    "much",
+    "many",
+    "few",
+    "a few"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Milk — неисчисляемое существительное, в отрицании с ним используется much; many, few, a few — с исчисляемыми."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Countable noun",
+   "options": [
+    "information",
+    "furniture",
+    "chair",
+    "luggage"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Chair исчисляемое (two chairs); information, furniture, luggage — неисчисляемые."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nThis exercise is ___ than the one we did yesterday.",
+   "options": [
+    "difficulter",
+    "most difficult",
+    "more difficult",
+    "the more difficult"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Многосложные прилагательные образуют сравнительную степень с more: more difficult than."
+  },
+  {
+   "type": "single",
+   "topic": "Too / enough",
+   "text": "Correct option\nDaniyar is not ___ to drive a car. He is only fifteen.",
+   "options": [
+    "enough old",
+    "older enough",
+    "very old",
+    "old enough"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Enough ставится после прилагательного: old enough to do something."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect Continuous",
+   "text": "Correct form of the verb\nWe ___ for the bus for forty minutes, and it still hasn’t come.",
+   "options": [
+    "are waiting",
+    "have been waiting",
+    "were waiting",
+    "will wait"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Действие началось в прошлом и продолжается сейчас (for forty minutes, still) — Present Perfect Continuous."
+  },
+  {
+   "type": "single",
+   "topic": "Past Perfect",
+   "text": "Correct form of the verb\nWhen we arrived at the cinema, the film ___ already.",
+   "options": [
+    "has started",
+    "starts",
+    "will start",
+    "had started"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Действие завершилось раньше другого прошедшего действия (arrived) — Past Perfect: had started."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nThey are building a new sports centre in our town.",
+   "options": [
+    "A new sports centre was being built in our town.",
+    "A new sports centre is built in our town.",
+    "A new sports centre has been built in our town.",
+    "A new sports centre is being built in our town."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Present Continuous в пассиве: am/is/are + being + V3 — is being built."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“I will call you tomorrow,” Arman said to me.",
+   "options": [
+    "Arman told me that he would call me the next day.",
+    "Arman said me that he would call me the next day.",
+    "Arman told to me that he would call me the next day.",
+    "Arman told me that I would call him the next day."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Will меняется на would, tomorrow — на the next day; после told дополнение без to, после said — без me."
+  },
+  {
+   "type": "single",
+   "topic": "Second Conditional",
+   "text": "Correct form of the verb\nIf I ___ a lot of money, I would travel around the world.",
+   "options": [
+    "have",
+    "would have",
+    "will have",
+    "had"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Second Conditional: If + Past Simple, would + V1 — If I had."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI missed the concert last night. I wish I ___ to it.",
+   "options": [
+    "had gone",
+    "went",
+    "would go",
+    "have gone"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сожаление о прошлом после wish выражается Past Perfect: I wish I had gone."
+  },
+  {
+   "type": "single",
+   "topic": "Модальные глаголы",
+   "text": "Correct modal verb\nThe streets are wet. It ___ have rained during the night.",
+   "options": [
+    "must",
+    "can’t",
+    "shouldn’t",
+    "needn’t"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Must have + V3 — уверенное предположение о прошлом: улицы мокрые, значит, дождь точно был."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of “used to”\nWhen I was a child, I ___ be afraid of dogs, but now I love them.",
+   "options": [
+    "use to",
+    "used to",
+    "am used to",
+    "was used to"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Used to + V1 — прошлая привычка или состояние, которого сейчас нет."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nMy brother enjoys ___ computer games in the evening.",
+   "options": [
+    "to play",
+    "play",
+    "playing",
+    "played"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "После глагола enjoy употребляется герундий: enjoy playing."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nYour sister can speak French, …?",
+   "options": [
+    "doesn’t she",
+    "isn’t she",
+    "can’t she",
+    "can she"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Утвердительное предложение с can — отрицательный хвостик с тем же модальным глаголом: can’t she?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThis is the girl ___ father works at the airport.",
+   "options": [
+    "who",
+    "which",
+    "whom",
+    "whose"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Whose указывает на принадлежность: девочка, чей отец работает в аэропорту."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\n… it was raining heavily, the children played football outside.",
+   "options": [
+    "Because",
+    "Although",
+    "Unless",
+    "So"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Although (хотя) вводит уступку: несмотря на сильный дождь, дети играли."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe ___ of the new bridge took three years.",
+   "options": [
+    "construct",
+    "construction",
+    "constructive",
+    "constructed"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После артикля the нужно существительное: construct + -ion = construction."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Adverb",
+   "options": [
+    "quickly",
+    "friendly",
+    "lovely",
+    "quickness"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Quickly — наречие (-ly от прилагательного quick); friendly и lovely — прилагательные, quickness — существительное."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Similar meaning of the phrasal verb\n“look after”",
+   "options": [
+    "look for",
+    "take care of",
+    "find out",
+    "give up"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Look after = take care of (заботиться, присматривать)."
+  },
+  {
+   "type": "single",
+   "topic": "Reported questions",
+   "text": "Correct sentence in Reported Speech\n“Where do you live?” the teacher asked me.",
+   "options": [
+    "The teacher asked me where did I live.",
+    "The teacher asked me where do I live.",
+    "The teacher asked me where I lived.",
+    "The teacher asked me where I did live."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В косвенном вопросе прямой порядок слов без do/did и сдвиг времени: where I lived."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, Madina could not have a pet because …",
+   "options": [
+    "her parents were afraid of dogs",
+    "she was too young",
+    "her family lived in a small flat",
+    "she was too busy at school"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В тексте: her family lived in a small flat in Pavlodar, so she could not have a pet."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, at first Bars …",
+   "options": [
+    "barked at Madina",
+    "lived in the park",
+    "was adopted by Svetlana",
+    "was afraid of people"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В тексте сказано: he was afraid of people и прятался в углу клетки."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The word “quietly” is …",
+   "options": [
+    "an adverb",
+    "an adjective",
+    "a noun",
+    "a verb"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Quietly (spoke to him quietly) — наречие образа действия, образовано от quiet с помощью -ly."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "Synonym of “nervous”",
+   "options": [
+    "lazy",
+    "anxious",
+    "angry",
+    "proud"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Nervous и anxious — «встревоженный, взволнованный»."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The sentence functions\nMadina, who was fifteen at the time, decided to try.",
+   "options": [
+    "Defining relative clause",
+    "Non-defining relative clause",
+    "Mixed Conditional",
+    "Reported speech"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Придаточное who was fifteen at the time выделено запятыми и даёт дополнительную информацию — non-defining relative clause."
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If you heat ice, it melts.",
+    "If I had known about the party, I would have come."
+   ],
+   "options": [
+    "third conditional",
+    "first conditional",
+    "mixed conditional",
+    "zero conditional"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "A — общая истина (Present Simple в обеих частях) — zero conditional; B — If + Past Perfect, would have + V3 — third conditional."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Noun suffixes",
+   "items": [
+    "agree",
+    "kind"
+   ],
+   "options": [
+    "-ment",
+    "-ion",
+    "-ity",
+    "-ness"
+   ],
+   "answer": [
+    0,
+    3
+   ],
+   "explanation": "Agree + -ment = agreement; kind + -ness = kindness."
+  },
+  {
+   "type": "match",
+   "topic": "Passive voice",
+   "text": "Match the passive form",
+   "items": [
+    "Present Simple Passive",
+    "Past Perfect Passive"
+   ],
+   "options": [
+    "Letters are delivered every morning.",
+    "The letters will be delivered tomorrow.",
+    "The letter had been delivered before noon.",
+    "The letter was being delivered."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Present Simple Passive — am/is/are + V3 (are delivered); Past Perfect Passive — had been + V3."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Close the window, please.”",
+    "“Don’t be late!”"
+   ],
+   "options": [
+    "She told me not to be late.",
+    "She told me don’t be late.",
+    "She asked me if I closed the window.",
+    "She asked me to close the window."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Просьба передаётся asked + to-инфинитив, отрицательный приказ — told + not to + V1."
+  },
+  {
+   "type": "match",
+   "topic": "Времена",
+   "text": "Match the sentence to the tense",
+   "items": [
+    "She has lived in Almaty since 2015.",
+    "At 8 o’clock yesterday I was reading a book."
+   ],
+   "options": [
+    "Past Continuous",
+    "Present Perfect Continuous",
+    "Present Perfect",
+    "Past Simple"
+   ],
+   "answer": [
+    2,
+    0
+   ],
+   "explanation": "Has lived — Present Perfect (have/has + V3); was reading — Past Continuous (was/were + V-ing)."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported speech",
+   "text": "Sentence(s) in Reported Speech",
+   "options": [
+    "“I am tired,” she said.",
+    "If I were you, I would apologise.",
+    "She said that she was tired.",
+    "Tom asked whether it would rain.",
+    "He asked me where I had bought my bag.",
+    "I wish I had more free time."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "Косвенная речь передаёт чужие слова без кавычек: said that…, asked where…, asked whether…"
+  },
+  {
+   "type": "multi",
+   "topic": "Степени сравнения",
+   "text": "Correct form(s) of adjectives",
+   "options": [
+    "This is the most interesting book I have ever read.",
+    "Our house is as big than theirs.",
+    "This is the baddest film of the year.",
+    "Today is more colder than yesterday.",
+    "My bag is heavier than yours.",
+    "She is the better student in our class."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "Верно: the most interesting и heavier than. Ошибки: more colder, the better вместо the best, as … than, baddest вместо the worst."
+  },
+  {
+   "type": "multi",
+   "topic": "Модальные глаголы",
+   "text": "Correct Modal structure(s)",
+   "options": [
+    "You needn’t worrying about the test.",
+    "We mustn’t to wear a uniform on Fridays.",
+    "He must to be at home now.",
+    "She can’t have seen us – she was in Astana that day.",
+    "They might have forgotten about the meeting.",
+    "You should have told me about the problem earlier."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "После модальных глаголов must, needn’t инфинитив без to; модальный глагол + have + V3 выражает упрёк или предположение о прошлом."
+  },
+  {
+   "type": "multi",
+   "topic": "Conditionals",
+   "text": "Sentence(s) with Second Conditional",
+   "options": [
+    "If I were taller, I would play basketball.",
+    "What would you do if you found a wallet in the street?",
+    "If she had studied, she would have passed.",
+    "Unless you hurry, you will miss the bus.",
+    "If it rains, we will stay at home.",
+    "If you mix red and white, you get pink."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Second Conditional: If + Past Simple, would + V1 — нереальное настоящее или маловероятное будущее."
+  },
+  {
+   "type": "multi",
+   "topic": "Чтение таблицы",
+   "text": "True statement(s) according to the table",
+   "options": [
+    "The art club meets on Thursday.",
+    "The football club is cheaper than the chess club.",
+    "The chess lesson is longer than the robotics lesson.",
+    "Dance lessons last an hour and a half.",
+    "The football club has more places than any other club.",
+    "Robotics is the most expensive club."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "Робототехника дороже всех (12 000 ₸), у футбола больше всего мест (22), танцы идут 15:30–17:00, то есть полтора часа.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 230\" width=\"460\"><text x=\"230.0\" y=\"24.0\" font-family=\"sans-serif\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">After-School Clubs (price per month)</text><rect x=\"10\" y=\"40\" width=\"440\" height=\"30\" fill=\"currentColor\" fill-opacity=\"0.15\"/><rect x=\"10\" y=\"40\" width=\"440\" height=\"180\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"70\" x2=\"450\" y2=\"70\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"10\" y1=\"100\" x2=\"450\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"130\" x2=\"450\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"160\" x2=\"450\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"10\" y1=\"190\" x2=\"450\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"92\" y1=\"40\" x2=\"92\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"192\" y1=\"40\" x2=\"192\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"298\" y1=\"40\" x2=\"298\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"386\" y1=\"40\" x2=\"386\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"0.8\"/><text x=\"51.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Club</text><text x=\"142.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Day</text><text x=\"245.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Time</text><text x=\"342.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Price</text><text x=\"418.0\" y=\"60.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Places</text><text x=\"51.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Chess</text><text x=\"142.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Monday</text><text x=\"245.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">15:00–16:00</text><text x=\"342.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">6,000 ₸</text><text x=\"418.0\" y=\"90.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">12</text><text x=\"51.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Robotics</text><text x=\"142.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Tuesday</text><text x=\"245.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">16:00–17:30</text><text x=\"342.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">12,000 ₸</text><text x=\"418.0\" y=\"120.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">10</text><text x=\"51.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Dance</text><text x=\"142.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Wednesday</text><text x=\"245.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">15:30–17:00</text><text x=\"342.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">9,000 ₸</text><text x=\"418.0\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">20</text><text x=\"51.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Football</text><text x=\"142.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Thursday</text><text x=\"245.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">16:00–17:30</text><text x=\"342.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">7,000 ₸</text><text x=\"418.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">22</text><text x=\"51.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Art</text><text x=\"142.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Friday</text><text x=\"245.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">14:30–16:00</text><text x=\"342.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">8,000 ₸</text><text x=\"418.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">15</text></svg>"
+  }
+ ]
+}

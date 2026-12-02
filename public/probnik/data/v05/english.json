@@ -1,0 +1,662 @@
+{
+ "subject": "english",
+ "variant": 5,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Board Games Are Back",
+   "text": "Long before computers and smartphones, people found ways to have fun together around a table. Archaeologists have discovered game boards and playing pieces in many ancient places, which shows that board games are among the oldest forms of entertainment in the world. Some early games were simple races in which players moved pieces along a track, while others were battles of strategy.\n\nOver the centuries, games travelled along trade routes from one country to another. As they travelled, their rules often changed. Chess is a good example: it is believed to have come from a much older game, and its pieces and rules slowly developed into the version that is played today.\n\nIn the twentieth century, board games became a typical family activity. Many homes had a box of games that came out on rainy evenings and during the holidays. Later, however, television and video games became more popular, and many people thought that board games would disappear.\n\nSurprisingly, the opposite has happened. In recent years, board games have become fashionable again, especially among young adults. Game cafés, where visitors can choose from hundreds of games, have opened in many cities. New games appear every year, and some of them are created by small teams who collect money from fans online.\n\nWhy are people returning to cardboard and dice? One reason is that many of us spend too much time looking at screens and want to meet friends face to face. Board games also make us think, plan and solve problems, and they teach us how to win and lose politely. Perhaps most importantly, they bring people of different ages together: a grandmother and her grandson can play the same game and enjoy it equally."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “intelligent”",
+   "options": [
+    "stupid",
+    "lazy",
+    "rude",
+    "clever"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Intelligent и clever значат «умный»; stupid — антоним."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “increase”",
+   "options": [
+    "grow",
+    "decrease",
+    "rise",
+    "improve"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Increase — увеличиваться, противоположное — decrease (уменьшаться); grow и rise — синонимы."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nThe fire alarm went ___ and everyone left the building.",
+   "options": [
+    "out",
+    "up",
+    "away",
+    "off"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Go off — сработать, зазвенеть (о сигнализации, будильнике)."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nMy uncle works as … engineer at … factory in Karaganda.",
+   "options": [
+    "an, a",
+    "a, an",
+    "the, an",
+    "-, an"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Перед гласным звуком — an (an engineer), перед согласным — a (a factory); профессия требует неопределённого артикля."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct prepositions\nWe arrived … Astana late at night and went straight … the hotel.",
+   "options": [
+    "to, in",
+    "at, in",
+    "in, to",
+    "in, at"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Arrive in — с городами и странами; go to — направление движения."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nVery ___ people came to the meeting, so it was cancelled.",
+   "options": [
+    "few",
+    "a few",
+    "much",
+    "a lot"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "People — исчисляемое во множественном числе; very few — очень мало (поэтому встречу отменили)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct word to fill the gap\nI need ___ eggs to make a cake.",
+   "options": [
+    "a",
+    "much",
+    "some",
+    "an"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Eggs — исчисляемое во множественном числе: some eggs; a/an — только с единственным числом, much — с неисчисляемыми."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nThis is the ___ film I have ever seen. I want to watch it again!",
+   "options": [
+    "best",
+    "better",
+    "good",
+    "most good"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Превосходная степень от good — the best."
+  },
+  {
+   "type": "single",
+   "topic": "Too / enough",
+   "text": "Correct word to fill the gap\nThese shoes are ___ small for me. I need a bigger size.",
+   "options": [
+    "too",
+    "enough",
+    "very much",
+    "so much"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Too + прилагательное — «слишком»: too small."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect",
+   "text": "Correct form of the verb\nMy parents ___ each other since they were students.",
+   "options": [
+    "know",
+    "knew",
+    "have known",
+    "are knowing"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Since + момент в прошлом, состояние длится до сих пор — Present Perfect; know не употребляется в Continuous."
+  },
+  {
+   "type": "single",
+   "topic": "Past Simple",
+   "text": "Correct form of the verb\nWhen … you … to Turkestan? – Last spring.",
+   "options": [
+    "did, go",
+    "have, gone",
+    "do, go",
+    "had, gone"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Вопрос When и ответ Last spring указывают на законченный момент в прошлом — Past Simple: When did you go?"
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nSomeone stole my bike yesterday.",
+   "options": [
+    "My bike was stolen yesterday.",
+    "My bike has been stolen yesterday.",
+    "My bike is stolen yesterday.",
+    "My bike was stealing yesterday."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Past Simple Passive — was/were + V3; с yesterday Present Perfect не употребляется."
+  },
+  {
+   "type": "single",
+   "topic": "Reported questions",
+   "text": "Correct sentence in Reported Speech\n“Can you swim?” the coach asked me.",
+   "options": [
+    "The coach asked me if can I swim.",
+    "The coach asked me can I swim.",
+    "The coach asked me if I could swim.",
+    "The coach asked me that I could swim."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Общий вопрос передаётся через if с прямым порядком слов; can → could."
+  },
+  {
+   "type": "single",
+   "topic": "Mixed Conditional",
+   "text": "Correct form of the verb\nIf I had gone to bed earlier last night, I ___ so tired now.",
+   "options": [
+    "wouldn’t have been",
+    "won’t be",
+    "am not",
+    "wouldn’t be"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Условие в прошлом (had gone), результат в настоящем (now) — смешанный тип: would + V1."
+  },
+  {
+   "type": "single",
+   "topic": "If only",
+   "text": "Correct form of the verb\nIf only I ___ my phone at home! Now I can’t call anybody.",
+   "options": [
+    "didn’t leave",
+    "haven’t left",
+    "wouldn’t leave",
+    "hadn’t left"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Сожаление о прошлом действии: If only + Past Perfect — hadn’t left."
+  },
+  {
+   "type": "single",
+   "topic": "Модальные глаголы",
+   "text": "Correct modal verb\nYou ___ take an umbrella. It isn’t going to rain.",
+   "options": [
+    "mustn’t",
+    "needn’t",
+    "must",
+    "can’t"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Needn’t — нет необходимости: дождя не будет, зонт брать не нужно."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of “used to”\nMy grandfather ___ like tea, but now he drinks it every day.",
+   "options": [
+    "didn’t used to",
+    "wasn’t used to",
+    "didn’t use to",
+    "doesn’t use to"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Отрицание прошлой привычки: didn’t use to + V1."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nWould you mind ___ the door?",
+   "options": [
+    "to open",
+    "open",
+    "opened",
+    "opening"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После mind употребляется герундий: Would you mind opening …?"
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nAidos has never been to London, …?",
+   "options": [
+    "hasn’t he",
+    "has he",
+    "is he",
+    "did he"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Never делает предложение отрицательным, поэтому хвостик положительный: has he?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nDo you remember the day ___ we first met?",
+   "options": [
+    "which",
+    "when",
+    "who",
+    "whose"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "When вводит придаточное времени после слов day, year, time: the day when we first met."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\n… he was tired, he finished the race.",
+   "options": [
+    "Despite",
+    "Because of",
+    "Although",
+    "In spite"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Перед придаточным с подлежащим и сказуемым — although; despite и because of требуют существительного."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe children were ___ because the museum tour was too long.",
+   "options": [
+    "boring",
+    "boredom",
+    "bore",
+    "bored"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Прилагательное на -ed описывает чувства человека: дети скучали — were bored."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Compound noun",
+   "options": [
+    "quickly",
+    "bookshop",
+    "beautiful",
+    "unhappy"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Bookshop состоит из двух существительных (book + shop) — сложное существительное."
+  },
+  {
+   "type": "single",
+   "topic": "Устойчивые выражения",
+   "text": "Correct word to fill the gap\nPlease don’t ___ so much noise. The baby is sleeping.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "have"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Устойчивое сочетание — make a noise / make noise (шуметь)."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nI’ll never forget ___ the Kazakh steppe for the first time when I was six.",
+   "options": [
+    "to see",
+    "see",
+    "seeing",
+    "saw"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Forget + V-ing — помнить (не забыть) событие из прошлого; forget + to-инфинитив — забыть сделать."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, the discoveries of archaeologists show that …",
+   "options": [
+    "chess was invented in the twentieth century",
+    "board games are among the oldest forms of entertainment",
+    "early games had no rules",
+    "people played only strategy games"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В тексте: which shows that board games are among the oldest forms of entertainment in the world."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "According to the text, one reason why board games are popular again is that people …",
+   "options": [
+    "think they are cheaper than video games",
+    "want to meet friends face to face",
+    "no longer watch television",
+    "have to play them at school"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В тексте: many of us spend too much time looking at screens and want to meet friends face to face."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The sentence functions\nChess is believed to have come from a much older game.",
+   "options": [
+    "Passive voice",
+    "Reported question",
+    "Second Conditional",
+    "Defining relative clause"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Is believed to have come — безличная пассивная конструкция (it is believed that …)."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "The word “surprisingly” is …",
+   "options": [
+    "an adjective",
+    "an adverb",
+    "a verb",
+    "a noun"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Surprisingly — наречие: surprising + -ly."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Reading",
+   "text": "Similar meaning of the word “fashionable” in the text",
+   "options": [
+    "ancient",
+    "expensive",
+    "boring",
+    "popular"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Board games have become fashionable again — снова стали модными, то есть популярными."
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If it snows tomorrow, we will make a snowman.",
+    "If she hadn’t missed the train, she would be here now."
+   ],
+   "options": [
+    "third conditional",
+    "second conditional",
+    "mixed conditional",
+    "first conditional"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "A — If + Present Simple, will + V1 — first; B — условие в прошлом (hadn’t missed), результат сейчас (would be … now) — mixed."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Adjective suffixes",
+   "items": [
+    "fame",
+    "help"
+   ],
+   "options": [
+    "-ful",
+    "-ic",
+    "-al",
+    "-ous"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Fame + -ous = famous; help + -ful = helpful."
+  },
+  {
+   "type": "match",
+   "topic": "Времена",
+   "text": "Match the sentence to the tense",
+   "items": [
+    "I will have finished the project by Friday.",
+    "This time next week I will be lying on the beach."
+   ],
+   "options": [
+    "Present Continuous",
+    "Future Continuous",
+    "Future Perfect",
+    "Future Simple"
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Will have + V3 — Future Perfect; will be + V-ing — Future Continuous."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Let’s go to the cinema,” said Dana.",
+    "“I’m sorry I’m late,” said Arman."
+   ],
+   "options": [
+    "Dana suggested going to the cinema.",
+    "Dana suggested to go to the cinema.",
+    "Arman apologised for being late.",
+    "Arman apologised to be late."
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Suggest + V-ing (suggested going); apologise for + V-ing (apologised for being late)."
+  },
+  {
+   "type": "match",
+   "topic": "Части речи",
+   "text": "Match the word to the part of speech",
+   "items": [
+    "carefully",
+    "careless"
+   ],
+   "options": [
+    "adjective",
+    "noun",
+    "adverb",
+    "verb"
+   ],
+   "answer": [
+    2,
+    0
+   ],
+   "explanation": "Carefully — наречие (суффикс -ly), careless — прилагательное (суффикс -less)."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported speech",
+   "text": "Sentence(s) in Reported Speech",
+   "options": [
+    "Let’s meet at six.",
+    "If I had known, I would have told you.",
+    "“I’ll be back soon,” he promised.",
+    "She said she had been to Turkestan twice.",
+    "He promised that he would be back soon.",
+    "They asked us whether we needed any help."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "Косвенная речь передаёт чужие слова без кавычек со сдвигом времён: said she had been, promised that he would, asked whether we needed."
+  },
+  {
+   "type": "multi",
+   "topic": "Наречия",
+   "text": "Correct form(s) of adverbs",
+   "options": [
+    "She speaks English fluently.",
+    "He drives very careful.",
+    "She sings good.",
+    "We arrived lately because of the traffic.",
+    "They worked hard all day.",
+    "He runs fastly."
+   ],
+   "answer": [
+    0,
+    4
+   ],
+   "explanation": "Наречия обычно образуются с -ly (fluently), но hard, fast, late не меняются, а good → well; lately значит «в последнее время»."
+  },
+  {
+   "type": "multi",
+   "topic": "Модальные глаголы",
+   "text": "Correct Modal structure(s)\nThe ground is completely dry. It … last night.",
+   "options": [
+    "can’t have rained",
+    "must rain",
+    "needn’t have rained",
+    "must have rained",
+    "can’t rain",
+    "couldn’t have rained"
+   ],
+   "answer": [
+    0,
+    5
+   ],
+   "explanation": "Уверенность, что в прошлом чего-то не было, — can’t/couldn’t have + V3."
+  },
+  {
+   "type": "multi",
+   "topic": "Conditionals",
+   "text": "Sentence(s) with First Conditional",
+   "options": [
+    "If she calls, I’ll tell her the news.",
+    "If I were you, I would apologise.",
+    "If you had told me, I would have come.",
+    "If you study hard, you will pass the exam.",
+    "We’ll go to the beach unless it rains.",
+    "If you don’t water plants, they die."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "explanation": "First Conditional: If/unless + Present Simple, will + V1 — реальное условие в будущем."
+  },
+  {
+   "type": "multi",
+   "topic": "Чтение графика",
+   "text": "True statement(s) according to the graph",
+   "options": [
+    "The number of visitors rose every month.",
+    "The number of visitors fell between February and March.",
+    "There were 180 visitors in April.",
+    "The café had the most visitors in June.",
+    "January had more visitors than March.",
+    "In May the café had twice as many visitors as in January."
+   ],
+   "answer": [
+    1,
+    2,
+    3
+   ],
+   "explanation": "Максимум — в июне (260), с февраля на март посетителей стало меньше (150 → 140), в апреле — 180; в мае (210) не вдвое больше, чем в январе (120).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 320\" width=\"440\"><text x=\"220.0\" y=\"24.0\" font-family=\"sans-serif\" font-size=\"15\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Visitors to the Game Café</text><line x1=\"62\" y1=\"275.0\" x2=\"420\" y2=\"275.0\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">0</text><line x1=\"62\" y1=\"237.5\" x2=\"420\" y2=\"237.5\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"56.0\" y=\"242.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">50</text><line x1=\"62\" y1=\"200.0\" x2=\"420\" y2=\"200.0\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"56.0\" y=\"205.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">100</text><line x1=\"62\" y1=\"162.5\" x2=\"420\" y2=\"162.5\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"56.0\" y=\"167.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">150</text><line x1=\"62\" y1=\"125.0\" x2=\"420\" y2=\"125.0\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"56.0\" y=\"130.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">200</text><line x1=\"62\" y1=\"87.5\" x2=\"420\" y2=\"87.5\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"56.0\" y=\"92.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">250</text><line x1=\"62\" y1=\"50.0\" x2=\"420\" y2=\"50.0\" stroke=\"currentColor\" stroke-width=\"0.5\" stroke-dasharray=\"4 3\"/><text x=\"56.0\" y=\"55.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"end\">300</text><line x1=\"62\" y1=\"45\" x2=\"62\" y2=\"275\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"91.8\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Jan</text><text x=\"151.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Feb</text><text x=\"211.2\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Mar</text><text x=\"270.8\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Apr</text><text x=\"330.5\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">May</text><text x=\"390.2\" y=\"295.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\">Jun</text><polyline points=\"91.8,185.0 151.5,162.5 211.2,170.0 270.8,140.0 330.5,117.5 390.2,80.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"91.8\" cy=\"185.0\" r=\"4\" fill=\"currentColor\"/><text x=\"91.8\" y=\"175.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">120</text><circle cx=\"151.5\" cy=\"162.5\" r=\"4\" fill=\"currentColor\"/><text x=\"151.5\" y=\"152.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">150</text><circle cx=\"211.2\" cy=\"170.0\" r=\"4\" fill=\"currentColor\"/><text x=\"211.2\" y=\"160.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">140</text><circle cx=\"270.8\" cy=\"140.0\" r=\"4\" fill=\"currentColor\"/><text x=\"270.8\" y=\"130.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">180</text><circle cx=\"330.5\" cy=\"117.5\" r=\"4\" fill=\"currentColor\"/><text x=\"330.5\" y=\"107.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">210</text><circle cx=\"390.2\" cy=\"80.0\" r=\"4\" fill=\"currentColor\"/><text x=\"390.2\" y=\"70.0\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">260</text><text x=\"16\" y=\"162.5\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" text-anchor=\"middle\" transform=\"rotate(-90 16 162.5)\">Number of visitors</text></svg>"
+  }
+ ]
+}

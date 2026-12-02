@@ -1,0 +1,662 @@
+{
+ "subject": "english",
+ "variant": 10,
+ "contexts": [
+  {
+   "id": "t1",
+   "title": "Seven Days Without Phones",
+   "text": "Last spring, School No. 15 in Kostanay decided to try an unusual experiment: for one week, none of the 600 pupils was allowed to use a mobile phone during the school day. Every morning, the pupils left their phones in locked boxes at the entrance and collected them after the last lesson. Teachers agreed to follow the same rule.\n\nBefore the experiment, many pupils were worried. Some said they would be bored during the breaks, while others were afraid of missing important messages from their parents. To solve this problem, the school allowed parents to call the office if there was an emergency.\n\nThe first two days were difficult. “I kept reaching for my pocket,” said Aruzhan, a pupil in the tenth grade. “It felt as if something was missing.” But by Wednesday, things had started to change. Instead of looking at their screens, pupils played table tennis and chess, and the school library was busier than usual. Some classes organised short football matches in the yard.\n\nAt the end of the week, the school asked pupils and teachers to complete a survey. The results were surprising. About two thirds of the pupils said that they had talked more with their classmates, and many said that they felt less tired. Teachers reported that pupils were more attentive in lessons and that fewer of them were late after the breaks. Not everyone was happy, however: some older pupils complained that they could not use online dictionaries during lessons.\n\nAfter discussing the results, the school council made a decision. Phones will now stay in the boxes every Monday, and teachers will use the school’s computers when pupils need to search the internet. The headteacher hopes that other schools will follow its example."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Synonyms",
+   "text": "Synonym of “choose”",
+   "options": [
+    "refuse",
+    "borrow",
+    "lose",
+    "select"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Choose — «выбирать», синоним — select."
+  },
+  {
+   "type": "single",
+   "topic": "Antonyms",
+   "text": "Antonym of “permanent”",
+   "options": [
+    "constant",
+    "stable",
+    "temporary",
+    "eternal"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Permanent — «постоянный», антоним — temporary («временный»). Constant, stable, eternal близки по значению к permanent."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nPlease fill ___ this form and give it to the receptionist.",
+   "options": [
+    "on",
+    "in",
+    "up",
+    "over"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Fill in a form — «заполнить анкету/бланк»."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\n… rich should help … poor.",
+   "options": [
+    "-, -",
+    "A, a",
+    "The, the",
+    "The, a"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Прилагательные, обозначающие группу людей, употребляются с the: the rich, the poor."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct preposition to fill the gap\nMy aunt is married ___ a doctor from Semey.",
+   "options": [
+    "with",
+    "on",
+    "to",
+    "for"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Устойчивое сочетание: be married to somebody."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\n… of my parents speak English; they learned it at university.",
+   "options": [
+    "Either",
+    "Neither",
+    "Both",
+    "Each"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Both of + множественное число, глагол speak без -s; оба родителя знают английский. Each и either требуют глагола в единственном числе (speaks), neither противоречит второй части."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Correct word to fill the gap\nThe news ___ very good today.",
+   "options": [
+    "are",
+    "were",
+    "have",
+    "is"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "News — неисчисляемое существительное, глагол после него в единственном числе: the news is."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nThe Caspian Sea is ___ lake in the world.",
+   "options": [
+    "the largest",
+    "the larger",
+    "largest",
+    "the most large"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Превосходная степень односложного прилагательного: the + -est (large → the largest)."
+  },
+  {
+   "type": "single",
+   "topic": "So / such",
+   "text": "Correct word to fill the gap\nThe exam was ___ difficult that nobody finished it on time.",
+   "options": [
+    "such",
+    "so",
+    "too",
+    "enough"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Перед прилагательным без существительного в конструкции …that употребляется so: so difficult that."
+  },
+  {
+   "type": "single",
+   "topic": "Past Simple Passive",
+   "text": "Correct form of the verb\nAbai Kunanbayev ___ in 1845.",
+   "options": [
+    "is born",
+    "was born",
+    "has been born",
+    "born"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Родиться в прошлом — was/were born (Past Simple Passive)."
+  },
+  {
+   "type": "single",
+   "topic": "Speaking norms",
+   "text": "Correct response\n— Would you like some more tea?\n— …",
+   "options": [
+    "No, I wouldn’t like.",
+    "No, thank you. I’ve had enough.",
+    "Yes, I like.",
+    "No, I don’t."
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "На вежливое предложение Would you like…? отвечают Yes, please / No, thank you. Краткие ответы должны повторять вспомогательный глагол вопроса (would), поэтому остальные варианты неверны."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect Passive",
+   "text": "Correct form of the verb\nThree new parks ___ in our city since 2020.",
+   "options": [
+    "were built",
+    "have built",
+    "have been built",
+    "are built"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Since 2020 требует Present Perfect, а парки строят (кто-то) — пассив: have been + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“We are leaving tomorrow,” they said.",
+   "options": [
+    "They said that they were leaving yesterday.",
+    "They told that they were leaving the next day.",
+    "They said that we were leaving the next day.",
+    "They said that they were leaving the next day."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Present Continuous → Past Continuous, tomorrow → the next day, we → they; после told обязательно дополнение (told me)."
+  },
+  {
+   "type": "single",
+   "topic": "Second Conditional",
+   "text": "Correct form of the verb\nIf I ___ a famous singer, I would ask for a photo.",
+   "options": [
+    "meet",
+    "met",
+    "will meet",
+    "would meet"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Второй тип условных: would + V1 в главной части, Past Simple после if."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "The right variant\nI wish it ___ warmer today; I’m freezing!",
+   "options": [
+    "is",
+    "will be",
+    "has been",
+    "were"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Сожаление о настоящем после wish — Past Simple (с be обычно were): I wish it were warmer."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs",
+   "text": "Correct modal structure\nYou ___ bought milk. We already had two bottles in the fridge.",
+   "options": [
+    "needn’t have",
+    "mustn’t have",
+    "don’t need",
+    "shouldn’t"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Needn’t have + V3 — действие совершили, но в нём не было необходимости."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct variant\nAt first I ___ wearing glasses, but now I don’t even notice them.",
+   "options": [
+    "wasn’t used to",
+    "didn’t use to",
+    "used not to",
+    "am not used to"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Be used to + -ing — «привык к чему-то»; at first указывает на прошлое: I wasn’t used to wearing."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Suitable form of the verb\nDon’t forget ___ your grandmother on her birthday.",
+   "options": [
+    "to call",
+    "calling",
+    "call",
+    "called"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Forget to do — «забыть сделать» (то, что нужно сделать); forget doing — «забыть, что уже сделал»."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nEverybody enjoyed the concert, …?",
+   "options": [
+    "did they",
+    "didn’t he",
+    "wasn’t it",
+    "didn’t they"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После everybody в хвостике употребляется they; Past Simple в утверждении → didn’t."
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThe woman ___ I spoke to was very helpful.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "where"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "О человеке в определительном придаточном — who."
+  },
+  {
+   "type": "single",
+   "topic": "Linking words",
+   "text": "Correct linking word\n… the bad weather, the plane landed safely.",
+   "options": [
+    "Despite",
+    "Although",
+    "Because",
+    "Unless"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Перед существительным (the bad weather) употребляется предлог despite; although, because, unless вводят придаточное с подлежащим и сказуемым."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "The correct form of the noun\nThe ___ of the city has grown to over two million people.",
+   "options": [
+    "populate",
+    "popular",
+    "populated",
+    "population"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После the и перед of нужно существительное: population — «население»."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “strengthen” is …",
+   "options": [
+    "noun",
+    "adjective",
+    "verb",
+    "adverb"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Суффикс -en образует глаголы от прилагательных и существительных: strength → strengthen («укреплять»)."
+  },
+  {
+   "type": "single",
+   "topic": "Collocations",
+   "text": "Correct word to fill the gap\nI’m sorry, I didn’t mean to ___ you waiting.",
+   "options": [
+    "hold",
+    "stay",
+    "keep",
+    "make"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Устойчивое выражение — keep somebody waiting («заставлять ждать»)."
+  },
+  {
+   "type": "single",
+   "topic": "Future Simple",
+   "text": "Correct form of the verb\nI promise I ___ you with your homework tonight.",
+   "options": [
+    "will help",
+    "am helping",
+    "help",
+    "helped"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Обещание выражается с помощью will + V1 (Future Simple)."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, during the experiment pupils …",
+   "options": [
+    "gave their phones to their parents",
+    "left their phones in locked boxes",
+    "kept their phones switched off in their bags",
+    "were allowed to use phones during breaks"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "«Every morning, the pupils left their phones in locked boxes at the entrance».",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, some older pupils complained because …",
+   "options": [
+    "they were bored during the breaks",
+    "the library was closed",
+    "they had to play chess",
+    "they could not use online dictionaries"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В тексте: «some older pupils complained that they could not use online dictionaries during lessons».",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, after the experiment the school decided that …",
+   "options": [
+    "phones will be banned for ever",
+    "phones will stay in the boxes every Monday",
+    "pupils can use phones in lessons",
+    "the experiment will never be repeated"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "«Phones will now stay in the boxes every Monday».",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\nSome said they would be bored during the breaks.",
+   "options": [
+    "Passive voice",
+    "Reported speech",
+    "Third Conditional",
+    "Relative clause"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Слова учеников переданы косвенно (said + сдвиг will → would) — косвенная речь.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Synonym of “attentive” (in the text)",
+   "options": [
+    "careless",
+    "sleepy",
+    "focused",
+    "noisy"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Attentive — «внимательный», синоним — focused («сосредоточенный»).",
+   "context": "t1"
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If the shop is open, I’ll buy some juice.",
+    "If you had warned us, we would have taken warm clothes."
+   ],
+   "options": [
+    "second conditional",
+    "first conditional",
+    "zero conditional",
+    "third conditional"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "A — If + Present Simple, will + V1 — первый тип; B — If + Past Perfect, would have + V3 — третий тип."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Negative prefixes",
+   "items": [
+    "legal",
+    "patient"
+   ],
+   "options": [
+    "ir-",
+    "im-",
+    "dis-",
+    "il-"
+   ],
+   "answer": [
+    3,
+    1
+   ],
+   "explanation": "Перед l — il- (illegal), перед p — im- (impatient)."
+  },
+  {
+   "type": "match",
+   "topic": "Tenses",
+   "text": "Match the tense to the sentence",
+   "items": [
+    "Present Perfect Continuous",
+    "Future Continuous"
+   ],
+   "options": [
+    "At noon tomorrow we will be sitting in the exam hall.",
+    "We will sit the exam tomorrow.",
+    "He repaired the car yesterday.",
+    "He has been repairing the car since morning."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Present Perfect Continuous: have/has been + V-ing; Future Continuous: will be + V-ing."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Are you ready?”",
+    "“When will you come back?”"
+   ],
+   "options": [
+    "He asked me when I would come back.",
+    "He asked me was I ready.",
+    "He asked me when will I come back.",
+    "He asked me if I was ready."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "В косвенных вопросах прямой порядок слов; общий вопрос вводится if, время сдвигается (are → was, will → would)."
+  },
+  {
+   "type": "match",
+   "topic": "Части речи",
+   "text": "Match the word to the part of speech",
+   "items": [
+    "darken",
+    "darkness"
+   ],
+   "options": [
+    "adjective",
+    "adverb",
+    "noun",
+    "verb"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "Суффикс -en образует глагол (darken — «темнеть»), суффикс -ness — существительное (darkness — «темнота»)."
+  },
+  {
+   "type": "multi",
+   "topic": "Tenses",
+   "text": "Correct form(s) of the verb\nArman … football since he was six.",
+   "options": [
+    "is playing",
+    "played",
+    "plays",
+    "had played",
+    "has played",
+    "has been playing"
+   ],
+   "answer": [
+    4,
+    5
+   ],
+   "explanation": "Since he was six (с прошлого до сих пор) — Present Perfect или Present Perfect Continuous."
+  },
+  {
+   "type": "multi",
+   "topic": "Quantifiers",
+   "text": "Sentence(s) with correct quantifiers",
+   "options": [
+    "She has a few friends in Atyrau.",
+    "How much money do you need?",
+    "There is a lot of snow in the mountains.",
+    "There are a little eggs left.",
+    "I have many homework today.",
+    "We didn’t have many time."
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Much/a little — с неисчисляемыми (money, homework, time), many/a few — с исчисляемыми (eggs, friends); a lot of — с любыми."
+  },
+  {
+   "type": "multi",
+   "topic": "Passive voice",
+   "text": "Correct passive sentence(s)",
+   "options": [
+    "The car is repair now.",
+    "This bridge was designed by a young engineer.",
+    "The tickets can be bought online.",
+    "The house has built in 1990.",
+    "The window was broke by the ball.",
+    "This song is sung all over the country."
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "Пассив — be + V3: was designed, is sung, can be bought. Неверно: broke вместо broken, repair вместо is being repaired, has built вместо was built."
+  },
+  {
+   "type": "multi",
+   "topic": "Modal verbs",
+   "text": "Correct Modal structure(s)\nYou … have gone to bed earlier. Now you are too tired to work.",
+   "options": [
+    "must",
+    "should",
+    "ought to",
+    "needn’t",
+    "can",
+    "mustn’t"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Упрёк о прошлом — should have / ought to have + V3 («следовало бы»). Must have — уверенный вывод (противоречит усталости), can have так не употребляется, needn’t have — «не нужно было», mustn’t have в таком значении не используется."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a chart",
+   "text": "True statement(s) according to the bar chart",
+   "options": [
+    "In total, girls spend more hours on these activities than boys.",
+    "Boys and girls spend the same time on music.",
+    "The biggest difference between boys and girls is in video games.",
+    "Boys spend more time on video games than on any other activity.",
+    "Girls spend more time reading than boys.",
+    "Girls spend twice as much time on sport as boys."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "У мальчиков максимум — видеоигры (7 ч); девочки читают 5 ч против 2 ч у мальчиков; наибольшая разница — в видеоиграх (5 ч). Спорт: 4 ч у девочек против 6 ч у мальчиков; музыка 3 и 4 ч; в сумме у мальчиков 23 ч, у девочек 21 ч.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 330\" width=\"460\"><text x=\"230.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Free time of Grade 10 pupils (hours per week)</text><rect x=\"140.0\" y=\"34\" width=\"16\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"162.0\" y=\"47.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Boys</text><rect x=\"250.0\" y=\"34\" width=\"16\" height=\"16\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"272.0\" y=\"47.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"currentColor\">Girls</text><line x1=\"52\" y1=\"286.0\" x2=\"448\" y2=\"286.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"46.0\" y=\"291.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"52\" y1=\"230.5\" x2=\"448\" y2=\"230.5\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"46.0\" y=\"235.5\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2</text><line x1=\"52\" y1=\"175.0\" x2=\"448\" y2=\"175.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"46.0\" y=\"180.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">4</text><line x1=\"52\" y1=\"119.5\" x2=\"448\" y2=\"119.5\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"46.0\" y=\"124.5\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">6</text><line x1=\"52\" y1=\"64.0\" x2=\"448\" y2=\"64.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"46.0\" y=\"69.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">8</text><line x1=\"52\" y1=\"59\" x2=\"52\" y2=\"286\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"52\" y1=\"286\" x2=\"448\" y2=\"286\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"66.3\" y=\"119.5\" width=\"25.3\" height=\"166.5\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"78.9\" y=\"114.5\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">6</text><rect x=\"91.6\" y=\"175.0\" width=\"25.3\" height=\"111.0\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"104.3\" y=\"170.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">4</text><text x=\"91.6\" y=\"304.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Sport</text><rect x=\"145.5\" y=\"230.5\" width=\"25.3\" height=\"55.5\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"158.1\" y=\"225.5\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">2</text><rect x=\"170.8\" y=\"147.2\" width=\"25.3\" height=\"138.8\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"183.5\" y=\"142.2\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">5</text><text x=\"170.8\" y=\"304.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Reading</text><rect x=\"224.7\" y=\"91.8\" width=\"25.3\" height=\"194.2\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"237.3\" y=\"86.8\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">7</text><rect x=\"250.0\" y=\"230.5\" width=\"25.3\" height=\"55.5\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"262.7\" y=\"225.5\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">2</text><text x=\"250.0\" y=\"304.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Video</text><text x=\"250.0\" y=\"319.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">games</text><rect x=\"303.9\" y=\"147.2\" width=\"25.3\" height=\"138.8\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"316.5\" y=\"142.2\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">5</text><rect x=\"329.2\" y=\"119.5\" width=\"25.3\" height=\"166.5\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"341.9\" y=\"114.5\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">6</text><text x=\"329.2\" y=\"304.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Social</text><text x=\"329.2\" y=\"319.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">media</text><rect x=\"383.1\" y=\"202.8\" width=\"25.3\" height=\"83.2\" fill=\"currentColor\" fill-opacity=\"0.7\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"395.7\" y=\"197.8\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">3</text><rect x=\"408.4\" y=\"175.0\" width=\"25.3\" height=\"111.0\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.1\"/><text x=\"421.1\" y=\"170.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">4</text><text x=\"408.4\" y=\"304.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Music</text><text x=\"14\" y=\"175.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 14 175.0)\">Hours per week</text></svg>"
+  }
+ ]
+}

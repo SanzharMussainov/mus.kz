@@ -16,13 +16,19 @@ def price_label(value):
 
 
 COURSES = [
-    dict(title='Профильная математика', symbol='∑', lessons='12 уроков по 1 часу в месяц', price=20000,
+    dict(title='Профильная математика', symbol='∑', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('sanzhar',),
          text='Алгебра, функции, производная, геометрия и стереометрия. Разбираем задания всех типов ЕНТ, включая соответствие и несколько ответов.'),
-    dict(title='Физика', symbol='F', lessons='12 уроков по 1 часу в месяц', price=20000,
+    dict(title='Физика', symbol='F', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('sanzhar',),
          text='Механика, термодинамика, электричество, оптика и атомная физика. Учимся читать графики и схемы, как на экзамене.'),
-    dict(title='Пакет из двух профильных', symbol='2', lessons='24 урока по 1 часу в месяц', price=37000,
-         text='Математика и физика или математика и география. Выгоднее, чем два предмета по отдельности.', featured=True),
-    dict(title='Математическая грамотность', symbol='%', lessons='8 уроков по 1 часу в месяц', price=12000,
+    dict(title='Информатика', symbol='</>', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('aiym',),
+         text='Системы счисления, логика, алгоритмы и блок-схемы, Python, электронные таблицы и сети. Решаем задачи в формате ЕНТ.'),
+    dict(title='Английский язык', symbol='En', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('aiym',),
+         text='Грамматика, лексика и работа с текстом: времена, Passive, Reported speech, Conditionals. Задания с таблицами и диаграммами, как на экзамене.'),
+    dict(title='Пакет из двух профильных', symbol='2', lessons='24 урока по 1 часу в месяц', price=37000, tutors=('sanzhar', 'aiym'),
+         text='Математика и физика, математика и география, математика и информатика или география и английский. Выгоднее, чем два предмета по отдельности.', featured=True),
+    dict(title='История Казахстана', symbol='KZ', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('aiym',),
+         text='Обязательный предмет для всех: периоды, даты, личности и работа с историческим текстом. 20 заданий на ЕНТ.'),
+    dict(title='Математическая грамотность', symbol='%', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('sanzhar',),
          text='Проценты, диаграммы, таблицы и задачи из жизни. Обязательный предмет для всех профилей.'),
 ]
 
@@ -39,8 +45,13 @@ def courses():
                  review_label=price_label(c['price'] - REVIEW_DISCOUNT)) for c in COURSES]
 
 
+def teacher_courses(tutor):
+    return [c for c in courses() if tutor in c['tutors']]
+
+
 def landing_context():
     return dict(courses=courses(), steps=STEPS,
+                sanzhar_courses=teacher_courses('sanzhar'), aiym_courses=teacher_courses('aiym'),
                 telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
                 review_discount=price_label(REVIEW_DISCOUNT), subject='ent')
 

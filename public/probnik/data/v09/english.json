@@ -1,0 +1,663 @@
+{
+ "subject": "english",
+ "variant": 9,
+ "contexts": [
+  {
+   "id": "t1",
+   "title": "Rescue on the Mountain",
+   "text": "Last August, four friends from Almaty decided to spend a weekend hiking in the mountains south of the city. They were experienced walkers, and they had checked the weather forecast before leaving. The forecast promised two sunny days.\n\nOn the first day everything went well. The group reached a small lake high in the mountains and put up their tents there. However, during the night the weather changed suddenly. A strong wind began to blow, and by morning thick fog and snow had covered the path. One of the hikers, Askar, slipped on a wet rock and hurt his ankle badly. He could not walk.\n\nThe friends knew that it would be dangerous to carry him down in such weather. Fortunately, they had a fully charged phone and a small device that could send their exact location. They called the emergency number and explained the situation. The operator told them to stay where they were, keep warm and wait for help.\n\nThe rescue team set off immediately, but the fog made the journey slow. The rescuers could not use a helicopter, so they had to climb on foot. Meanwhile, the hikers put on all their warm clothes and shared their hot tea.\n\nAfter almost five hours, the rescuers reached the lake. They checked Askar’s ankle, put it in a special support and carried him down on a stretcher. The other three hikers walked behind them. Late in the evening, the whole group arrived safely at the bottom of the mountain, where an ambulance was waiting.\n\nLater, Askar said that the most important lesson was to be prepared. “Mountains can change in minutes,” he explained. “If we hadn’t taken a charged phone, we might still be up there.”"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Synonyms",
+   "text": "Synonym of “odd”",
+   "options": [
+    "even",
+    "strange",
+    "usual",
+    "normal"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Odd — «странный», синоним — strange."
+  },
+  {
+   "type": "single",
+   "topic": "Antonyms",
+   "text": "Antonym of “cheap”",
+   "options": [
+    "low",
+    "poor",
+    "expensive",
+    "simple"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Cheap — «дешёвый», антоним — expensive («дорогой»)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nWe have run ___ of milk. Can you buy some?",
+   "options": [
+    "off",
+    "out",
+    "over",
+    "away"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Run out of something — «закончиться (о запасах)»."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nThere is … university in our town, and … university has a very big library.",
+   "options": [
+    "a, the",
+    "the, a",
+    "an, the",
+    "a, a"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "При первом упоминании — неопределённый артикль a (university начинается с согласного звука [j]), при повторном — the."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "The correct form of preposition\nWe must finish this project ___ Friday; that is the deadline.",
+   "options": [
+    "by",
+    "until",
+    "since",
+    "during"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "By + момент времени — «не позднее, к»: закончить к пятнице. Until означает «до (продолжать)»."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Suitable quantifier\nThere aren’t ___ people in the park today because of the rain.",
+   "options": [
+    "much",
+    "little",
+    "a little",
+    "many"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "People — исчисляемое во множественном числе; в отрицании — many."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "The correct form of the noun\nShe bought two ___ of bread.",
+   "options": [
+    "loafs",
+    "loaf",
+    "loaves",
+    "loafes"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Loaf — существительное на -f, во множественном числе f → v: loaves."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "The correct comparative degree\nMy cold is ___ today than it was yesterday; I feel terrible.",
+   "options": [
+    "bad",
+    "worst",
+    "more bad",
+    "worse"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Bad — неправильное прилагательное: bad → worse → the worst. Перед than нужна сравнительная степень."
+  },
+  {
+   "type": "single",
+   "topic": "Enough / too",
+   "text": "Correct word to fill the gap\nThere weren’t ___ chairs for all the guests, so some people had to stand.",
+   "options": [
+    "too",
+    "very",
+    "so",
+    "enough"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Enough перед существительным — «достаточно»: стульев не хватило."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect",
+   "text": "Correct word to fill the gap\nHave you packed your suitcase ___?",
+   "options": [
+    "ago",
+    "since",
+    "yet",
+    "still"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В вопросах и отрицаниях Present Perfect в конце предложения употребляется yet («уже/ещё»)."
+  },
+  {
+   "type": "single",
+   "topic": "Past Perfect Continuous",
+   "text": "Correct form of the verb\nWhen I finally found Murat, he ___ for me for half an hour.",
+   "options": [
+    "has been waiting",
+    "is waiting",
+    "had been waiting",
+    "waits"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Длительное действие, продолжавшееся до момента в прошлом (found), — Past Perfect Continuous: had been + V-ing."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Correct form of the verb\nWait a minute, please. Your room ___ at the moment.",
+   "options": [
+    "is cleaning",
+    "is being cleaned",
+    "cleans",
+    "has cleaned"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Комнату убирают прямо сейчас (at the moment) — Present Continuous Passive: is being + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“Why did you leave so early?” Aibek asked me.",
+   "options": [
+    "Aibek asked me why I had left so early.",
+    "Aibek asked me why did I leave so early.",
+    "Aibek asked me why I have left so early.",
+    "Aibek asked me why had I left so early."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В косвенном вопросе прямой порядок слов, Past Simple → Past Perfect: why I had left."
+  },
+  {
+   "type": "single",
+   "topic": "Zero Conditional",
+   "text": "Correct form of the verb\nIf people ___ enough sleep, they feel tired.",
+   "options": [
+    "won’t get",
+    "didn’t get",
+    "wouldn’t get",
+    "don’t get"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Нулевой тип (общая истина): в обеих частях Present Simple."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI wish my neighbours ___ so much noise at night. I can’t sleep!",
+   "options": [
+    "don’t make",
+    "wouldn’t make",
+    "haven’t made",
+    "won’t make"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Wish + would/wouldn’t выражает раздражение чужим поведением и желание, чтобы оно изменилось."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs (deduction)",
+   "text": "Correct modal verb\nYou ___ be hungry already! You had a big lunch an hour ago.",
+   "options": [
+    "mustn’t",
+    "can’t",
+    "needn’t",
+    "don’t have to"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Уверенность, что что-то невозможно в настоящем, — can’t (логический вывод). Mustn’t — запрет, needn’t/don’t have to — отсутствие необходимости."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of “used to”\nWhen Marat moved to London, it took him a long time to ___ driving on the left.",
+   "options": [
+    "used to",
+    "use to",
+    "get used to",
+    "be use to"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Get used to + -ing — «привыкнуть к чему-то»."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Suitable form of the verb\nI went to the shop ___ some bread.",
+   "options": [
+    "for buy",
+    "to buy",
+    "buying",
+    "for to buy"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Цель действия выражается инфинитивом с to: to buy."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nThere isn’t any milk in the fridge, …?",
+   "options": [
+    "isn’t there",
+    "is it",
+    "isn’t it",
+    "is there"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Отрицательное предложение с there is → положительный хвостик с there: is there?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nI’ll never forget the summer ___ we camped by Lake Balkhash.",
+   "options": [
+    "when",
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "После слов, обозначающих время (the summer), — when."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nWe left home early ___ we wouldn’t miss the bus.",
+   "options": [
+    "unless",
+    "so that",
+    "although",
+    "because of"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "So that вводит придаточное цели («чтобы»). Because of употребляется перед существительным, а не перед предложением."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct word to fill the gap\nMany parents ___ with the new school rule.",
+   "options": [
+    "unagree",
+    "inagree",
+    "disagree",
+    "misagree"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Отрицательная форма глагола agree образуется с приставкой dis-: disagree."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Preposition",
+   "options": [
+    "quickly",
+    "under",
+    "happy",
+    "run"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Under — предлог места; quickly — наречие, happy — прилагательное, run — глагол."
+  },
+  {
+   "type": "single",
+   "topic": "Collocations",
+   "text": "Correct word to fill the gap\nShe ___ a lot of mistakes in her essay.",
+   "options": [
+    "did",
+    "took",
+    "gave",
+    "made"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Устойчивое сочетание — make a mistake."
+  },
+  {
+   "type": "single",
+   "topic": "Third Conditional",
+   "text": "Correct form of the verb\nIf Daniyar had set an alarm, he ___ his flight.",
+   "options": [
+    "wouldn’t have missed",
+    "wouldn’t miss",
+    "won’t miss",
+    "hadn’t missed"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Третий тип: If + Past Perfect, would have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the hikers needed help because …",
+   "options": [
+    "they had lost their phone",
+    "their tents had been destroyed",
+    "they had no food left",
+    "one of them had hurt his ankle"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Askar поскользнулся на мокром камне, сильно повредил лодыжку и не мог идти.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the rescuers reached the lake after …",
+   "options": [
+    "about two hours",
+    "a whole day",
+    "almost five hours",
+    "ten minutes"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "«After almost five hours, the rescuers reached the lake.»",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\nIf we hadn’t taken a charged phone, we might still be up there.",
+   "options": [
+    "First Conditional",
+    "Zero Conditional",
+    "Mixed Conditional",
+    "Reported speech"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Условие относится к прошлому (hadn’t taken), а результат — к настоящему (might still be) — смешанный тип условных предложений.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Synonym of “suddenly” (in the text)",
+   "options": [
+    "unexpectedly",
+    "slowly",
+    "carefully",
+    "rarely"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Suddenly — «внезапно», синоним — unexpectedly.",
+   "context": "t1"
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “safely” is …",
+   "options": [
+    "adverb",
+    "adjective",
+    "noun",
+    "verb"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Safe + -ly → safely — наречие образа действия (arrived safely).",
+   "context": "t1"
+  },
+  {
+   "type": "match",
+   "topic": "Tenses",
+   "text": "Match the sentences to the tense",
+   "items": [
+    "By the end of this year, we will have moved to a new flat.",
+    "Grandpa had been working in the garden all morning before it started to rain."
+   ],
+   "options": [
+    "Past Perfect Continuous",
+    "Future Perfect",
+    "Present Perfect Continuous",
+    "Future Continuous"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "Will have + V3 — Future Perfect; had been + V-ing — Past Perfect Continuous."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Noun suffixes",
+   "items": [
+    "bore",
+    "child"
+   ],
+   "options": [
+    "-ment",
+    "-hood",
+    "-ship",
+    "-dom"
+   ],
+   "answer": [
+    3,
+    1
+   ],
+   "explanation": "Bore + -dom → boredom; child + -hood → childhood."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Let’s play chess,” said Aruzhan.",
+    "“Please open your books,” the teacher said to us."
+   ],
+   "options": [
+    "The teacher asked us open our books.",
+    "Aruzhan suggested to play chess.",
+    "Aruzhan suggested playing chess.",
+    "The teacher asked us to open our books."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "Let’s … передаётся через suggest + -ing; вежливая просьба — asked + to-инфинитив."
+  },
+  {
+   "type": "match",
+   "topic": "Question types",
+   "text": "Match the question to its type",
+   "items": [
+    "You like green tea, don’t you?",
+    "Do you prefer tea or coffee?"
+   ],
+   "options": [
+    "general question",
+    "special question",
+    "disjunctive (tag) question",
+    "alternative question"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "Вопрос с хвостиком (don’t you?) — разделительный (tag); вопрос с выбором через or — альтернативный."
+  },
+  {
+   "type": "match",
+   "topic": "Reflexive pronouns",
+   "text": "Match the sentence to the reflexive pronoun",
+   "items": [
+    "The children hurt … while they were playing.",
+    "Did you bake this cake …, Asel?"
+   ],
+   "options": [
+    "themselves",
+    "ourselves",
+    "yourself",
+    "himself"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "Возвратное местоимение согласуется с подлежащим: the children → themselves, you (одна Асель) → yourself."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported speech",
+   "text": "Sentence(s) in Reported Speech",
+   "options": [
+    "Are you coming tomorrow?",
+    "They told us that the shop had closed.",
+    "My mother reminded me to lock the door.",
+    "I’d rather stay at home.",
+    "He said, “I’m busy.”",
+    "She asked me whether I was coming the next day."
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "Косвенная речь: asked whether…, told us that…, reminded me to… — слова передаются без кавычек. Остальные — прямая речь или обычные предложения."
+  },
+  {
+   "type": "multi",
+   "topic": "Relative clauses",
+   "text": "Sentence(s) with a defining relative clause",
+   "options": [
+    "The film that we watched yesterday was boring.",
+    "Astana, which is the capital, is very modern.",
+    "This is the place where we camped.",
+    "He said that he would phone later.",
+    "The woman who works in the library is my aunt.",
+    "My father, who is a pilot, travels a lot."
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "Определительное (defining) придаточное без запятых уточняет, о ком/чём речь. Придаточные в запятых — неопределительные; that he would phone later — косвенная речь."
+  },
+  {
+   "type": "multi",
+   "topic": "Countable / uncountable",
+   "text": "Uncountable noun(s)",
+   "options": [
+    "news",
+    "advice",
+    "knowledge",
+    "bicycle",
+    "suitcase",
+    "idea"
+   ],
+   "answer": [
+    0,
+    1,
+    2
+   ],
+   "explanation": "Advice, knowledge, news — неисчисляемые; suitcase, bicycle, idea — исчисляемые."
+  },
+  {
+   "type": "multi",
+   "topic": "I wish",
+   "text": "Correct sentence(s) with “wish”",
+   "options": [
+    "I wish it stops raining.",
+    "I wish I were taller.",
+    "I wish I can fly.",
+    "He wishes he has more friends.",
+    "I wish you would stop talking.",
+    "She wishes she had studied medicine."
+   ],
+   "answer": [
+    1,
+    4,
+    5
+   ],
+   "explanation": "После wish о настоящем — Past Simple (were, had), о прошлом — Past Perfect (had studied), о раздражающем действии — would + V1. Настоящее время (can, stops, has) после wish не употребляется."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a table",
+   "text": "True statement(s) according to the table",
+   "options": [
+    "The Zoo is open longer than any other place.",
+    "At every place a student ticket costs half the adult price.",
+    "The Art Gallery has the most expensive adult ticket.",
+    "You can visit the Science Centre at 6 p.m.",
+    "A student ticket to the Art Gallery costs more than an adult ticket to the Zoo.",
+    "Two places are closed on Mondays."
+   ],
+   "answer": [
+    0,
+    5
+   ],
+   "explanation": "Зоопарк работает 12 часов — дольше всех; по понедельникам закрыты History Museum и Science Centre. В Science Centre студенческий билет (1,500) не равен половине взрослого (2,500); самый дорогой взрослый билет там же; он закрывается в 17:00; 1,000 < 1,200.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 192\" width=\"460\"><text x=\"230.0\" y=\"20.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">City attractions: opening hours and tickets</text><rect x=\"10\" y=\"34\" width=\"440\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"10\" y1=\"34\" x2=\"450\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"60\" x2=\"450\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"450\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"450\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"450\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"450\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"10\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"136\" y1=\"34\" x2=\"136\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"240\" y1=\"34\" x2=\"240\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"304\" y1=\"34\" x2=\"304\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"374\" y1=\"34\" x2=\"374\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"450\" y1=\"34\" x2=\"450\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"73.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Place</text><text x=\"188.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Open</text><text x=\"272.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Adult</text><text x=\"339.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Student</text><text x=\"412.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Day off</text><text x=\"73.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">History Museum</text><text x=\"188.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">10:00–18:00</text><text x=\"272.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1,500</text><text x=\"339.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">700</text><text x=\"412.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Monday</text><text x=\"73.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Art Gallery</text><text x=\"188.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">11:00–19:00</text><text x=\"272.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2,000</text><text x=\"339.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1,000</text><text x=\"412.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Tuesday</text><text x=\"73.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Science Centre</text><text x=\"188.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">09:00–17:00</text><text x=\"272.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2,500</text><text x=\"339.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1,500</text><text x=\"412.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Monday</text><text x=\"73.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Zoo</text><text x=\"188.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">08:00–20:00</text><text x=\"272.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">1,200</text><text x=\"339.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">600</text><text x=\"412.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">none</text><text x=\"10.0\" y=\"184.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"currentColor\">Ticket prices are in tenge.</text></svg>"
+  }
+ ]
+}

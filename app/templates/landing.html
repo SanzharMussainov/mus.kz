@@ -1,12 +1,12 @@
 {% extends 'base.html' %}
 {% block title %}Подготовка к ЕНТ онлайн · MUS.KZ{% endblock %}
-{% block head %}<link rel="stylesheet" href="/static/ent.css?v=1"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, географии и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/ent.css?v=2"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, информатике, английскому языку, истории Казахстана и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
 {% block public %}
 <section class="hero section ent-hero">
   <div>
     <p class="eyebrow"><span class="dot"></span> ОНЛАЙН-ШКОЛА ПОДГОТОВКИ К ЕНТ</p>
     <h1>Баллы ЕНТ растут, когда видно, где ошибки</h1>
-    <p class="lead">Живые онлайн-уроки в небольших группах, пробник ЕНТ каждую неделю и разбор каждой ошибки. Математика, физика, география и математическая грамотность.</p>
+    <p class="lead">Живые онлайн-уроки в небольших группах, пробник ЕНТ каждую неделю и разбор каждой ошибки. Математика, физика, информатика, английский язык, история Казахстана и математическая грамотность.</p>
     <div class="actions">
       <a class="button" href="{{probnik_url}}">Пройти бесплатный пробник</a>
       <a class="button outline" href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a>
@@ -61,7 +61,7 @@
 
 <section id="teacher" class="section">
   <div class="section-heading"><div><p class="eyebrow">ПРЕПОДАВАТЕЛИ</p><h2>Рядом, когда<br>нужна подсказка.</h2></div></div>
-  <div class="teachers-grid single-teacher">
+  <div class="teachers-grid">
     <div class="card teacher-card">
       <img class="teacher-photo" src="/static/teacher.jpg" alt="Санжар Русланович — преподаватель математики" loading="lazy">
       <span class="tag">Опыт более 4 лет</span>
@@ -71,9 +71,21 @@
       <p>В начале обучения я всегда провожу диагностику знаний ученика и составляю индивидуальный план занятий. На уроках мы подробно разбираем теорию и решаем практики. Большое внимание я уделяю регулярной домашней работе и её самостоятельному выполнению.</p>
       <p><strong>Образование:</strong> Назарбаев Университет, 2027 год. Специальность — компьютерные науки (программист).</p>
       <div class="ent-teacher-prices">
-        {% for c in courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+        {% for c in sanzhar_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
       </div>
       <p><a href="https://wa.me/77771102585">Санжар Русланович · WhatsApp: +7 777 110 25 85</a></p>
+    </div>
+    <div class="card teacher-card">
+      <div class="teacher-photo ent-photo-placeholder" role="img" aria-label="Айым — преподаватель информатики, английского языка и истории Казахстана"><span aria-hidden="true">А</span></div>
+      <span class="tag">IELTS 7</span>
+      <h3>Айым</h3>
+      <p><strong>Информатика · Английский язык · История Казахстана</strong></p>
+      <p>Ведёт информатику и английский язык для профилей «Математика — информатика» и «География — английский», а также историю Казахстана, которую сдают все.</p>
+      <p>На английском с хорошим произношением: ученики сразу слышат живой язык, а не только правила из учебника.</p>
+      <div class="ent-teacher-prices">
+        {% for c in aiym_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+      </div>
+      <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
     </div>
   </div>
 </section>
