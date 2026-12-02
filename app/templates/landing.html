@@ -87,6 +87,29 @@
       </div>
       <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
     </div>
+    <div class="card teacher-card">
+      <div class="teacher-photo ent-photo-placeholder" role="img" aria-label="Ахметбек — преподаватель математики и географии"><span aria-hidden="true">А</span></div>
+      <span class="tag">Сам сдавал ЕНТ</span>
+      <h3>Ахметбек</h3>
+      <p><strong>Математика · Математическая грамотность · География</strong></p>
+      <p>Ведёт математику и математическую грамотность, а также географию для профиля «Математика — география».</p>
+      <p>Сам сдавал ЕНТ, поэтому знает, где на экзамене теряют баллы и как распределить время.</p>
+      <div class="ent-teacher-prices">
+        {% for c in akhmetbek_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+      </div>
+      <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
+    </div>
+    <div class="card teacher-card">
+      <div class="teacher-photo ent-photo-placeholder" role="img" aria-label="Ислам — преподаватель математики"><span aria-hidden="true">И</span></div>
+      <span class="tag">Математика</span>
+      <h3>Ислам</h3>
+      <p><strong>Математика · Математическая грамотность</strong></p>
+      <p>Ведёт профильную математику и математическую грамотность: алгебра, геометрия и задачи из жизни в формате ЕНТ.</p>
+      <div class="ent-teacher-prices">
+        {% for c in islam_courses %}<p class="price-line">{{c.title}}, {{c.lessons}} — <strong>{{c.price_label}}</strong></p>{% endfor %}
+      </div>
+      <p><a href="{{signup_url}}" target="_blank" rel="noopener noreferrer">Записаться на пробный урок</a></p>
+    </div>
   </div>
 </section>
 

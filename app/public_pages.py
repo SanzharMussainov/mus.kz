@@ -16,7 +16,7 @@ def price_label(value):
 
 
 COURSES = [
-    dict(title='Профильная математика', symbol='∑', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('sanzhar',),
+    dict(title='Профильная математика', symbol='∑', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('sanzhar', 'islam', 'akhmetbek'),
          text='Алгебра, функции, производная, геометрия и стереометрия. Разбираем задания всех типов ЕНТ, включая соответствие и несколько ответов.'),
     dict(title='Физика', symbol='F', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('sanzhar',),
          text='Механика, термодинамика, электричество, оптика и атомная физика. Учимся читать графики и схемы, как на экзамене.'),
@@ -24,11 +24,11 @@ COURSES = [
          text='Системы счисления, логика, алгоритмы и блок-схемы, Python, электронные таблицы и сети. Решаем задачи в формате ЕНТ.'),
     dict(title='Английский язык', symbol='En', lessons='12 уроков по 1 часу в месяц', price=20000, tutors=('aiym',),
          text='Грамматика, лексика и работа с текстом: времена, Passive, Reported speech, Conditionals. Задания с таблицами и диаграммами, как на экзамене.'),
-    dict(title='Пакет из двух профильных', symbol='2', lessons='24 урока по 1 часу в месяц', price=37000, tutors=('sanzhar', 'aiym'),
+    dict(title='Пакет из двух профильных', symbol='2', lessons='24 урока по 1 часу в месяц', price=37000, tutors=('sanzhar', 'aiym', 'akhmetbek'),
          text='Математика и физика, математика и география, математика и информатика или география и английский. Выгоднее, чем два предмета по отдельности.', featured=True),
     dict(title='История Казахстана', symbol='KZ', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('aiym',),
          text='Обязательный предмет для всех: периоды, даты, личности и работа с историческим текстом. 20 заданий на ЕНТ.'),
-    dict(title='Математическая грамотность', symbol='%', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('sanzhar',),
+    dict(title='Математическая грамотность', symbol='%', lessons='8 уроков по 1 часу в месяц', price=12000, tutors=('sanzhar', 'islam', 'akhmetbek'),
          text='Проценты, диаграммы, таблицы и задачи из жизни. Обязательный предмет для всех профилей.'),
 ]
 
@@ -52,6 +52,7 @@ def teacher_courses(tutor):
 def landing_context():
     return dict(courses=courses(), steps=STEPS,
                 sanzhar_courses=teacher_courses('sanzhar'), aiym_courses=teacher_courses('aiym'),
+                islam_courses=teacher_courses('islam'), akhmetbek_courses=teacher_courses('akhmetbek'),
                 telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
                 review_discount=price_label(REVIEW_DISCOUNT), subject='ent')
 
