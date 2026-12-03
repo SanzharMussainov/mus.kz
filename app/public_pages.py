@@ -86,7 +86,6 @@ def teacher_courses(tutor):
 def landing_context():
     return dict(courses=courses(), course_groups=course_groups(), steps=STEPS,
                 sanzhar_courses=teacher_courses('sanzhar'), aiym_courses=teacher_courses('aiym'),
-                islam_courses=teacher_courses('islam'), akhmetbek_courses=teacher_courses('akhmetbek'),
                 telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
                 whatsapp_url=WHATSAPP_URL, whatsapp_phone=WHATSAPP_PHONE,
                 review_discount=price_label(REVIEW_DISCOUNT), subject='ent')

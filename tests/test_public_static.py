@@ -57,9 +57,10 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     for text in ('https://wa.me/77771102585?text=', '+7 777 110 25 85', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
                  'https://t.me/+XStYs5VgwLRmOTcy', 'href="/probnik/"', 'theme-ent',
                  'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу',
-                 'Айым', 'IELTS 7', 'Английский язык', 'Информатика', 'История Казахстана', 'Ислам', 'Ахметбек', 'Всё в одном'):
+                 'Айым Жандарбекқызы', 'src="/static/teacher-aiym.jpg"', 'Astana International University', 'IELTS 7',
+                 'Английский язык', 'Информатика', 'История Казахстана', 'Всё в одном'):
         assert text in landing
-    for gone in ('₸', 'buki', 'teacher-aigul.jpg', 'Айгуль', 'wa.me/77012562010', 'href="/russian/"', 'href="/math/"'):
+    for gone in ('₸', 'Ислам', 'Ахметбек', 'ent-photo-placeholder','buki', 'teacher-aigul.jpg', 'Айгуль', 'wa.me/77012562010', 'href="/russian/"', 'href="/math/"'):
         assert gone not in landing
     assert 'url=/' in (tmp_path/'math/index.html').read_text(encoding='utf-8')
     assert 'url=/' in (tmp_path/'russian/index.html').read_text(encoding='utf-8')
