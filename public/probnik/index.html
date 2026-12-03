@@ -236,6 +236,19 @@ pre.code { margin: 0; font-family: var(--mono); font-size: 14px; line-height: 1.
 .pill.ok { background: var(--green-soft); color: var(--green); }
 .pill.bad { background: var(--red-soft); color: var(--red); }
 .table-wrap { overflow-x: auto; background: var(--paper); border: 1.5px solid var(--rule); border-radius: 18px; padding: 6px 12px; }
+.scores td.n { white-space: nowrap; }
+/* phones: one card-like row per subject instead of four squeezed columns */
+@media (max-width: 560px) {
+  .scores thead { display: none; }
+  .scores tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px 12px; padding: 12px 4px; border-bottom: 1px solid var(--rule); }
+  .scores tr:last-child { border-bottom: 0; }
+  .scores td { padding: 0; border: 0; }
+  .scores td:nth-child(1) { font-weight: 600; }
+  .scores td:nth-child(2) { font-weight: 600; }
+  .scores td.n:nth-child(3) { text-align: left; font-size: 14px; color: var(--muted); }
+  .scores td:nth-child(3)::before { content: "Порог: "; }
+  .scores td:nth-child(4) { text-align: right; }
+}
 .weak { display: grid; gap: 10px; }
 .weak-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
 .weak-card { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 16px 18px; }
