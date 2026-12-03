@@ -173,7 +173,8 @@ select, input[type="text"], textarea {
 .qnum span { color: var(--muted); font-size: 15px; }
 .pts { font-size: 14px; color: var(--muted); }
 .instr { font-size: 15px; color: var(--muted); font-style: italic; }
-.context { border-left: 3px solid var(--pen); background: var(--pen-soft); border-radius: 0 12px 12px 0; padding: 14px 16px; display: grid; gap: 8px; max-height: 420px; overflow-y: auto; }
+.context { border-left: 3px solid var(--pen); background: var(--pen-soft); border-radius: 0 12px 12px 0; padding: 14px 16px; display: block; max-height: 420px; overflow-y: auto; }
+.context > * + * { margin-top: 8px; }
 .context .ctitle { font-weight: 700; }
 .pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .qtext { font-size: 18px; line-height: 1.6; }

@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Тренажёр ЕНТ по темам — бесплатно | MUS.KZ</title>
+<meta name="description" content="Бесплатный тренажёр ЕНТ по темам: выберите предмет и тему (логарифмы, кинематика, Reported speech и другие), решайте задания в формате 2026 года и сразу смотрите решение. Прогресс сохраняется.">
+<link rel="canonical" href="https://mus-kz-public.onrender.com/trenazher/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="MUS.KZ">
+<meta property="og:title" content="Тренажёр ЕНТ по темам — бесплатно | MUS.KZ">
+<meta property="og:description" content="Выберите предмет и тему, решайте задания ЕНТ с мгновенной проверкой и разбором. Математика, физика, информатика, география, английский, история и грамотность.">
+<meta property="og:url" content="https://mus-kz-public.onrender.com/trenazher/">
+<meta property="og:image" content="https://mus-kz-public.onrender.com/static/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=2">
+<style>html,body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Same design system as /probnik/: school graph paper, navy bar, answer bubbles, a teacher's red mark for the result */
+:root {
+  --bg: #f5f7fb;
+  --paper: #ffffff;
+  --ink: #14233b;
+  --muted: #56667e;
+  --navy: #173e79;
+  --navy-deep: #0f2c59;
+  --on-navy: #ffffff;
+  --pen: #2b55c7;
+  --pen-soft: #e6edfb;
+  --apricot: #ffb66d;
+  --apricot-ink: #0f2c59;
+  --title: #173e79;
+  --red: #d33f36;
+  --red-soft: #fbe8e6;
+  --green: #1f7a4d;
+  --green-soft: #e3f3ea;
+  --amber: #a15c07;
+  --grid: #dfe8f5;
+  --rule: #dde5f0;
+  --sans: "Golos Text", "Segoe UI", Roboto, Arial, sans-serif;
+  --hand: "Caveat", "Segoe Print", "Comic Sans MS", cursive;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --title: #e5ecf7; --bg: #0c1424; --paper: #131f35; --ink: #e5ecf7; --muted: #9aabc4; --navy: #1b3a6e; --navy-deep: #0a1830; --on-navy: #ffffff;
+    --pen: #8fb0ff; --pen-soft: #1c2d50; --apricot: #ffb66d; --apricot-ink: #0f2c59; --red: #ff8076; --red-soft: #3a1c22;
+    --green: #5fd39a; --green-soft: #133126; --amber: #f0b45a; --grid: #1a2843; --rule: #26354f;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --title: #e5ecf7; --bg: #0c1424; --paper: #131f35; --ink: #e5ecf7; --muted: #9aabc4; --navy: #1b3a6e; --navy-deep: #0a1830; --on-navy: #ffffff;
+  --pen: #8fb0ff; --pen-soft: #1c2d50; --apricot: #ffb66d; --apricot-ink: #0f2c59; --red: #ff8076; --red-soft: #3a1c22;
+  --green: #5fd39a; --green-soft: #133126; --amber: #f0b45a; --grid: #1a2843; --rule: #26354f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-text-size-adjust: 100%; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--navy-deep); }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+a { color: inherit; }
+.wrap {
+  width: 100%; max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.narrow { max-width: 860px; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; border-radius: 6px; }
+
+/* buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 46px; padding: 11px 20px; border-radius: 12px; border: 1.5px solid transparent;
+  font: 600 16px/1.2 var(--sans); text-decoration: none; text-align: center; cursor: pointer;
+  background: var(--navy); color: var(--on-navy);
+}
+.btn:hover { background: var(--navy-deep); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:disabled:hover { background: var(--navy); }
+.btn-ghost { background: var(--paper); color: var(--pen); border-color: var(--rule); }
+.btn-ghost:hover { background: var(--paper); border-color: var(--pen); }
+.btn-apricot { background: var(--apricot); color: var(--apricot-ink); }
+.btn-apricot:hover { background: #ffc68a; }
+.btn-line { background: transparent; color: var(--on-navy); border-color: rgba(255,255,255,.45); }
+.btn-line:hover { background: transparent; border-color: #fff; }
+.btn-sm { min-height: 38px; padding: 7px 14px; font-size: 14px; border-radius: 10px; }
+.link-btn { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; border: 0; background: none; color: var(--pen); font: 500 15px/1.4 var(--sans); cursor: pointer; text-decoration: none; }
+.link-btn:hover { text-decoration: underline; }
+
+/* header */
+.site-head { background: var(--navy-deep); color: var(--on-navy); }
+.site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding-block: 10px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; text-decoration: none; color: var(--on-navy); }
+.brand svg { width: 36px; height: 36px; border-radius: 9px; flex: none; }
+
+/* graph paper */
+.grid-paper {
+  background-color: var(--paper);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px; background-position: -1px -1px;
+}
+
+/* home: subject picker */
+.home { display: grid; gap: 28px; padding-block: 44px 56px; }
+@media (max-width: 520px) { .home { padding-block: 26px 40px; gap: 22px; } }
+.hero h1 { font-size: clamp(36px, 5.6vw, 60px); line-height: 1.04; letter-spacing: -0.035em; color: var(--title); }
+.hero .lead { margin-top: 14px; font-size: 19px; color: var(--muted); max-width: 54ch; }
+@media (max-width: 520px) { .hero .lead { font-size: 17px; } }
+.steps { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; padding: 0; list-style: none; font-size: 15px; color: var(--muted); }
+.steps li { display: flex; align-items: center; gap: 8px; }
+.steps i { font-style: normal; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--pen); color: var(--pen); font: 700 18px/1 var(--hand); background: var(--paper); flex: none; }
+.resume { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; padding: 14px 16px; border-radius: 14px; background: var(--pen-soft); }
+.resume b { font-weight: 600; }
+.group { display: grid; gap: 12px; }
+.group h2 { font-size: 20px; }
+.subj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 12px; }
+.card {
+  display: grid; gap: 8px; align-content: start; width: 100%; text-align: left; cursor: pointer;
+  padding: 16px 18px; border-radius: 16px; border: 1.5px solid var(--rule); background: var(--paper); color: var(--ink); font: inherit;
+}
+.card:hover { border-color: var(--pen); }
+.card strong { font-size: 18px; font-weight: 700; line-height: 1.25; }
+.card .meta { font-size: 14px; color: var(--muted); }
+
+/* progress meter */
+.meter { height: 6px; border-radius: 999px; background: var(--rule); overflow: hidden; }
+.meter i { display: block; height: 100%; border-radius: inherit; background: var(--green); }
+.prog { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.prog .ok { color: var(--green); font-weight: 600; }
+
+/* topic list */
+.topics-page { display: grid; gap: 20px; padding-block: 24px 56px; }
+.topics-page h1 { font-size: clamp(30px, 4.4vw, 46px); line-height: 1.08; color: var(--title); margin-top: 6px; }
+.topics-page .lead { margin-top: 8px; color: var(--muted); max-width: 62ch; }
+.search { display: grid; gap: 6px; max-width: 520px; }
+.search label { font-weight: 600; font-size: 15px; }
+input[type="search"] {
+  font: inherit; font-size: 16px; color: var(--ink); background: var(--paper);
+  border: 1.5px solid var(--rule); border-radius: 10px; padding: 10px 12px; width: 100%;
+}
+input[type="search"]:focus { border-color: var(--pen); }
+.topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 10px; }
+.topic { gap: 8px; padding: 12px 16px; border-radius: 14px; grid-template-rows: 1fr; }
+.topic .trow { align-self: start; }
+.topic-list { display: grid; gap: 4px; }
+@media (max-width: 520px) { .topic-grid { gap: 8px; } .topic { padding: 10px 14px; } }
+.topic .trow { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.topic .tname { font-weight: 600; font-size: 16px; line-height: 1.3; overflow-wrap: anywhere; }
+.topic .tcount { flex: none; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.topic.done { border-color: var(--green); }
+.more { border-top: 1px solid var(--rule); padding-top: 14px; margin-top: 14px; }
+.more summary { cursor: pointer; font-weight: 600; color: var(--pen); padding: 4px 0 12px; }
+.note { padding: 12px 14px; border-radius: 12px; background: var(--red-soft); color: var(--ink); }
+
+/* practice bar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--navy-deep); color: var(--on-navy); }
+.bar .wrap { display: grid; gap: 8px; padding-block: 10px 12px; }
+.bar-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bar-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.bar-title svg { width: 32px; height: 32px; border-radius: 8px; flex: none; }
+.bar-title strong { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-prog { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(255,255,255,.8); font-variant-numeric: tabular-nums; }
+.track { height: 4px; border-radius: 999px; background: rgba(255,255,255,.18); overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--apricot); border-radius: inherit; transition: width .25s; }
+
+/* question */
+.practice { padding-block: 20px 56px; display: grid; gap: 14px; }
+.sheet { background: var(--paper); border: 1.5px solid var(--rule); border-radius: 18px; padding: 26px 28px 24px; display: grid; gap: 18px; min-width: 0; }
+@media (max-width: 520px) { .sheet { padding: 18px 16px; border-radius: 14px; } .practice { padding-block: 12px 40px; } }
+.qhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.qnum { display: flex; align-items: baseline; gap: 10px; }
+.qnum b { font: 700 34px/1 var(--hand); color: var(--pen); }
+.qnum span { color: var(--muted); font-size: 15px; }
+.pts { font-size: 14px; color: var(--muted); }
+.instr { font-size: 15px; color: var(--muted); font-style: italic; }
+/* block and no max-height (unlike the probnik): one question per screen, the figure must stay visible */
+.context { border-left: 3px solid var(--pen); background: var(--pen-soft); border-radius: 0 12px 12px 0; padding: 14px 16px; }
+.context > * + * { margin-top: 8px; }
+.context .ctitle { font-weight: 700; }
+.pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.qtext { font-size: 18px; line-height: 1.6; }
+.figure { display: flex; justify-content: center; padding: 6px 0; color: var(--ink); overflow-x: auto; }
+.figure svg { max-width: 100%; height: auto; }
+pre.code { margin: 0; font-family: var(--mono); font-size: 14px; line-height: 1.55; background: var(--bg); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; overflow-x: auto; white-space: pre; }
+.options { display: grid; gap: 8px; }
+.opt { position: relative; display: flex; gap: 14px; align-items: center; padding: 10px 14px; border-radius: 12px; border: 1.5px solid var(--rule); background: var(--paper); cursor: pointer; }
+.opt:hover { border-color: var(--pen); }
+.opt input { position: absolute; opacity: 0; pointer-events: none; }
+.opt:has(input:focus-visible) { outline: 3px solid var(--pen); outline-offset: 2px; }
+.bubble { flex: none; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--pen); color: var(--pen); font-weight: 700; font-size: 15px; background: var(--paper); }
+.opt.square .bubble { border-radius: 8px; }
+.opt:has(input:checked) { border-color: var(--pen); background: var(--pen-soft); }
+.opt:has(input:checked) .bubble { background: var(--pen); color: var(--paper); }
+.otext { min-width: 0; overflow-wrap: anywhere; }
+.match-opts { display: grid; gap: 6px; padding: 12px 14px; border-radius: 12px; background: var(--bg); }
+.match-opts div { display: flex; gap: 10px; }
+.match-opts b { color: var(--pen); min-width: 1.4em; }
+.match-row { display: grid; gap: 8px; padding: 12px 0; border-top: 1px solid var(--rule); }
+.match-row:first-of-type { border-top: 0; }
+.match-row .mlabel { font-weight: 600; }
+.match-row .mlabel b { color: var(--pen); margin-right: 6px; }
+.match-bubbles { display: flex; gap: 8px; flex-wrap: wrap; }
+.match-bubbles label { position: relative; cursor: pointer; }
+.match-bubbles input { position: absolute; opacity: 0; pointer-events: none; }
+.match-bubbles label:has(input:checked) .bubble { background: var(--pen); color: var(--paper); }
+.match-bubbles label:has(input:focus-visible) .bubble { outline: 3px solid var(--pen); outline-offset: 2px; }
+.qnav { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 4px; }
+.qnav .btn:last-child { margin-left: auto; min-width: 150px; }
+
+/* after checking */
+.checked .opt, .checked .match-bubbles label { cursor: default; }
+.checked .opt:hover { border-color: var(--rule); }
+.checked .opt.ok { border-color: var(--green); background: var(--green-soft); }
+.checked .opt.ok .bubble { background: var(--green); border-color: var(--green); color: var(--paper); }
+.checked .opt.bad { border-color: var(--red); background: var(--red-soft); }
+.checked .opt.bad .bubble { background: var(--red); border-color: var(--red); color: var(--paper); }
+.checked .opt.miss { border-style: dashed; }
+.tag { flex: none; margin-left: auto; font-size: 13px; font-weight: 600; white-space: nowrap; }
+.tag.ok { color: var(--green); }
+.tag.bad { color: var(--red); }
+@media (max-width: 520px) { .checked .opt { flex-wrap: wrap; row-gap: 2px; } .checked .opt .otext { flex: 1 1 0; } .tag { flex-basis: 100%; margin-left: 46px; } }
+.checked .match-bubbles label.ok .bubble { background: var(--green); border-color: var(--green); color: var(--paper); }
+.checked .match-bubbles label.bad .bubble { background: var(--red); border-color: var(--red); color: var(--paper); }
+.mres { font-size: 14px; font-weight: 600; }
+.mres.ok { color: var(--green); }
+.mres.bad { color: var(--red); }
+.feedback { display: grid; gap: 10px; }
+.feedback:empty { display: none; }
+.verdict-box { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; padding: 12px 14px; border-radius: 12px; border-left: 4px solid; font-weight: 600; }
+.verdict-box.ok { border-color: var(--green); background: var(--green-soft); color: var(--green); }
+.verdict-box.part { border-color: var(--amber); background: var(--bg); color: var(--amber); }
+.verdict-box.bad { border-color: var(--red); background: var(--red-soft); color: var(--red); }
+.verdict-box span { color: var(--ink); font-weight: 400; }
+.explain { background: var(--bg); border-radius: 10px; padding: 10px 12px; font-size: 16px; overflow-x: auto; }
+.sheet > *, .feedback > * { min-width: 0; }
+.explain b { color: var(--pen); }
+
+/* summary */
+.result { display: grid; gap: 28px; padding-block: 32px 64px; }
+.mark-sheet { border-radius: 18px; border: 1.5px solid var(--rule); padding: 28px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 32px; align-items: center; }
+@media (max-width: 720px) { .mark-sheet { grid-template-columns: 1fr; gap: 12px; padding: 20px 16px; } .result { padding-block: 20px 48px; gap: 22px; } }
+.mark { position: relative; display: grid; place-items: center; width: 210px; height: 170px; color: var(--red); }
+@media (max-width: 720px) { .mark { width: 180px; height: 146px; } .mark b { font-size: 78px !important; } }
+.mark svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mark b { font: 700 92px/1 var(--hand); transform: rotate(-6deg); font-variant-numeric: tabular-nums; }
+.mark small { position: absolute; right: 6px; bottom: 6px; font: 600 26px/1 var(--hand); transform: rotate(-6deg); }
+.mark-side { display: grid; gap: 10px; }
+.mark-side .kicker { color: var(--muted); font-size: 15px; }
+.mark-side h1 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; }
+.verdict { font-size: 17px; color: var(--muted); max-width: 54ch; }
+.mark-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.cta { background: var(--navy-deep); color: var(--on-navy); border-radius: 20px; padding: 28px; display: grid; gap: 14px; }
+@media (max-width: 520px) { .cta { padding: 20px 16px; } }
+.cta h2 { font-size: clamp(22px, 3vw, 28px); }
+.cta p { color: rgba(255,255,255,.8); max-width: 60ch; }
+.cta .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cta-mini { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; background: var(--navy-deep); color: var(--on-navy); border-radius: 16px; padding: 18px 20px; }
+.cta-mini p { color: rgba(255,255,255,.85); max-width: 56ch; }
+.next { display: grid; gap: 12px; }
+.next h2 { font-size: 20px; }
+.foot { padding-block: 24px 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule); display: grid; gap: 4px; }
+.foot a { color: var(--pen); }
+.loading { padding-block: 48px; }
+.error { color: var(--red); font-weight: 500; }
+mjx-container { font-size: 108% !important; }
+mjx-container[display="false"] { margin: 0 .08em; }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div id="app">
+  <noscript>
+    <main class="wrap loading">
+      <h1>Тренажёр ЕНТ по темам</h1>
+      <p>Выберите предмет и тему и решайте задания с проверкой и решением. Для работы тренажёра включите JavaScript.</p>
+    </main>
+  </noscript>
+</div>
+
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+    svg: { fontCache: 'global' },
+    options: { enableMenu: false },
+    startup: {
+      typeset: false,
+      pageReady: function () {
+        var q = window.__mjQueue || []; window.__mjQueue = [];
+        return MathJax.startup.defaultPageReady().then(function () {
+          q.forEach(function (el) { if (el.isConnected) MathJax.typesetPromise([el]).catch(function () {}); });
+        });
+      }
+    }
+  };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.js" async></script>
+
+<script>
+(function () {
+  var CONFIG = {
+    whatsapp: '77771102585',
+    probnikUrl: '/probnik/',
+    dataUrl: '/probnik/data/',
+    indexUrl: '/trenazher/topics.json'
+  };
+  var LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#173e79"/><path d="M64 24H36v7l13 19-13 19v7h28v-9H48l12-17-12-17h16z" fill="#ffb66d"/><path d="M30 25c-9-7-10 5-10 13v27c0 10-2 16-9 10M74 25c9 0 7 8 7 15 0 6 3 10 8 10-5 0-8 4-8 10 0 7 2 15-7 15" fill="none" stroke="#fff8ed" stroke-width="5" stroke-linecap="round"/></svg>';
+
+  var KEY = 'mus-ent-trainer-v1';
+  var PROFILE = ['math', 'physics', 'informatics', 'geography', 'english'];
+  var LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
+  var INSTR = {
+    single: 'Выберите один правильный ответ из четырёх.',
+    multi: 'Выберите один или несколько правильных ответов.',
+    match: 'Установите соответствие: для каждой строки выберите номер ответа.'
+  };
+  // The official English test gives its instructions in English.
+  var INSTR_EN = {
+    single: 'You are offered the test items with one correct answer from four proposed ones.',
+    multi: 'You are offered the test items with one or more correct answers.',
+    match: 'You are offered test items to matching. Choose one answer for each row.'
+  };
+
+  var app = document.getElementById('app');
+  var index = null, docs = {}, store = loadStore(), sess = null, ui = {};
+
+  // ---------- helpers (same as /probnik/) ----------
+  function h(tag, attrs, kids) {
+    var el = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      var v = attrs[k];
+      if (v === null || v === undefined || v === false) return;
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = v;
+      else if (k.slice(0, 2) === 'on') el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? '' : v);
+    });
+    (kids || []).forEach(function (c) { if (c !== null && c !== undefined && c !== false) el.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return el;
+  }
+  function raw(tag, cls, html) { var el = document.createElement(tag); el.className = cls; el.innerHTML = html; return el; }
+  function isSvg(s) { return typeof s === 'string' && /^\s*<svg[\s>]/.test(s) && !/<script|\son\w+\s*=|href/i.test(s); }
+  function figure(svg) { return isSvg(svg) ? raw('div', 'figure', svg) : null; }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function clear() { app.textContent = ''; }
+  function plural(n, a, b, c) { var m = n % 10, mm = n % 100; if (m === 1 && mm !== 11) return a; if (m >= 2 && m <= 4 && (mm < 10 || mm >= 20)) return b; return c; }
+  function typeset(el) {
+    if (!el || !el.isConnected) return;
+    if (window.MathJax && MathJax.typesetPromise && MathJax.startup && MathJax.startup.document) {
+      MathJax.typesetPromise([el]).catch(function () {});
+    } else { (window.__mjQueue = window.__mjQueue || []).push(el); }
+  }
+  function norm(s) { return String(s || '').replace(/\s+/g, ' ').trim().toLowerCase().replace(/ё/g, 'е'); }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function toTop() { window.scrollTo(0, 0); }
+  function nTasks(n) { return n + ' ' + plural(n, 'задание', 'задания', 'заданий'); }
+  function nTopics(n) { return n + ' ' + plural(n, 'тема', 'темы', 'тем'); }
+
+  // ---------- scoring (official ENT rules, same as /probnik/) ----------
+  function maxPoints(q) { return q.type === 'multi' ? 2 : q.type === 'match' ? q.items.length : 1; }
+  function isAnswered(q, sel) {
+    if (!sel) return false;
+    if (q.type === 'match') return sel.length === q.items.length && sel.every(function (x) { return x !== null && x >= 0; });
+    return sel.length > 0;
+  }
+  function points(q, sel) {
+    if (!sel || !sel.length) return 0;
+    var ans = q.answer;
+    if (q.type === 'single') return (sel.length === 1 && sel[0] === ans[0]) ? 1 : 0;
+    if (q.type === 'match') { var p = 0; ans.forEach(function (a, i) { if (sel[i] === a) p++; }); return p; }
+    var errs = 0;
+    sel.forEach(function (s) { if (ans.indexOf(s) < 0) errs++; });
+    ans.forEach(function (a) { if (sel.indexOf(a) < 0) errs++; });
+    return errs === 0 ? 2 : errs === 1 ? 1 : 0;
+  }
+
+  // ---------- saved progress ----------
+  // store.p["math|Логарифмы"]["3:12"] = 2 (верно), 1 (частично), 0 (неверно) — last attempt per question.
+  function loadStore() {
+    try { var s = JSON.parse(localStorage.getItem(KEY) || 'null'); if (s && s.p) return s; } catch (e) {}
+    return { p: {}, last: null };
+  }
+  function saveStore() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  function pkey(code, topic) { return code + '|' + topic.name; }
+  function rkey(ref) { return ref[0] + ':' + ref[1]; }
+  function topicProgress(code, topic) {
+    var rec = store.p[pkey(code, topic)] || {}, ok = 0, tried = 0;
+    topic.q.forEach(function (r) { var v = rec[rkey(r)]; if (v !== undefined) { tried++; if (v === 2) ok++; } });
+    return { ok: ok, tried: tried, n: topic.q.length };
+  }
+  function subjectProgress(s) {
+    var ok = 0, tried = 0;
+    s.topics.forEach(function (t) { var p = topicProgress(s.code, t); ok += p.ok; tried += p.tried; });
+    return { ok: ok, tried: tried, n: s.count };
+  }
+  function meter(ok, n) { return h('div', { class: 'meter', 'aria-hidden': 'true' }, [h('i', { style: 'width:' + (n ? Math.round(100 * ok / n) : 0) + '%' })]); }
+
+  // ---------- data ----------
+  function subjectBy(code) { return index.subjects.filter(function (s) { return s.code === code; })[0] || null; }
+  function topicBy(s, name) { var k = norm(name); return s.topics.filter(function (t) { return norm(t.name) === k || (t.aka || []).some(function (a) { return norm(a) === k; }); })[0] || null; }
+  function docKey(code, v) { return code + '/' + v; }
+  function loadDocs(code, refs) {
+    var vs = [];
+    refs.forEach(function (r) { if (vs.indexOf(r[0]) < 0 && !docs[docKey(code, r[0])]) vs.push(r[0]); });
+    return Promise.all(vs.map(function (v) {
+      return fetch(CONFIG.dataUrl + 'v' + pad(v) + '/' + code + '.json').then(function (r) {
+        if (!r.ok) throw new Error('missing'); return r.json();
+      }).then(function (j) { docs[docKey(code, v)] = j; });
+    }));
+  }
+  function contextFor(doc, q) {
+    if (!q.context) return null;
+    var cs = doc.contexts || [];
+    for (var i = 0; i < cs.length; i++) if (cs[i].id === q.context) return cs[i];
+    return null;
+  }
+
+  // ---------- navigation ----------
+  function setUrl(code, topic) {
+    var qs = code ? '?s=' + encodeURIComponent(code) + (topic ? '&t=' + encodeURIComponent(topic) : '') : '';
+    try { history.replaceState(null, '', location.pathname + qs); } catch (e) {}
+  }
+  function param(name) {
+    var m = new RegExp('[?&]' + name + '=([^&#]*)').exec(location.search);
+    if (!m) return null;
+    try { return decodeURIComponent(m[1].replace(/\+/g, ' ')); } catch (e) { return null; }
+  }
+
+  function header() {
+    var head = h('header', { class: 'site-head' });
+    var w = h('div', { class: 'wrap' });
+    var brand = h('a', { class: 'brand', href: '/', 'aria-label': 'MUS.KZ — на главную' });
+    brand.innerHTML = LOGO; brand.appendChild(document.createTextNode('MUS.KZ'));
+    w.appendChild(brand);
+    w.appendChild(h('a', { class: 'btn btn-line btn-sm', href: CONFIG.probnikUrl }, ['Пробник ЕНТ']));
+    head.appendChild(w);
+    return head;
+  }
+  function footer() {
+    return h('footer', { class: 'wrap foot' }, [
+      h('p', { text: 'Задания взяты из бесплатного пробника MUS.KZ в формате ЕНТ 2026 года. Прогресс сохраняется в этом браузере.' }),
+      h('p', null, ['Хотите проверить себя целиком? ', h('a', { href: CONFIG.probnikUrl, text: 'Пройдите полный пробник' }), '.'])
+    ]);
+  }
+  function waLink(text) { return 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(text); }
+
+  // ---------- (a) subject picker ----------
+  function renderHome() {
+    sess = null; clear(); setUrl(); document.title = 'Тренажёр ЕНТ по темам — бесплатно | MUS.KZ';
+    app.appendChild(header());
+    var main = h('main', { class: 'wrap home' });
+    var hero = h('section', { class: 'hero' }, [
+      h('h1', { text: 'Тренажёр ЕНТ по темам' }),
+      h('p', { class: 'lead', text: 'Выберите предмет и тему, которую нужно подтянуть, и решайте задания только по ней. Ответ проверяется сразу, а под каждым заданием есть решение.' })
+    ]);
+    var steps = h('ol', { class: 'steps' });
+    ['Выберите предмет', 'Выберите тему', 'Решайте и смотрите разбор'].forEach(function (t, i) { steps.appendChild(h('li', null, [h('i', { text: String(i + 1) }), t])); });
+    hero.appendChild(steps);
+    main.appendChild(hero);
+
+    var last = store.last, ls = last && subjectBy(last.s), lt = ls && topicBy(ls, last.t);
+    if (lt) {
+      var lp = topicProgress(ls.code, lt);
+      main.appendChild(h('div', { class: 'resume' }, [
+        h('span', null, ['Вы остановились на теме ', h('b', { text: ls.name + ' → ' + lt.name }), ' · ' + lp.ok + ' из ' + lp.n + ' верно']),
+        h('button', { type: 'button', class: 'btn btn-sm', onclick: function () { startTopic(ls, lt, 'all'); } }, ['Продолжить'])
+      ]));
+    }
+
+    function group(title, codes) {
+      var grid = h('div', { class: 'subj-grid' });
+      index.subjects.forEach(function (s) {
+        if (codes ? codes.indexOf(s.code) < 0 : PROFILE.indexOf(s.code) >= 0) return;
+        var p = subjectProgress(s);
+        grid.appendChild(h('button', { type: 'button', class: 'card', onclick: function () { renderTopics(s); toTop(); } }, [
+          h('strong', { text: s.name }),
+          h('span', { class: 'meta num', text: nTasks(s.count) + ' · ' + nTopics(s.topics.length) }),
+          meter(p.ok, p.n),
+          p.tried ? h('span', { class: 'prog' }, [h('span', { class: 'ok', text: 'Верно ' + p.ok + ' из ' + p.n })]) : null
+        ]));
+      });
+      return grid.childNodes.length ? h('section', { class: 'group' }, [h('h2', { text: title }), grid]) : null;
+    }
+    var g1 = group('Профильные предметы', PROFILE), g2 = group('Обязательные предметы', null);
+    if (g1) main.appendChild(g1);
+    if (g2) main.appendChild(g2);
+    app.appendChild(main);
+    app.appendChild(footer());
+  }
+
+  // ---------- (b) topic list ----------
+  function topicCard(s, t) {
+    var p = topicProgress(s.code, t), all = p.ok === p.n;
+    return h('button', { type: 'button', class: 'card topic' + (all ? ' done' : ''), onclick: function () { startTopic(s, t, 'all'); } }, [
+      h('span', { class: 'trow' }, [h('span', { class: 'tname', lang: s.code === 'english' && /^[\x00-\x7f]+$/.test(t.name) ? 'en' : null, text: t.name }), h('span', { class: 'tcount', text: nTasks(t.n) })]),
+      meter(p.ok, p.n),
+      p.tried ? h('span', { class: 'prog' }, [
+        h('span', { class: 'ok', text: all ? '✓ Все ' + p.n + ' верно' : p.ok + ' из ' + p.n + ' верно' }),
+        !all && p.tried < p.n ? h('span', { text: 'решено ' + p.tried }) : null
+      ]) : null
+    ]);
+  }
+
+  function renderTopics(s, missing) {
+    sess = null; clear(); setUrl(s.code); document.title = s.name + ': тренажёр ЕНТ по темам | MUS.KZ';
+    store.lastSubject = s.code; saveStore();
+    app.appendChild(header());
+    var main = h('main', { class: 'wrap topics-page' });
+    var sp = subjectProgress(s);
+    var nvar = index.variants.length;
+    main.appendChild(h('div', null, [
+      h('button', { type: 'button', class: 'link-btn', onclick: function () { renderHome(); toTop(); } }, ['← Все предметы']),
+      h('h1', { text: s.name }),
+      h('p', { class: 'lead', text: nTasks(s.count) + ' из ' + nvar + ' ' + plural(nvar, 'варианта', 'вариантов', 'вариантов') + ' пробника, ' + nTopics(s.topics.length) + '. Выберите тему: задания будут только по ней.' + (sp.tried ? ' Вы уже решили верно ' + sp.ok + ' из ' + sp.n + '.' : '') })
+    ]));
+    if (missing) main.appendChild(h('p', { class: 'note', role: 'status', text: 'Тема «' + missing + '» не найдена. Выберите тему из списка.' }));
+
+    var input = h('input', { type: 'search', id: 'f-search', placeholder: 'Например, ' + (s.topics[0] ? s.topics[0].name.toLowerCase() : 'тема'), autocomplete: 'off', 'aria-describedby': 'f-found' });
+    var found = h('span', { id: 'f-found', class: 'small muted', 'aria-live': 'polite' });
+    main.appendChild(h('div', { class: 'search', role: 'search' }, [h('label', { for: 'f-search', text: 'Найти тему' }), input, found]));
+
+    var listBox = h('div', { class: 'topic-list' });
+    main.appendChild(listBox);
+    // Topics with few questions go under a fold so the main list stays short (physics has 180+ topics).
+    var cut = s.topics.filter(function (t) { return t.n >= 3; }).length >= 12 ? 3 : 2;
+    var big = s.topics.filter(function (t) { return t.n >= cut; }), small = s.topics.filter(function (t) { return t.n < cut; });
+    function draw() {
+      var qv = norm(input.value);
+      listBox.textContent = '';
+      if (qv) {
+        var hits = s.topics.filter(function (t) { return norm(t.name).indexOf(qv) >= 0; });
+        found.textContent = hits.length ? 'Найдено: ' + nTopics(hits.length) : 'Ничего не нашли. Попробуйте другое слово.';
+        var g = h('div', { class: 'topic-grid' });
+        hits.forEach(function (t) { g.appendChild(topicCard(s, t)); });
+        listBox.appendChild(g);
+        return;
+      }
+      found.textContent = '';
+      var g1 = h('div', { class: 'topic-grid' });
+      (big.length ? big : small).forEach(function (t) { g1.appendChild(topicCard(s, t)); });
+      listBox.appendChild(g1);
+      if (big.length && small.length) {
+        var g2 = h('div', { class: 'topic-grid' });
+        small.forEach(function (t) { g2.appendChild(topicCard(s, t)); });
+        listBox.appendChild(h('details', { class: 'more' }, [h('summary', { text: 'Ещё ' + nTopics(small.length) + ' ' + (cut === 3 ? 'по 1–2 задания' : 'по одному заданию') }), g2]));
+      }
+    }
+    input.addEventListener('input', draw);
+    draw();
+
+    main.appendChild(h('div', { class: 'cta-mini' }, [
+      h('p', { text: 'Тема не даётся? Преподаватель MUS.KZ объяснит её на бесплатном уроке.' }),
+      h('a', { class: 'btn btn-apricot btn-sm', href: waLink('Здравствуйте! Готовлюсь к ЕНТ, предмет: ' + s.name + '. Хочу записаться на бесплатный урок.'), target: '_blank', rel: 'noopener' }, ['Записаться в WhatsApp'])
+    ]));
+    app.appendChild(main);
+    app.appendChild(footer());
+  }
+
+  // ---------- (c) practice ----------
+  function startTopic(s, t, mode, refs) {
+    var list = shuffle(refs || t.q);
+    sess = { s: s, t: t, mode: mode, list: list, i: 0, res: [], streak: 0 };
+    store.last = { s: s.code, t: t.name }; saveStore();
+    setUrl(s.code, t.name);
+    document.title = t.name + ' — ' + s.name.toLowerCase() + ', тренажёр ЕНТ | MUS.KZ';
+    clear(); app.appendChild(header());
+    app.appendChild(h('main', { class: 'wrap loading' }, [h('p', { class: 'muted', text: 'Загружаем задания…' })]));
+    toTop();
+    loadDocs(s.code, list).then(renderPractice).catch(function () {
+      clear(); app.appendChild(header());
+      app.appendChild(h('main', { class: 'wrap loading' }, [
+        h('p', { class: 'error', role: 'alert', text: 'Не удалось загрузить задания. Проверьте интернет и попробуйте ещё раз.' }),
+        h('p', { style: 'margin-top:14px' }, [h('button', { type: 'button', class: 'btn', onclick: function () { startTopic(s, t, mode, refs); } }, ['Попробовать ещё раз'])])
+      ]));
+    });
+  }
+
+  function renderPractice() {
+    clear();
+    var bar = h('div', { class: 'bar' }), w = h('div', { class: 'wrap narrow' });
+    var t = h('div', { class: 'bar-title' }); t.innerHTML = LOGO;
+    t.appendChild(h('strong', { text: sess.s.name + ' · ' + sess.t.name + (sess.mode === 'wrong' ? ' · ошибки' : '') }));
+    w.appendChild(h('div', { class: 'bar-top' }, [t, h('button', { type: 'button', class: 'btn btn-apricot btn-sm', onclick: finishSession }, ['Закончить'])]));
+    ui.count = h('span'); ui.score = h('span');
+    ui.track = h('i');
+    w.appendChild(h('div', { class: 'bar-prog' }, [ui.count, ui.score]));
+    w.appendChild(h('div', { class: 'track', 'aria-hidden': 'true' }, [ui.track]));
+    bar.appendChild(w); app.appendChild(bar);
+    var main = h('main', { class: 'wrap narrow practice' });
+    main.appendChild(h('div', null, [h('button', { type: 'button', class: 'link-btn', onclick: function () { renderTopics(sess.s); toTop(); } }, ['← Все темы: ' + sess.s.name])]));
+    ui.q = h('section', { class: 'sheet', 'aria-label': 'Задание', tabindex: '-1' });
+    main.appendChild(ui.q);
+    app.appendChild(main);
+    renderItem();
+  }
+
+  function updateBar() {
+    var n = sess.list.length, ok = sess.res.filter(function (r) { return r.p === r.m; }).length;
+    ui.count.textContent = 'Задание ' + (sess.i + 1) + ' из ' + n;
+    ui.score.textContent = sess.res.length ? 'Верно: ' + ok + ' из ' + sess.res.length : '';
+    ui.track.style.width = Math.round(100 * sess.res.length / n) + '%';
+  }
+
+  function renderItem() {
+    var code = sess.s.code, ref = sess.list[sess.i], doc = docs[docKey(code, ref[0])], q = doc.questions[ref[1]];
+    var EN = code === 'english' ? 'en' : null, instr = EN ? INSTR_EN : INSTR;
+    var sel = q.type === 'match' ? q.items.map(function () { return -1; }) : [];
+    var checked = false, optEls = [], rowEls = [];
+    updateBar();
+    ui.q.textContent = '';
+    ui.q.className = 'sheet';
+    ui.q.appendChild(h('div', { class: 'qhead' }, [
+      h('div', { class: 'qnum' }, [h('b', { text: String(sess.i + 1) }), h('span', { text: 'вариант ' + ref[0] + ', задание ' + (ref[1] + 1) })]),
+      h('span', { class: 'pts', text: maxPoints(q) === 1 ? '1 балл' : 'до ' + maxPoints(q) + ' баллов' })
+    ]));
+    ui.q.appendChild(h('p', { class: 'instr', lang: EN, text: instr[q.type] || instr.single }));
+    var ctx = contextFor(doc, q);
+    if (ctx) ui.q.appendChild(h('div', { class: 'context', lang: EN }, [ctx.title ? h('div', { class: 'ctitle', text: ctx.title }) : null, h('div', { class: 'pre', text: ctx.text }), figure(ctx.figure)]));
+    ui.q.appendChild(h('div', { class: 'qtext pre', lang: EN, text: q.text }));
+    var fig = figure(q.figure); if (fig) ui.q.appendChild(fig);
+    if (q.code) ui.q.appendChild(h('pre', { class: 'code', text: q.code }));
+
+    var name = 'q' + sess.i + '-' + Math.random().toString(36).slice(2, 7);
+    if (q.type === 'match') {
+      var list = h('div', { class: 'match-opts', lang: EN });
+      q.options.forEach(function (o, oi) { list.appendChild(h('div', null, [h('b', { text: (oi + 1) + ')' }), h('span', { class: 'otext', text: String(o) })])); });
+      ui.q.appendChild(list);
+      var box = h('div', { lang: EN });
+      q.items.forEach(function (it, ii) {
+        var row = h('div', { class: 'match-row', role: 'radiogroup', 'aria-label': 'Строка ' + LETTERS[ii] });
+        var label = h('div', { class: 'mlabel' }, [h('b', { text: LETTERS[ii] + ')' }), h('span', { text: String(it) })]);
+        row.appendChild(label);
+        var bb = h('div', { class: 'match-bubbles' }), labels = [];
+        q.options.forEach(function (o, oi) {
+          var inp = h('input', { type: 'radio', name: name + '-' + ii, id: name + '-' + ii + '-' + oi, 'aria-label': LETTERS[ii] + ', ответ ' + (oi + 1) });
+          inp.addEventListener('change', function () { sel[ii] = oi; sync(); });
+          var lab = h('label', { for: inp.id }, [inp, h('span', { class: 'bubble', text: String(oi + 1) })]);
+          labels.push({ el: lab, inp: inp }); bb.appendChild(lab);
+        });
+        row.appendChild(bb); box.appendChild(row);
+        rowEls.push({ row: row, labels: labels });
+      });
+      ui.q.appendChild(box);
+    } else {
+      var multi = q.type === 'multi';
+      var opts = h('div', { class: 'options', lang: EN, role: multi ? 'group' : 'radiogroup', 'aria-label': 'Варианты ответа' });
+      q.options.forEach(function (o, oi) {
+        var inp = h('input', { type: multi ? 'checkbox' : 'radio', name: name, id: name + '-' + oi });
+        inp.addEventListener('change', function () {
+          if (multi) { if (inp.checked) { if (sel.indexOf(oi) < 0) sel.push(oi); } else sel = sel.filter(function (x) { return x !== oi; }); sel.sort(); }
+          else sel = [oi];
+          sync();
+        });
+        var lab = h('label', { class: 'opt' + (multi ? ' square' : ''), for: inp.id }, [inp, h('span', { class: 'bubble', text: LETTERS[oi] }), h('span', { class: 'otext', text: String(o) })]);
+        optEls.push({ el: lab, inp: inp }); opts.appendChild(lab);
+      });
+      ui.q.appendChild(opts);
+    }
+
+    var fb = h('div', { class: 'feedback', 'aria-live': 'polite' });
+    ui.q.appendChild(fb);
+    var skip = h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { check(true); } }, ['Не знаю, показать решение']);
+    var main = h('button', { type: 'button', class: 'btn', disabled: true, onclick: function () {
+      if (!checked) check(false); else next();
+    } }, ['Проверить']);
+    ui.q.appendChild(h('div', { class: 'qnav' }, [skip, main]));
+
+    function sync() { if (!checked) main.disabled = !isAnswered(q, sel); }
+
+    function check(skipped) {
+      if (checked) return;
+      if (skipped) sel = q.type === 'match' ? q.items.map(function () { return -1; }) : [];
+      checked = true;
+      var p = points(q, sel), m = maxPoints(q);
+      sess.res.push({ ref: ref, p: p, m: m });
+      sess.streak = p === m ? sess.streak + 1 : 0;
+      var rec = store.p[pkey(code, sess.t)] = store.p[pkey(code, sess.t)] || {};
+      rec[rkey(ref)] = p === m ? 2 : p > 0 ? 1 : 0;
+      saveStore();
+      ui.q.className = 'sheet checked';
+
+      if (q.type === 'match') {
+        rowEls.forEach(function (r, ii) {
+          var right = q.answer[ii], mine = sel[ii];
+          r.labels.forEach(function (l, oi) {
+            l.inp.disabled = true;
+            if (oi === right) l.el.className = 'ok';
+            else if (oi === mine) l.el.className = 'bad';
+          });
+          r.row.firstChild.appendChild(h('span', { class: 'mres ' + (mine === right ? 'ok' : 'bad'), lang: EN ? 'ru' : null,
+            text: mine === right ? '  ✓ верно' : '  ✗ правильно: ' + (right + 1) }));
+        });
+      } else {
+        optEls.forEach(function (o, oi) {
+          var isC = q.answer.indexOf(oi) >= 0, isS = sel.indexOf(oi) >= 0;
+          o.inp.disabled = true;
+          if (isC) o.el.className += ' ok' + (isS ? '' : ' miss');
+          else if (isS) o.el.className += ' bad';
+          if (isC || isS) o.el.appendChild(h('span', { class: 'tag ' + (isC ? 'ok' : 'bad'), lang: EN ? 'ru' : null, text: isC ? (isS ? '✓ ваш ответ' : '✓ верный ответ') : '✗ ваш ответ' }));
+        });
+      }
+
+      var cls = p === m ? 'ok' : p > 0 ? 'part' : 'bad', head, note = '';
+      if (skipped) { head = 'Решение'; note = 'Задание засчитано как нерешённое — оно вернётся, когда вы решите тему ещё раз.'; cls = 'bad'; }
+      else if (p === m) { head = 'Верно!'; note = m > 1 ? m + ' ' + plural(m, 'балл', 'балла', 'баллов') + ' из ' + m + '.' : ''; if (sess.streak >= 3) note += (note ? ' ' : '') + 'Уже ' + sess.streak + ' подряд без ошибок.'; }
+      else if (p > 0) {
+        head = 'Частично: ' + p + ' из ' + m;
+        note = q.type === 'multi' ? 'По правилам ЕНТ за одну ошибку дают 1 балл из 2.' : 'Балл даётся за каждую верно сопоставленную строку.';
+      } else {
+        head = 'Неверно';
+        note = q.type === 'multi' ? 'Больше одной ошибки — 0 баллов из 2.' : '';
+      }
+      fb.appendChild(h('div', { class: 'verdict-box ' + cls }, [h('b', { text: head }), note ? h('span', { text: note }) : null]));
+      fb.appendChild(h('div', { class: 'explain pre' }, [h('b', { text: 'Решение. ' }), q.explanation || '']));
+      skip.hidden = true;
+      main.disabled = false;
+      main.textContent = sess.i < sess.list.length - 1 ? 'Дальше' : 'Посмотреть итог';
+      main.focus();
+      updateBar();
+      typeset(fb);
+    }
+    typeset(ui.q);
+  }
+
+  function next() {
+    if (sess.i < sess.list.length - 1) {
+      sess.i++; renderItem();
+      var top = ui.q.getBoundingClientRect().top;
+      if (top < 0 || top > window.innerHeight * 0.4) window.scrollTo({ top: Math.max(0, window.scrollY + top - 120) });
+      ui.q.focus({ preventScroll: true });
+    } else finishSession();
+  }
+
+  function finishSession() {
+    if (!sess.res.length) { var s = sess.s; renderTopics(s); toTop(); return; }
+    renderSummary(); toTop();
+  }
+
+  // ---------- (d) summary ----------
+  function renderSummary() {
+    var s = sess.s, t = sess.t, res = sess.res;
+    var ok = res.filter(function (r) { return r.p === r.m; }).length;
+    var pts = 0, max = 0; res.forEach(function (r) { pts += r.p; max += r.m; });
+    var wrong = res.filter(function (r) { return r.p < r.m; }).map(function (r) { return r.ref; });
+    var ratio = ok / res.length;
+    clear(); app.appendChild(header());
+    setUrl(s.code, t.name);
+    var main = h('main', { class: 'wrap result' });
+
+    var mark = h('div', { class: 'mark', 'aria-label': ok + ' из ' + res.length + ' верно' });
+    mark.innerHTML = '<svg viewBox="0 0 210 170" aria-hidden="true"><path d="M30 92 C 22 40, 120 8, 176 40 C 214 64, 196 134, 120 150 C 60 162, 18 132, 34 84" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>';
+    mark.appendChild(h('b', { text: String(ok) }));
+    mark.appendChild(h('small', { text: 'из ' + res.length }));
+    var verdict = ratio >= 0.9 ? 'Отлично, тема получается. Вернитесь к ней через несколько дней, чтобы закрепить, или возьмите следующую.'
+      : ratio >= 0.6 ? 'Хорошая база, но ошибки ещё есть. Решите ошибки ещё раз: на ЕНТ такие задания стоят тех же баллов.'
+      : 'Эту тему стоит разобрать с преподавателем. На бесплатном уроке объясним правило и решим похожие задания вместе.';
+    var unfinished = res.length < sess.list.length ? ' Решено ' + res.length + ' из ' + sess.list.length + ' заданий темы.' : '';
+    var acts = h('div', { class: 'mark-actions' }, [
+      wrong.length ? h('button', { type: 'button', class: 'btn', onclick: function () { startTopic(s, t, 'wrong', wrong); } }, ['Решить ошибки (' + wrong.length + ')']) : null,
+      h('button', { type: 'button', class: wrong.length ? 'btn btn-ghost' : 'btn', onclick: function () { startTopic(s, t, 'all'); } }, ['Решить ещё раз']),
+      h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { renderTopics(s); toTop(); } }, ['Другая тема'])
+    ]);
+    main.appendChild(h('section', { class: 'mark-sheet grid-paper' }, [mark, h('div', { class: 'mark-side' }, [
+      h('p', { class: 'kicker', text: s.name + (sess.mode === 'wrong' ? ' · работа над ошибками' : '') }),
+      h('h1', { text: t.name + ': ' + ok + ' из ' + res.length + ' верно' }),
+      h('p', { class: 'verdict', text: (max > res.length ? 'Баллы по правилам ЕНТ: ' + pts + ' из ' + max + '. ' : '') + verdict + unfinished }),
+      acts
+    ])]));
+
+    var msg = 'Здравствуйте! Решаю тренажёр ЕНТ на сайте MUS.KZ.\nПредмет: ' + s.name + '\nТема: ' + t.name +
+      '\nРезультат: ' + ok + ' из ' + res.length + ' верно' + (max > res.length ? ' (' + pts + ' из ' + max + ' баллов)' : '') +
+      '\nХочу разобрать эту тему на бесплатном уроке.';
+    main.appendChild(h('section', { class: 'cta' }, [
+      h('h2', { text: 'Разберём эту тему на бесплатном уроке' }),
+      h('p', { text: 'Напишите преподавателю MUS.KZ в WhatsApp: тема и результат уже в сообщении. Объясним, где ошибка, и дадим похожие задания.' }),
+      h('div', { class: 'actions' }, [
+        h('a', { class: 'btn btn-apricot', href: waLink(msg), target: '_blank', rel: 'noopener' }, ['Записаться на бесплатный урок']),
+        h('a', { class: 'btn btn-line', href: CONFIG.probnikUrl }, ['Пройти полный пробник'])
+      ])
+    ]));
+
+    var nexts = s.topics.filter(function (x) { if (x === t) return false; var p = topicProgress(s.code, x); return p.ok < p.n; }).slice(0, 3);
+    if (nexts.length) {
+      var g = h('div', { class: 'topic-grid' });
+      nexts.forEach(function (x) { g.appendChild(topicCard(s, x)); });
+      main.appendChild(h('section', { class: 'next' }, [h('h2', { text: 'Что решить дальше' }), g]));
+    }
+    app.appendChild(main);
+    app.appendChild(footer());
+  }
+
+  // ---------- boot ----------
+  function boot() {
+    clear(); app.appendChild(header());
+    app.appendChild(h('main', { class: 'wrap loading' }, [h('p', { class: 'muted', text: 'Загружаем темы…' })]));
+    fetch(CONFIG.indexUrl, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('index'); return r.json(); }).then(function (j) {
+      index = j;
+      var s = subjectBy(param('s') || ''), tn = param('t');
+      if (!s) { renderHome(); return; }
+      if (tn) { var t = topicBy(s, tn); if (t) { startTopic(s, t, 'all'); return; } renderTopics(s, tn); return; }
+      renderTopics(s);
+    }).catch(function () {
+      clear(); app.appendChild(header());
+      app.appendChild(h('main', { class: 'wrap loading' }, [
+        h('p', { class: 'error', role: 'alert', text: 'Не удалось загрузить тренажёр. Проверьте интернет и обновите страницу.' }),
+        h('p', { style: 'margin-top:14px' }, [h('button', { type: 'button', class: 'btn', onclick: boot }, ['Обновить'])])
+      ]));
+    });
+  }
+  boot();
+})();
+</script>
+</body>
+</html>
