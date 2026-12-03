@@ -226,6 +226,7 @@ pre.code { margin: 0; font-family: var(--mono); font-size: 14px; line-height: 1.
 .mark-side { display: grid; gap: 10px; }
 .mark-side h1 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.15; }
 .verdict { font-size: 17px; color: var(--muted); max-width: 52ch; }
+.mark-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
 .scores { width: 100%; border-collapse: collapse; }
 .scores th, .scores td { padding: 9px 10px; border-bottom: 1px solid var(--rule); text-align: left; }
 .scores th { font-size: 13px; color: var(--muted); font-weight: 600; }
@@ -726,6 +727,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
     var waUrl = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(text + '\n\nХочу разобрать ошибки на бесплатном уроке.');
 
     var main = h('main', { class: 'wrap result' });
+    function restart() { st = null; save(); data = {}; renderStart(); window.scrollTo(0, 0); }
     var mark = h('div', { class: 'mark', 'aria-label': total + ' баллов из ' + max });
     mark.innerHTML = '<svg viewBox="0 0 210 170" aria-hidden="true"><path d="M30 92 C 22 40, 120 8, 176 40 C 214 64, 196 134, 120 150 C 60 162, 18 132, 34 84" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>';
     mark.appendChild(h('b', { text: String(total) }));
@@ -736,7 +738,8 @@ mjx-container[display="false"] { margin: 0 .08em; }
       : 'Пороговые баллы пройдены по всем предметам. Разбор ниже покажет, где ещё можно добрать баллы.';
     main.appendChild(h('section', { class: 'mark-sheet grid-paper' }, [mark, h('div', { class: 'mark-side' }, [
       h('h1', { text: (st.name ? st.name + ', ваш' : 'Ваш') + ' результат' }),
-      h('p', { class: 'verdict', text: verdict })
+      h('p', { class: 'verdict', text: verdict }),
+      h('div', { class: 'mark-actions' }, [h('button', { type: 'button', class: 'btn', onclick: restart }, ['Пройти другой вариант'])])
     ])]));
 
     var tb = h('tbody');
@@ -791,7 +794,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
     tog.addEventListener('change', function () { onlyWrong = tog.checked; drawReview(); });
     main.appendChild(h('div', { class: 'review-head' }, [h('h2', { text: 'Разбор заданий' }), h('label', { class: 'toggle', for: 'f-wrong' }, [tog, 'Только ошибки'])]));
     main.appendChild(reviewBox);
-    main.appendChild(h('div', null, [h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { st = null; save(); data = {}; renderStart(); window.scrollTo(0, 0); } }, ['Пройти другой вариант'])]));
+    main.appendChild(h('div', null, [h('button', { type: 'button', class: 'btn btn-ghost', onclick: restart }, ['Пройти другой вариант'])]));
 
     function drawReview() {
       reviewBox.textContent = '';
