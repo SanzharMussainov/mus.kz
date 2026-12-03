@@ -1,0 +1,662 @@
+{
+ "subject": "english",
+ "variant": 11,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "The Library on Wheels",
+   "text": "Every Thursday morning, an old blue bus leaves the small town of Shchuchinsk and drives along narrow country roads. It does not carry passengers. Instead, it carries more than two thousand books, a folding table and a very patient driver called Gulnara Sadykova, who is also a librarian.\nThe idea came from Gulnara herself. Five years ago she noticed that children from the villages around the town hardly ever visited the central library. The nearest village is twenty kilometres away, and most families have no time for the journey. “If the children can’t come to the books, the books must go to the children,” she told her manager.\nAt first, many people laughed at her plan. The bus was so old that nobody wanted to drive it, and the library had very little money for repairs. However, local businesses collected the money, and a group of teenagers painted the bus and built shelves inside it.\nToday the bus visits six villages a week. In each village it stays for two hours, usually near the school. Children borrow adventure stories and comics, while their grandparents often ask for newspapers and books about gardening. Gulnara also brings a few tablets so that pupils can do their homework online.\nThe project has changed more than reading habits. Teachers say that pupils who use the bus regularly write better essays and feel more confident when they speak in class. Last year one of them, a twelve-year-old girl from a tiny village, won a regional story-writing competition.\nGulnara has no plans to stop. “Next spring we are going to buy a second bus,” she says proudly. “There are still too many villages that we can’t reach.”"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Synonyms",
+   "text": "Synonym of “accurate”",
+   "options": [
+    "careless",
+    "rough",
+    "precise",
+    "distant"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Accurate — «точный», синоним — precise."
+  },
+  {
+   "type": "single",
+   "topic": "Antonyms",
+   "text": "Antonym of “guilty”",
+   "options": [
+    "ashamed",
+    "innocent",
+    "sorry",
+    "responsible"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Guilty — «виновный», антоним — innocent («невиновный»)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nAigerim takes ___ her mother: they have the same eyes and the same smile.",
+   "options": [
+    "for",
+    "after",
+    "down",
+    "up"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Take after somebody — «быть похожим (на родственника)»."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Correct article\nOur family goes to the theatre once ___ month.",
+   "options": [
+    "a",
+    "the",
+    "an",
+    "-"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В значении «в, за» (once a month, twice a week) употребляется неопределённый артикль a; перед month (согласный звук) — a, а не an."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct preposition to fill the gap\nThis old watch belongs ___ my grandfather.",
+   "options": [
+    "at",
+    "to",
+    "for",
+    "with"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Глагол belong требует предлога to: belong to somebody — «принадлежать кому-то»."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nI have ___ free time this week, so I can help you with the project.",
+   "options": [
+    "little",
+    "a few",
+    "a little",
+    "many"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Time — неисчисляемое, поэтому few/many не подходят; a little — «немного, но достаточно» (поэтому могу помочь), а little — «почти нет», что противоречит второй части."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Countable noun",
+   "options": [
+    "suggestion",
+    "weather",
+    "rice",
+    "equipment"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Suggestion — исчисляемое (a suggestion, two suggestions); weather, rice, equipment — неисчисляемые."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the word\nArman has ___ experience than his colleagues, so he often asks them for advice.",
+   "options": [
+    "fewer",
+    "less",
+    "least",
+    "littler"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Experience здесь неисчисляемое; сравнительная степень от little — less (fewer — только с исчисляемыми). После than нужна сравнительная, а не превосходная степень."
+  },
+  {
+   "type": "single",
+   "topic": "Enough / too",
+   "text": "Correct option\nThe box was ___ for me to carry, so my dad helped me.",
+   "options": [
+    "heavy enough",
+    "so heavy",
+    "enough heavy",
+    "too heavy"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Too + прилагательное + for somebody to do — «слишком… чтобы»; коробку пришлось нести папе. Enough ставится после прилагательного, а heavy enough противоречит смыслу."
+  },
+  {
+   "type": "single",
+   "topic": "Past Simple",
+   "text": "Correct form of the verb\nI ___ my grandparents in Kokshetau last weekend.",
+   "options": [
+    "have visited",
+    "visited",
+    "had visited",
+    "am visiting"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Last weekend — законченное время в прошлом, поэтому Past Simple; Present Perfect с такими маркерами не употребляется."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect",
+   "text": "Correct form of the verb\nLook! Somebody ___ the window. There is broken glass everywhere.",
+   "options": [
+    "has broken",
+    "breaks",
+    "will break",
+    "had broken"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Действие произошло, а его результат виден сейчас (стекло на полу) — Present Perfect: has broken."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nThe police have caught the thief.",
+   "options": [
+    "The thief was caught by the police.",
+    "The thief has caught by the police.",
+    "The thief is being caught by the police.",
+    "The thief has been caught by the police."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Время при переводе в пассив сохраняется: have caught (Present Perfect) → has been caught."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“I saw this film last week,” Timur said.",
+   "options": [
+    "Timur said that he had seen that film the next week.",
+    "Timur told that he had seen that film the week before.",
+    "Timur said that he has seen that film the week before.",
+    "Timur said that he had seen that film the week before."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Past Simple → Past Perfect, this → that, last week → the week before; после told обязательно дополнение (told me)."
+  },
+  {
+   "type": "single",
+   "topic": "Mixed Conditional",
+   "text": "Correct form of the verb\nIf Aliya weren’t so shy, she ___ part in the school concert last month.",
+   "options": [
+    "would take",
+    "would have taken",
+    "will take",
+    "had taken"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Смешанный тип: условие относится к настоящему (она застенчива вообще — weren’t), а следствие — к прошлому (last month): would have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI wish I ___ to your party yesterday, but I was ill.",
+   "options": [
+    "could come",
+    "can come",
+    "could have come",
+    "will come"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Сожаление о прошлом (yesterday) после wish выражается через could have + V3 (или Past Perfect)."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs",
+   "text": "Correct modal verb\nThe fire spread quickly, but all the people ___ get out of the building in time.",
+   "options": [
+    "are able to",
+    "can",
+    "were able to",
+    "must"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Речь о прошлом (spread) и об успешно выполненном действии — was/were able to («смогли, сумели»)."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of “used to”\nAre you ___ in a big city yet, or do you still miss your village?",
+   "options": [
+    "use to live",
+    "used to living",
+    "used to live",
+    "using to live"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Be used to + -ing — «привыкнуть к чему-то»: Are you used to living…?"
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nOn the way home, we stopped ___ some water because we were thirsty.",
+   "options": [
+    "buying",
+    "buy",
+    "bought",
+    "to buy"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Stop to do — «остановиться, чтобы что-то сделать»; stop doing — «перестать делать», что не подходит по смыслу."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nNothing happened while I was away, …?",
+   "options": [
+    "didn’t it",
+    "did they",
+    "did it",
+    "didn’t they"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Nothing в хвостике заменяется на it; nothing делает утверждение отрицательным, поэтому хвостик положительный: did it?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThe reason ___ he was late was a traffic jam.",
+   "options": [
+    "which",
+    "who",
+    "whose",
+    "why"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После слова reason придаточное причины вводится словом why: the reason why…"
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nTake a warm jacket ___ it gets cold in the evening.",
+   "options": [
+    "unless",
+    "although",
+    "so that",
+    "in case"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "In case — «на случай, если»: возьми куртку на случай, если вечером похолодает."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe weather in the mountains is very ___: it can change in a few minutes.",
+   "options": [
+    "unpredictably",
+    "unpredictable",
+    "predictability",
+    "predict"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После is very нужно прилагательное: un- + predict + -able = unpredictable («непредсказуемый»)."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “friendly” is …",
+   "options": [
+    "an adjective",
+    "an adverb",
+    "a noun",
+    "a verb"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Friendly — прилагательное (a friendly dog), хотя оканчивается на -ly: суффикс -ly, добавленный к существительному (friend), образует прилагательное."
+  },
+  {
+   "type": "single",
+   "topic": "Polysemantic words",
+   "text": "One word for both sentences\nWe had a picnic on the ___ of the river.\nI need to go to the ___ to get some money.",
+   "options": [
+    "shore",
+    "side",
+    "bank",
+    "office"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Многозначное слово bank: 1) берег реки, 2) банк."
+  },
+  {
+   "type": "single",
+   "topic": "Speaking norms",
+   "text": "Correct response\n— Thank you so much for helping me with the bags!\n— …",
+   "options": [
+    "Yes, please.",
+    "Help yourself.",
+    "You’re welcome.",
+    "I’m afraid not."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "На благодарность отвечают You’re welcome («пожалуйста, не за что»). Yes, please — согласие на предложение, Help yourself — «угощайтесь»."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, Gulnara started the project because …",
+   "options": [
+    "children from the villages rarely visited the central library",
+    "the central library was going to close",
+    "she wanted to sell the old bus",
+    "the village schools had no teachers"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Во втором абзаце: дети из окрестных сёл почти никогда (hardly ever) не приходили в центральную библиотеку.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the shelves inside the bus were built by …",
+   "options": [
+    "a group of teenagers",
+    "local businesses",
+    "Gulnara’s manager",
+    "the villagers’ grandparents"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В третьем абзаце: местные предприятия собрали деньги, а группа подростков покрасила автобус и сделала полки.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\n“If the children can’t come to the books, the books must go to the children.”",
+   "options": [
+    "First Conditional",
+    "Second Conditional",
+    "Third Conditional",
+    "Mixed Conditional"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Реальное условие: if + Present Simple (can’t come), в главной части — модальный глагол must + V1; это первый тип условных предложений.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “patient” in the text is …",
+   "options": [
+    "an adjective",
+    "a noun",
+    "a verb",
+    "an adverb"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В тексте a very patient driver — «очень терпеливый водитель»: слово определяет существительное, значит это прилагательное (существительное patient — «пациент» — здесь не подходит).",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Similar meaning of “hardly ever” (in the text)",
+   "options": [
+    "often",
+    "usually",
+    "always",
+    "rarely"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Hardly ever — «почти никогда», близко по значению к rarely («редко»).",
+   "context": "c1"
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If I were the mayor of our town, I would build a new swimming pool.",
+    "If we had taken the map, we would have found the lake much faster."
+   ],
+   "options": [
+    "mixed conditional",
+    "second conditional",
+    "third conditional",
+    "first conditional"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "A: нереальное условие в настоящем (were … would build) — второй тип. B: нереальное условие в прошлом (had taken … would have found) — третий тип."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Noun suffixes",
+   "items": [
+    "improve",
+    "arrive"
+   ],
+   "options": [
+    "-al",
+    "-ment",
+    "-ance",
+    "-tion"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "Improve → improvement («улучшение»), arrive → arrival («прибытие»)."
+  },
+  {
+   "type": "match",
+   "topic": "Passive voice",
+   "text": "Match the correct passive form",
+   "items": [
+    "Future Simple Passive",
+    "Present Continuous Passive"
+   ],
+   "options": [
+    "The new museum has been visited by thousands of people.",
+    "The new museum was opened last May.",
+    "The new museum is being built near the river.",
+    "The new museum will be opened in May."
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "Future Simple Passive: will be + V3 (will be opened). Present Continuous Passive: am/is/are being + V3 (is being built)."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Don’t forget to feed the cat,” Mum said to me.",
+    "“Where did you put the keys?” Dad asked me."
+   ],
+   "options": [
+    "Mum reminded me not to feed the cat.",
+    "Dad asked me where had I put the keys.",
+    "Mum reminded me to feed the cat.",
+    "Dad asked me where I had put the keys."
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "Просьба «не забудь» передаётся через remind somebody to do. В косвенном вопросе прямой порядок слов, Past Simple → Past Perfect: where I had put."
+  },
+  {
+   "type": "match",
+   "topic": "-ing / -ed adjectives",
+   "text": "Correct use of -ing, -ed adjective",
+   "items": [
+    "adjective describing a person’s feeling",
+    "adjective describing what something is like"
+   ],
+   "options": [
+    "They arrived at the station on time.",
+    "We were amazed by the view from the tower.",
+    "He walked slowly towards the door.",
+    "The view from the tower was amazing."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Прилагательные на -ed описывают чувства человека (amazed — «поражённый»), на -ing — свойство предмета (amazing — «потрясающий»)."
+  },
+  {
+   "type": "multi",
+   "topic": "Артикли",
+   "text": "Correct use of article(s)",
+   "options": [
+    "She lives in the Pavlodar.",
+    "The life is full of surprises.",
+    "Can you close the door, please?",
+    "We usually have lunch at school.",
+    "My father is a pilot.",
+    "My sister plays the tennis every Sunday."
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "Профессия — с a (a pilot); приёмы пищи и at school — без артикля; the door — конкретная дверь. Названия городов и life в общем значении употребляются без артикля; названия видов спорта (play tennis) — без артикля."
+  },
+  {
+   "type": "multi",
+   "topic": "Relative clauses",
+   "text": "Sentence(s) with a non-defining relative clause",
+   "options": [
+    "I know that she is right.",
+    "My grandmother, who is eighty, still works in her garden.",
+    "The phone which I bought yesterday doesn’t work.",
+    "We visited Aktau, where my uncle lives.",
+    "The boy who won the race is my cousin.",
+    "This is the house where I was born."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Неопределительное придаточное даёт дополнительную информацию и отделяется запятыми (…, who is eighty, …; …, where my uncle lives). В остальных — определительные придаточные без запятых или вообще не относительное придаточное."
+  },
+  {
+   "type": "multi",
+   "topic": "Gerund / infinitive",
+   "text": "Verb(s) followed by the -ing form",
+   "options": [
+    "refuse",
+    "agree",
+    "admit",
+    "practise",
+    "deny",
+    "expect"
+   ],
+   "answer": [
+    2,
+    3,
+    4
+   ],
+   "explanation": "После admit, deny, practise употребляется герундий (admit doing, deny doing, practise doing); после refuse, agree, expect — инфинитив с to."
+  },
+  {
+   "type": "multi",
+   "topic": "Modal verbs",
+   "text": "Correct Modal structure(s)\nThe museum was free yesterday, so we … buy tickets.",
+   "options": [
+    "didn’t have to",
+    "didn’t need to",
+    "mustn’t",
+    "can’t",
+    "must",
+    "had to"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Отсутствие необходимости в прошлом: didn’t have to / didn’t need to + V1. Mustn’t — запрет, had to — необходимость, can’t и must относятся к настоящему."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a chart",
+   "text": "True statement(s) according to the bar chart\nThe chart shows how many people visited Burabay National Park from 2019 to 2024.",
+   "options": [
+    "In 2024 there were 15 thousand fewer visitors than in 2023.",
+    "There were more visitors in 2021 than in 2019.",
+    "Fewer than 100 thousand people visited the park in 2022.",
+    "2023 was the year with the largest number of visitors.",
+    "In 2020 the park had half as many visitors as in 2019.",
+    "The number of visitors grew every year after 2020."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "explanation": "Максимум — 180 тыс. в 2023 г.; 60 тыс. в 2020 г. — ровно половина от 120 тыс. в 2019 г.; в 2024 г. 165 тыс., на 15 тыс. меньше, чем в 2023 г. В 2024 г. число посетителей упало, в 2021 г. (90) было меньше, чем в 2019 г. (120), а в 2022 г. было 150 тыс.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 290\" width=\"460\"><text x=\"230.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Visitors to Burabay National Park</text><line x1=\"58\" y1=\"260.0\" x2=\"445\" y2=\"260.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"265.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"58\" y1=\"205.0\" x2=\"445\" y2=\"205.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"210.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">50</text><line x1=\"58\" y1=\"150.0\" x2=\"445\" y2=\"150.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"155.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">100</text><line x1=\"58\" y1=\"95.0\" x2=\"445\" y2=\"95.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"100.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">150</text><line x1=\"58\" y1=\"40.0\" x2=\"445\" y2=\"40.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"45.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">200</text><line x1=\"58\" y1=\"35\" x2=\"58\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"260\" x2=\"445\" y2=\"260\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"72.5\" y=\"128.0\" width=\"35.5\" height=\"132.0\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"90.2\" y=\"122.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">120</text><text x=\"90.2\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2019</text><rect x=\"137.0\" y=\"194.0\" width=\"35.5\" height=\"66.0\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"154.8\" y=\"188.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">60</text><text x=\"154.8\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2020</text><rect x=\"201.5\" y=\"161.0\" width=\"35.5\" height=\"99.0\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"219.2\" y=\"155.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">90</text><text x=\"219.2\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2021</text><rect x=\"266.0\" y=\"95.0\" width=\"35.5\" height=\"165.0\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"283.8\" y=\"89.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">150</text><text x=\"283.8\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2022</text><rect x=\"330.5\" y=\"62.0\" width=\"35.5\" height=\"198.0\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"348.2\" y=\"56.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">180</text><text x=\"348.2\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2023</text><rect x=\"395.0\" y=\"78.5\" width=\"35.5\" height=\"181.5\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"412.8\" y=\"72.5\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">165</text><text x=\"412.8\" y=\"280.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2024</text><text x=\"16\" y=\"150.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 16 150.0)\">Visitors (thousands)</text></svg>"
+  }
+ ]
+}

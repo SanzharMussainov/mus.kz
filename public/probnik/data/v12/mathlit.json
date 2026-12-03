@@ -1,0 +1,176 @@
+{
+ "subject": "mathlit",
+ "variant": 12,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Дачный участок",
+   "text": "На рисунке показан план прямоугольного дачного участка. В левом верхнем углу участка стоит дом, в правом нижнем углу — огород. От дома до нижней стороны забора ведёт прямая дорожка шириной 1 м. Все углы на плане прямые. Остальная часть участка засеяна газоном.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 300\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><rect x=\"62\" y=\"40\" width=\"360\" height=\"240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><rect x=\"62\" y=\"40\" width=\"120\" height=\"96\" fill=\"currentColor\" fill-opacity=\"0.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"136\" width=\"12\" height=\"144\" fill=\"currentColor\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"1\"/><rect x=\"278\" y=\"208\" width=\"144\" height=\"72\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"122\" y=\"84\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Дом</text><text x=\"122\" y=\"102\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">10 м × 8 м</text><text x=\"350\" y=\"234\" fill=\"currentColor\" text-anchor=\"middle\" font-weight=\"bold\">Огород</text><text x=\"350\" y=\"252\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">12 м × 6 м</text><text x=\"290\" y=\"118\" fill=\"currentColor\" text-anchor=\"middle\" font-style=\"italic\">Газон</text><line x1=\"124\" y1=\"220\" x2=\"148\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"152\" y=\"216\" fill=\"currentColor\" font-size=\"13\">дорожка</text><text x=\"152\" y=\"232\" fill=\"currentColor\" font-size=\"13\">шириной 1 м</text><line x1=\"62\" y1=\"26\" x2=\"422\" y2=\"26\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"62\" y1=\"36\" x2=\"62\" y2=\"21\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"422\" y1=\"36\" x2=\"422\" y2=\"21\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"62,26 69,23 69,29\" fill=\"currentColor\"/><polygon points=\"422,26 415,23 415,29\" fill=\"currentColor\"/><text x=\"242\" y=\"21\" fill=\"currentColor\" text-anchor=\"middle\">30 м</text><line x1=\"48\" y1=\"280\" x2=\"48\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"58\" y1=\"280\" x2=\"43\" y2=\"280\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"58\" y1=\"40\" x2=\"43\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.8\"/><polygon points=\"48,280 45,273 51,273\" fill=\"currentColor\"/><polygon points=\"48,40 45,47 51,47\" fill=\"currentColor\"/><text x=\"42\" y=\"165\" fill=\"currentColor\" text-anchor=\"end\">20 м</text></g></svg>"
+  },
+  {
+   "id": "c2",
+   "title": "Обменный пункт",
+   "text": "Курсы валют в обменном пункте (в тенге за 1 единицу валюты):\n\nВалюта | Покупка | Продажа\nДоллар США | 505 | 510\nЕвро | 545 | 553\nРоссийский рубль | 5,8 | 6,2\n\n«Покупка» — курс, по которому обменный пункт покупает валюту у клиента. «Продажа» — курс, по которому обменный пункт продаёт валюту клиенту."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Площадь",
+   "text": "Какова площадь газона?",
+   "options": [
+    "448 м²",
+    "508 м²",
+    "436 м²",
+    "428 м²"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Площадь участка 30 · 20 = 600 м², дома 10 · 8 = 80 м², огорода 12 · 6 = 72 м². Дорожка идёт от дома до забора: её длина 20 − 8 = 12 м, площадь 12 м². Газон: 600 − 80 − 72 − 12 = 436 м²."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Площадь и расход материалов",
+   "text": "Для посева газона нужно 40 г семян на 1 м². Семена продаются пачками по 1 кг, одна пачка стоит 3 500 ₸. Сколько тенге придётся заплатить за семена для всего газона?",
+   "options": [
+    "61 040 ₸",
+    "59 500 ₸",
+    "66 500 ₸",
+    "63 000 ₸"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Нужно 436 · 40 = 17 440 г = 17,44 кг семян. Пачки продаются целыми, поэтому нужно 18 пачек: 18 · 3 500 = 63 000 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Периметр",
+   "text": "Огород обносят сеткой только с тех двух сторон, которые не примыкают к забору участка. Метр сетки стоит 900 ₸. Сколько тенге будет стоить сетка?",
+   "options": [
+    "32 400 ₸",
+    "16 200 ₸",
+    "21 600 ₸",
+    "10 800 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Огород стоит в углу участка: две его стороны идут вдоль забора. Сетка нужна на верхнюю сторону (12 м) и левую сторону (6 м): 18 м · 900 = 16 200 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c2",
+   "topic": "Обмен валюты",
+   "text": "Сколько тенге нужно, чтобы купить в этом обменном пункте 400 евро?",
+   "options": [
+    "221 200 ₸",
+    "218 000 ₸",
+    "204 000 ₸",
+    "202 000 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Обменный пункт продаёт евро по курсу 553 ₸: 400 · 553 = 221 200 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c2",
+   "topic": "Обмен валюты",
+   "text": "Туристка вернулась из поездки и обменяла в этом пункте оставшиеся 2 500 российских рублей на тенге. Сколько тенге она получила?",
+   "options": [
+    "14 500 ₸",
+    "15 500 ₸",
+    "1 450 ₸",
+    "1 000 ₸"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Пункт покупает рубли у клиента по курсу 5,8 ₸: 2 500 · 5,8 = 14 500 ₸."
+  },
+  {
+   "type": "single",
+   "context": "c2",
+   "topic": "Обмен валюты",
+   "text": "Арман купил в обменном пункте 200 долларов. Поездка отменилась, и в тот же день он продал эти доллары обратно в том же пункте по тем же курсам. Сколько тенге он потерял?",
+   "options": [
+    "500 ₸",
+    "1 000 ₸",
+    "2 000 ₸",
+    "5 000 ₸"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Покупка 200 долларов обошлась в 200 · 510 = 102 000 ₸, а при продаже Арман получил 200 · 505 = 101 000 ₸. Потеря 1 000 ₸."
+  },
+  {
+   "type": "single",
+   "topic": "Чтение графиков",
+   "text": "На графике показан заряд батареи телефона (в процентах) в течение дня; t — время в часах. С 7 до 13 часов телефон разряжался равномерно, а в 13 часов его поставили на зарядку. Во сколько часов телефон разрядился бы полностью, если бы его не поставили на зарядку и он продолжал разряжаться с той же скоростью?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 290\" width=\"440\"><g font-family=\"sans-serif\" font-size=\"14\"><line x1=\"44\" y1=\"30\" x2=\"44\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"44\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">7</text><line x1=\"76.9\" y1=\"30\" x2=\"76.9\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"76.9\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">8</text><line x1=\"109.8\" y1=\"30\" x2=\"109.8\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"109.8\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">9</text><line x1=\"142.7\" y1=\"30\" x2=\"142.7\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"142.7\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">10</text><line x1=\"175.6\" y1=\"30\" x2=\"175.6\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"175.6\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">11</text><line x1=\"208.5\" y1=\"30\" x2=\"208.5\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"208.5\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">12</text><line x1=\"241.5\" y1=\"30\" x2=\"241.5\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"241.5\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">13</text><line x1=\"274.4\" y1=\"30\" x2=\"274.4\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"274.4\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">14</text><line x1=\"307.3\" y1=\"30\" x2=\"307.3\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"307.3\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">15</text><line x1=\"340.2\" y1=\"30\" x2=\"340.2\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"340.2\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">16</text><line x1=\"373.1\" y1=\"30\" x2=\"373.1\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"373.1\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">17</text><line x1=\"406\" y1=\"30\" x2=\"406\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"406\" y=\"272\" fill=\"currentColor\" text-anchor=\"middle\" font-size=\"13\">18</text><line x1=\"44\" y1=\"254\" x2=\"406\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"38\" y=\"259\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">0</text><line x1=\"44\" y1=\"231.6\" x2=\"406\" y2=\"231.6\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"44\" y1=\"209.2\" x2=\"406\" y2=\"209.2\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"38\" y=\"214.2\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">20</text><line x1=\"44\" y1=\"186.8\" x2=\"406\" y2=\"186.8\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"44\" y1=\"164.4\" x2=\"406\" y2=\"164.4\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"38\" y=\"169.4\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">40</text><line x1=\"44\" y1=\"142\" x2=\"406\" y2=\"142\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"44\" y1=\"119.6\" x2=\"406\" y2=\"119.6\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"38\" y=\"124.6\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">60</text><line x1=\"44\" y1=\"97.2\" x2=\"406\" y2=\"97.2\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"44\" y1=\"74.8\" x2=\"406\" y2=\"74.8\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"38\" y=\"79.8\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">80</text><line x1=\"44\" y1=\"52.4\" x2=\"406\" y2=\"52.4\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><line x1=\"44\" y1=\"30\" x2=\"406\" y2=\"30\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-opacity=\"0.3\"/><text x=\"38\" y=\"35\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">100</text><line x1=\"44\" y1=\"254\" x2=\"406\" y2=\"254\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"44\" y1=\"254\" x2=\"44\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"44,18 40,26 48,26\" fill=\"currentColor\"/><text x=\"52\" y=\"14\" fill=\"currentColor\" font-size=\"13\">Заряд батареи, %</text><text x=\"436\" y=\"248\" fill=\"currentColor\" text-anchor=\"end\" font-size=\"13\">t, ч</text><polyline points=\"44,30 241.5,164.4 274.4,74.8 406,142\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><circle cx=\"44\" cy=\"30\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"241.5\" cy=\"164.4\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"274.4\" cy=\"74.8\" r=\"3.2\" fill=\"currentColor\"/><circle cx=\"406\" cy=\"142\" r=\"3.2\" fill=\"currentColor\"/></g></svg>",
+   "options": [
+    "в 15:00",
+    "в 16:00",
+    "в 19:00",
+    "в 17:00"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "С 7 до 13 часов заряд упал со 100 % до 40 %, то есть на 60 % за 6 часов — по 10 % в час. Оставшихся 40 % хватило бы на 4 часа: 13 + 4 = 17 часов."
+  },
+  {
+   "type": "single",
+   "topic": "Статистика",
+   "text": "У Санжара по физике оценки 5, 4, 3, 5, 4, 4. Какое наименьшее число пятёрок ему нужно получить ещё, чтобы среднее арифметическое всех его оценок стало не меньше 4,6?",
+   "options": [
+    "7",
+    "6",
+    "3",
+    "5"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сейчас сумма оценок 25. После \\(k\\) пятёрок среднее равно \\(\\frac{25 + 5k}{6 + k}\\). При \\(k = 6\\) получится \\(\\frac{55}{12} \\approx 4{,}58\\), что меньше 4,6, а при \\(k = 7\\) — \\(\\frac{60}{13} \\approx 4{,}62\\). Нужно 7 пятёрок."
+  },
+  {
+   "type": "single",
+   "topic": "Вероятность",
+   "text": "Игральный кубик бросают два раза. Какова вероятность, что шестёрка выпадет хотя бы один раз?",
+   "options": [
+    "\\(\\frac{1}{3}\\)",
+    "\\(\\frac{5}{18}\\)",
+    "\\(\\frac{11}{36}\\)",
+    "\\(\\frac{25}{36}\\)"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Всего \\(6 \\cdot 6 = 36\\) равновозможных исходов. Ни одной шестёрки — в \\(5 \\cdot 5 = 25\\) исходах, значит, хотя бы одна шестёрка — в \\(36 - 25 = 11\\). Вероятность \\(\\frac{11}{36}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Комбинаторика",
+   "text": "В столовой комплексный обед состоит из одного салата, одного горячего блюда и одного напитка. На выбор есть 3 салата, 4 горячих блюда (одно из них — рыба) и 2 напитка. Нурлан не ест рыбу. Сколько разных комплексных обедов может выбрать Нурлан?",
+   "options": [
+    "24",
+    "18",
+    "8",
+    "9"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Без рыбы остаётся 3 горячих блюда. Каждый салат можно сочетать с каждым горячим блюдом и каждым напитком: \\(3 \\cdot 3 \\cdot 2 = 18\\)."
+  }
+ ]
+}

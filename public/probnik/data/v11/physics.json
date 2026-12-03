@@ -1,0 +1,673 @@
+{
+ "subject": "physics",
+ "variant": 11,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Пружинный маятник",
+   "text": "Груз массой 0,1 кг, прикреплённый к лёгкой пружине, совершает гармонические колебания вдоль горизонтальной оси на гладкой поверхности. На рисунке показан график зависимости координаты груза от времени (координата отсчитывается от положения равновесия).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 205\" width=\"420\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"45\" y1=\"105\" x2=\"397\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"403,105 394,108.5 394,101.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"179.8\" x2=\"45\" y2=\"14.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"45,8.2 48.5,17.2 41.5,17.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"373\" y=\"124\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">t</tspan>, с</text><text x=\"54\" y=\"16.2\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">x</tspan>, см</text><line x1=\"75\" y1=\"50\" x2=\"75\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"75\" y1=\"127\" x2=\"75\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"105\" y1=\"50\" x2=\"105\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"105\" y1=\"127\" x2=\"105\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"135\" y1=\"50\" x2=\"135\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"135\" y1=\"127\" x2=\"135\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"165\" y1=\"50\" x2=\"165\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"165\" y1=\"127\" x2=\"165\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"195\" y1=\"50\" x2=\"195\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"195\" y1=\"127\" x2=\"195\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"225\" y1=\"50\" x2=\"225\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"225\" y1=\"127\" x2=\"225\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"255\" y1=\"50\" x2=\"255\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"255\" y1=\"127\" x2=\"255\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"285\" y1=\"50\" x2=\"285\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"285\" y1=\"127\" x2=\"285\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"315\" y1=\"50\" x2=\"315\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"315\" y1=\"127\" x2=\"315\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"345\" y1=\"50\" x2=\"345\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"345\" y1=\"127\" x2=\"345\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"160\" x2=\"345\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"50\" x2=\"345\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"105\" y1=\"102\" x2=\"105\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"105\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\">0,1</text><line x1=\"165\" y1=\"102\" x2=\"165\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"165\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\">0,2</text><line x1=\"225\" y1=\"102\" x2=\"225\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"225\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\">0,3</text><line x1=\"285\" y1=\"102\" x2=\"285\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"285\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\">0,4</text><line x1=\"345\" y1=\"102\" x2=\"345\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"345\" y=\"122\" text-anchor=\"middle\" fill=\"currentColor\">0,5</text><line x1=\"42\" y1=\"160\" x2=\"48\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"165\" text-anchor=\"end\" fill=\"currentColor\">−5</text><line x1=\"42\" y1=\"50\" x2=\"48\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"55\" text-anchor=\"end\" fill=\"currentColor\">5</text><text x=\"39\" y=\"110\" text-anchor=\"end\" fill=\"currentColor\">0</text><polyline points=\"45,50 46.5,50.2 48,50.7 49.5,51.5 51,52.7 52.5,54.2 54,56 55.5,58.1 57,60.5 58.5,63.2 60,66.1 61.5,69.3 63,72.7 64.5,76.3 66,80 67.5,84 69,88 70.5,92.2 72,96.4 73.5,100.7 75,105 76.5,109.3 78,113.6 79.5,117.8 81,122 82.5,126 84,130 85.5,133.7 87,137.3 88.5,140.7 90,143.9 91.5,146.8 93,149.5 94.5,151.9 96,154 97.5,155.8 99,157.3 100.5,158.5 102,159.3 103.5,159.8 105,160 106.5,159.8 108,159.3 109.5,158.5 111,157.3 112.5,155.8 114,154 115.5,151.9 117,149.5 118.5,146.8 120,143.9 121.5,140.7 123,137.3 124.5,133.7 126,130 127.5,126 129,122 130.5,117.8 132,113.6 133.5,109.3 135,105 136.5,100.7 138,96.4 139.5,92.2 141,88 142.5,84 144,80 145.5,76.3 147,72.7 148.5,69.3 150,66.1 151.5,63.2 153,60.5 154.5,58.1 156,56 157.5,54.2 159,52.7 160.5,51.5 162,50.7 163.5,50.2 165,50 166.5,50.2 168,50.7 169.5,51.5 171,52.7 172.5,54.2 174,56 175.5,58.1 177,60.5 178.5,63.2 180,66.1 181.5,69.3 183,72.7 184.5,76.3 186,80 187.5,84 189,88 190.5,92.2 192,96.4 193.5,100.7 195,105 196.5,109.3 198,113.6 199.5,117.8 201,122 202.5,126 204,130 205.5,133.7 207,137.3 208.5,140.7 210,143.9 211.5,146.8 213,149.5 214.5,151.9 216,154 217.5,155.8 219,157.3 220.5,158.5 222,159.3 223.5,159.8 225,160 226.5,159.8 228,159.3 229.5,158.5 231,157.3 232.5,155.8 234,154 235.5,151.9 237,149.5 238.5,146.8 240,143.9 241.5,140.7 243,137.3 244.5,133.7 246,130 247.5,126 249,122 250.5,117.8 252,113.6 253.5,109.3 255,105 256.5,100.7 258,96.4 259.5,92.2 261,88 262.5,84 264,80 265.5,76.3 267,72.7 268.5,69.3 270,66.1 271.5,63.2 273,60.5 274.5,58.1 276,56 277.5,54.2 279,52.7 280.5,51.5 282,50.7 283.5,50.2 285,50 286.5,50.2 288,50.7 289.5,51.5 291,52.7 292.5,54.2 294,56 295.5,58.1 297,60.5 298.5,63.2 300,66.1 301.5,69.3 303,72.7 304.5,76.3 306,80 307.5,84 309,88 310.5,92.2 312,96.4 313.5,100.7 315,105 316.5,109.3 318,113.6 319.5,117.8 321,122 322.5,126 324,130 325.5,133.7 327,137.3 328.5,140.7 330,143.9 331.5,146.8 333,149.5 334.5,151.9 336,154 337.5,155.8 339,157.3 340.5,158.5 342,159.3 343.5,159.8 345,160\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Кинематика",
+   "text": "На рисунке изображён график зависимости координаты тела, движущегося вдоль оси \\(Ox\\), от времени. Какой путь прошло тело за 6 с?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 240\" width=\"400\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"45\" y1=\"160\" x2=\"358\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"364,160 355,163.5 355,156.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"232.8\" x2=\"45\" y2=\"15.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"45,9.2 48.5,18.2 41.5,18.2\" fill=\"currentColor\" stroke=\"none\"/><text x=\"334\" y=\"179\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">t</tspan>, с</text><text x=\"54\" y=\"17.2\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">x</tspan>, м</text><line x1=\"90\" y1=\"48\" x2=\"90\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"182\" x2=\"90\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"135\" y1=\"48\" x2=\"135\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"135\" y1=\"182\" x2=\"135\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"48\" x2=\"180\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"180\" y1=\"182\" x2=\"180\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"225\" y1=\"48\" x2=\"225\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"225\" y1=\"182\" x2=\"225\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"270\" y1=\"48\" x2=\"270\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"270\" y1=\"182\" x2=\"270\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"315\" y1=\"48\" x2=\"315\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"315\" y1=\"182\" x2=\"315\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"216\" x2=\"315\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"188\" x2=\"315\" y2=\"188\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"132\" x2=\"315\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"104\" x2=\"315\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"76\" x2=\"315\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"48\" x2=\"315\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"90\" y1=\"157\" x2=\"90\" y2=\"163\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"90\" y=\"177\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"135\" y1=\"157\" x2=\"135\" y2=\"163\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"135\" y=\"177\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"180\" y1=\"157\" x2=\"180\" y2=\"163\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"180\" y=\"177\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"225\" y1=\"157\" x2=\"225\" y2=\"163\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"225\" y=\"177\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"270\" y1=\"157\" x2=\"270\" y2=\"163\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"270\" y=\"177\" text-anchor=\"middle\" fill=\"currentColor\">5</text><line x1=\"315\" y1=\"157\" x2=\"315\" y2=\"163\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"315\" y=\"177\" text-anchor=\"middle\" fill=\"currentColor\">6</text><line x1=\"42\" y1=\"216\" x2=\"48\" y2=\"216\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"221\" text-anchor=\"end\" fill=\"currentColor\">−4</text><line x1=\"42\" y1=\"188\" x2=\"48\" y2=\"188\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"193\" text-anchor=\"end\" fill=\"currentColor\">−2</text><line x1=\"42\" y1=\"132\" x2=\"48\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"137\" text-anchor=\"end\" fill=\"currentColor\">2</text><line x1=\"42\" y1=\"104\" x2=\"48\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"109\" text-anchor=\"end\" fill=\"currentColor\">4</text><line x1=\"42\" y1=\"76\" x2=\"48\" y2=\"76\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"81\" text-anchor=\"end\" fill=\"currentColor\">6</text><line x1=\"42\" y1=\"48\" x2=\"48\" y2=\"48\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"53\" text-anchor=\"end\" fill=\"currentColor\">8</text><text x=\"39\" y=\"177\" text-anchor=\"end\" fill=\"currentColor\">0</text><polyline points=\"45,132 135,48 225,48 315,216\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+   "options": [
+    "6 м",
+    "12 м",
+    "18 м",
+    "10 м"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Путь — сумма модулей изменений координаты: \\(|8-2|+0+|-4-8|=6+12=18\\) м (модуль перемещения при этом лишь 6 м)."
+  },
+  {
+   "type": "single",
+   "topic": "Свободное падение",
+   "text": "Тело свободно падает без начальной скорости. Во сколько раз путь, пройденный телом за первые 4 с падения, больше пути, пройденного за первую секунду? Сопротивлением воздуха пренебречь.",
+   "options": [
+    "4",
+    "16",
+    "7",
+    "8"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(h=\\frac{gt^2}{2}\\), поэтому путь пропорционален квадрату времени: \\(\\frac{4^2}{1^2}=16\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Движение по окружности",
+   "text": "Колесо радиусом 0,5 м катится по дороге без проскальзывания, совершая 4 оборота за 2 с. С какой скоростью движется ось колеса? Принять \\(\\pi\\approx3{,}14\\).",
+   "options": [
+    "3,14 м/с",
+    "12,56 м/с",
+    "25,12 м/с",
+    "6,28 м/с"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Частота вращения \\(\\nu=\\frac{4}{2}=2\\) об/с. При качении без проскальзывания скорость оси равна линейной скорости точек обода относительно оси: \\(v=2\\pi R\\nu=2\\cdot3{,}14\\cdot0{,}5\\cdot2=6{,}28\\) м/с."
+  },
+  {
+   "type": "single",
+   "topic": "Второй закон Ньютона",
+   "text": "На небольшое тело массой 0,5 кг, лежащее на гладкой горизонтальной поверхности, действуют три горизонтальные силы, показанные на рисунке (вид сверху). С каким ускорением движется тело?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 290 140\" width=\"290\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"110\" y1=\"105\" x2=\"204\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"210,105 201,108.5 201,101.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"110\" y1=\"105\" x2=\"76\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"70,105 79,101.5 79,108.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"110\" y1=\"105\" x2=\"110\" y2=\"31\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"110,25 113.5,34 106.5,34\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"110\" cy=\"105\" r=\"6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"206\" y=\"95\" text-anchor=\"middle\" fill=\"currentColor\">5 Н</text><text x=\"74\" y=\"95\" text-anchor=\"middle\" fill=\"currentColor\">2 Н</text><text x=\"120\" y=\"33\" text-anchor=\"start\" fill=\"currentColor\">4 Н</text></svg>",
+   "options": [
+    "10 м/с²",
+    "22 м/с²",
+    "14 м/с²",
+    "6 м/с²"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Вдоль одной прямой: \\(5-2=3\\) Н, перпендикулярно — 4 Н. Равнодействующая \\(F=\\sqrt{3^2+4^2}=5\\) Н, \\(a=\\frac{F}{m}=\\frac{5}{0{,}5}=10\\) м/с²."
+  },
+  {
+   "type": "single",
+   "topic": "Сила упругости",
+   "text": "Под действием силы 6 Н пружина удлинилась на 3 см. Какую силу нужно приложить к этой пружине, чтобы её удлинение стало 5 см?",
+   "options": [
+    "8 Н",
+    "10 Н",
+    "12 Н",
+    "3,6 Н"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Закон Гука: \\(k=\\frac{F}{x}=\\frac{6}{0{,}03}=200\\) Н/м; \\(F=kx=200\\cdot0{,}05=10\\) Н."
+  },
+  {
+   "type": "single",
+   "topic": "Закон всемирного тяготения",
+   "text": "Масса планеты в 2 раза больше массы Земли, а её радиус в 2 раза больше радиуса Земли. Чему равно ускорение свободного падения на поверхности планеты? На Земле \\(g=10\\) м/с².",
+   "options": [
+    "10 м/с²",
+    "20 м/с²",
+    "5 м/с²",
+    "2,5 м/с²"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(g=\\frac{GM}{R^2}\\): масса даёт множитель 2, радиус — множитель \\(\\frac{1}{4}\\). \\(g_{\\text{пл}}=10\\cdot\\frac{2}{4}=5\\) м/с²."
+  },
+  {
+   "type": "single",
+   "topic": "Закон сохранения импульса",
+   "text": "Мальчик массой 60 кг, бегущий со скоростью 5 м/с, догоняет тележку массой 40 кг, которая движется в том же направлении со скоростью 2 м/с, и запрыгивает на неё. С какой скоростью будет двигаться тележка с мальчиком? Трением пренебречь.",
+   "options": [
+    "3,8 м/с",
+    "3 м/с",
+    "2,2 м/с",
+    "3,5 м/с"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(m_1v_1+m_2v_2=(m_1+m_2)u\\Rightarrow u=\\frac{60\\cdot5+40\\cdot2}{100}=3{,}8\\) м/с."
+  },
+  {
+   "type": "single",
+   "topic": "Работа и мощность",
+   "text": "Насос за 10 мин поднимает 6 м³ воды на высоту 8 м. Мощность двигателя насоса 1 кВт. Чему равен КПД установки? Плотность воды 1000 кг/м³.",
+   "options": [
+    "75 %",
+    "80 %",
+    "48 %",
+    "64 %"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Полезная работа \\(A=\\rho Vgh=1000\\cdot6\\cdot10\\cdot8=480\\) кДж, затраченная энергия \\(Pt=1000\\cdot600=600\\) кДж; \\(\\eta=\\frac{480}{600}=0{,}8\\), т. е. 80 %."
+  },
+  {
+   "type": "single",
+   "topic": "Закон сохранения энергии",
+   "text": "Камень бросили вертикально вниз с высоты 15 м со скоростью 10 м/с. С какой скоростью камень упадёт на землю? Сопротивлением воздуха пренебречь.",
+   "options": [
+    "17,3 м/с",
+    "25 м/с",
+    "14,1 м/с",
+    "20 м/с"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(\\frac{mv_0^2}{2}+mgh=\\frac{mv^2}{2}\\Rightarrow v=\\sqrt{v_0^2+2gh}=\\sqrt{100+300}=20\\) м/с."
+  },
+  {
+   "type": "single",
+   "topic": "Статика",
+   "text": "Однородная балка массой 30 кг и длиной 4 м лежит горизонтально на двух опорах: опора A находится под левым концом балки, опора B — на расстоянии 1 м от правого конца (см. рисунок). С какой силой балка давит на опору B?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 125\" width=\"400\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"40\" y=\"25\" width=\"320\" height=\"12\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"40,37 28,61 52,61\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"22\" y1=\"61\" x2=\"58\" y2=\"61\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"22\" y1=\"61\" x2=\"18.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"29\" y1=\"61\" x2=\"25.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"36\" y1=\"61\" x2=\"32.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"43\" y1=\"61\" x2=\"39.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"50\" y1=\"61\" x2=\"46.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"57\" y1=\"61\" x2=\"53.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"28\" y=\"57\" text-anchor=\"end\" fill=\"currentColor\">A</text><polygon points=\"280,37 268,61 292,61\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"262\" y1=\"61\" x2=\"298\" y2=\"61\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"262\" y1=\"61\" x2=\"258.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"269\" y1=\"61\" x2=\"265.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"276\" y1=\"61\" x2=\"272.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"283\" y1=\"61\" x2=\"279.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"290\" y1=\"61\" x2=\"286.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"297\" y1=\"61\" x2=\"293.5\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"292\" y=\"57\" text-anchor=\"start\" fill=\"currentColor\">B</text><line x1=\"40\" y1=\"71\" x2=\"40\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"280\" y1=\"71\" x2=\"280\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"360\" y1=\"39\" x2=\"360\" y2=\"109\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"160\" y1=\"103\" x2=\"46\" y2=\"103\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"40,103 49,99.5 49,106.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"160\" y1=\"103\" x2=\"274\" y2=\"103\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"280,103 271,106.5 271,99.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"160\" y=\"97\" text-anchor=\"middle\" fill=\"currentColor\">3 м</text><line x1=\"320\" y1=\"103\" x2=\"286\" y2=\"103\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"280,103 289,99.5 289,106.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"320\" y1=\"103\" x2=\"354\" y2=\"103\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"360,103 351,106.5 351,99.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"320\" y=\"97\" text-anchor=\"middle\" fill=\"currentColor\">1 м</text></svg>",
+   "options": [
+    "100 Н",
+    "200 Н",
+    "150 Н",
+    "300 Н"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Сила тяжести 300 Н приложена к середине балки, в 2 м от опоры A. Правило моментов относительно A: \\(N_B\\cdot3=300\\cdot2\\Rightarrow N_B=200\\) Н (на опору A приходится 100 Н)."
+  },
+  {
+   "type": "single",
+   "topic": "Гидростатика",
+   "text": "В цилиндрический сосуд налиты вода слоем 20 см и поверх неё масло слоем 10 см (см. рисунок). Плотность воды 1000 кг/м³, масла 800 кг/м³. Какое давление оказывают жидкости на дно сосуда (без учёта атмосферного давления)?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"110\" y=\"105\" width=\"120\" height=\"100\" fill=\"currentColor\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"110\" y=\"55\" width=\"120\" height=\"50\" fill=\"currentColor\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polyline points=\"110,25 110,205 230,205 230,25\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><text x=\"170\" y=\"85\" text-anchor=\"middle\" fill=\"currentColor\">масло</text><text x=\"170\" y=\"160\" text-anchor=\"middle\" fill=\"currentColor\">вода</text><line x1=\"233\" y1=\"55\" x2=\"258\" y2=\"55\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"233\" y1=\"105\" x2=\"258\" y2=\"105\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"233\" y1=\"205\" x2=\"258\" y2=\"205\" stroke=\"currentColor\" stroke-width=\"0.8\"/><line x1=\"252\" y1=\"80\" x2=\"252\" y2=\"61\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"252,55 255.5,64 248.5,64\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"252\" y1=\"80\" x2=\"252\" y2=\"99\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"252,105 248.5,96 255.5,96\" fill=\"currentColor\" stroke=\"none\"/><text x=\"258\" y=\"85\" text-anchor=\"start\" fill=\"currentColor\">10 см</text><line x1=\"252\" y1=\"155\" x2=\"252\" y2=\"111\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"252,105 255.5,114 248.5,114\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"252\" y1=\"155\" x2=\"252\" y2=\"199\" stroke=\"currentColor\" stroke-width=\"1\"/><polygon points=\"252,205 248.5,196 255.5,196\" fill=\"currentColor\" stroke=\"none\"/><text x=\"258\" y=\"160\" text-anchor=\"start\" fill=\"currentColor\">20 см</text></svg>",
+   "options": [
+    "2800 Па",
+    "3000 Па",
+    "2000 Па",
+    "2400 Па"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Давления слоёв складываются: \\(p=\\rho_{\\text{в}}gh_{\\text{в}}+\\rho_{\\text{м}}gh_{\\text{м}}=1000\\cdot10\\cdot0{,}2+800\\cdot10\\cdot0{,}1=2000+800=2800\\) Па."
+  },
+  {
+   "type": "single",
+   "topic": "Плавание тел",
+   "text": "Деревянный брусок плавает в керосине, погрузившись в него на 0,6 своего объёма. Какая часть объёма бруска будет погружена, если он будет плавать в воде? Плотность керосина 800 кг/м³, воды 1000 кг/м³.",
+   "options": [
+    "0,6",
+    "0,75",
+    "0,52",
+    "0,48"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Условие плавания \\(\\rho V=\\rho_{\\text{ж}}V_{\\text{погр}}\\): \\(\\rho=0{,}6\\cdot800=480\\) кг/м³. В воде \\(\\frac{V_{\\text{погр}}}{V}=\\frac{480}{1000}=0{,}48\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Количество вещества",
+   "text": "Сколько атомов содержится в алюминиевой детали массой 2,7 кг? Молярная масса алюминия 0,027 кг/моль, \\(N_A=6\\cdot10^{23}\\ \\text{моль}^{-1}\\).",
+   "options": [
+    "\\(6\\cdot10^{22}\\)",
+    "\\(6\\cdot10^{24}\\)",
+    "\\(6\\cdot10^{26}\\)",
+    "\\(6\\cdot10^{25}\\)"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(\\nu=\\frac{m}{M}=\\frac{2{,}7}{0{,}027}=100\\) моль; \\(N=\\nu N_A=100\\cdot6\\cdot10^{23}=6\\cdot10^{25}\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Газовые законы",
+   "text": "На рисунке показан график перехода идеального газа постоянной массы из состояния 1 в состояние 2 в координатах \\(V\\)–\\(T\\). Как изменилось давление газа?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 235\" width=\"400\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"45\" y1=\"200\" x2=\"353.5\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"359.5,200 350.5,203.5 350.5,196.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"200\" x2=\"45\" y2=\"18.4\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"45,12.4 48.5,21.4 41.5,21.4\" fill=\"currentColor\" stroke=\"none\"/><text x=\"329.5\" y=\"219\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">T</tspan>, К</text><text x=\"54\" y=\"20.4\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">V</tspan>, л</text><line x1=\"110\" y1=\"200\" x2=\"110\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"175\" y1=\"200\" x2=\"175\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"240\" y1=\"200\" x2=\"240\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"305\" y1=\"200\" x2=\"305\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"164\" x2=\"305\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"128\" x2=\"305\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"92\" x2=\"305\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"56\" x2=\"305\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"197\" x2=\"110\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"110\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">100</text><line x1=\"175\" y1=\"197\" x2=\"175\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"175\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">200</text><line x1=\"240\" y1=\"197\" x2=\"240\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"240\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">300</text><line x1=\"305\" y1=\"197\" x2=\"305\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"305\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">400</text><line x1=\"42\" y1=\"164\" x2=\"48\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"169\" text-anchor=\"end\" fill=\"currentColor\">1</text><line x1=\"42\" y1=\"128\" x2=\"48\" y2=\"128\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"133\" text-anchor=\"end\" fill=\"currentColor\">2</text><line x1=\"42\" y1=\"92\" x2=\"48\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"97\" text-anchor=\"end\" fill=\"currentColor\">3</text><line x1=\"42\" y1=\"56\" x2=\"48\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"61\" text-anchor=\"end\" fill=\"currentColor\">4</text><text x=\"39\" y=\"217\" text-anchor=\"end\" fill=\"currentColor\">0</text><polyline points=\"175,56 305,128\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><circle cx=\"175\" cy=\"56\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"305\" cy=\"128\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"177\" y=\"48\" text-anchor=\"start\" fill=\"currentColor\">1</text><text x=\"309\" y=\"120\" text-anchor=\"start\" fill=\"currentColor\">2</text></svg>",
+   "options": [
+    "уменьшилось в 4 раза",
+    "увеличилось в 4 раза",
+    "увеличилось в 2 раза",
+    "не изменилось"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Из \\(pV=\\nu RT\\): \\(p\\sim\\frac{T}{V}\\). \\(\\frac{p_2}{p_1}=\\frac{T_2}{T_1}\\cdot\\frac{V_1}{V_2}=\\frac{400}{200}\\cdot\\frac{4}{2}=4\\)."
+  },
+  {
+   "type": "single",
+   "topic": "Плавление",
+   "text": "Кристаллическое вещество массой 0,5 кг нагревают. На рисунке показан график зависимости его температуры от полученного количества теплоты. Чему равна удельная теплота плавления вещества?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 430 235\" width=\"430\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"45\" y1=\"200\" x2=\"405.4\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"411.4,200 402.4,203.5 402.4,196.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"45\" y1=\"200\" x2=\"45\" y2=\"16\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"45,10 48.5,19 41.5,19\" fill=\"currentColor\" stroke=\"none\"/><text x=\"381.4\" y=\"219\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">Q</tspan>, кДж</text><text x=\"54\" y=\"18\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">t</tspan>, °C</text><line x1=\"87\" y1=\"200\" x2=\"87\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"129\" y1=\"200\" x2=\"129\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"171\" y1=\"200\" x2=\"171\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"213\" y1=\"200\" x2=\"213\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"255\" y1=\"200\" x2=\"255\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"297\" y1=\"200\" x2=\"297\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"339\" y1=\"200\" x2=\"339\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"170\" x2=\"339\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"140\" x2=\"339\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"110\" x2=\"339\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"80\" x2=\"339\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"50\" x2=\"339\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\"/><line x1=\"87\" y1=\"197\" x2=\"87\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"129\" y1=\"197\" x2=\"129\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"129\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">20</text><line x1=\"171\" y1=\"197\" x2=\"171\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"213\" y1=\"197\" x2=\"213\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"213\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">40</text><line x1=\"255\" y1=\"197\" x2=\"255\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"297\" y1=\"197\" x2=\"297\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"297\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">60</text><line x1=\"339\" y1=\"197\" x2=\"339\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"42\" y1=\"170\" x2=\"48\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"175\" text-anchor=\"end\" fill=\"currentColor\">20</text><line x1=\"42\" y1=\"140\" x2=\"48\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"145\" text-anchor=\"end\" fill=\"currentColor\">40</text><line x1=\"42\" y1=\"110\" x2=\"48\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"115\" text-anchor=\"end\" fill=\"currentColor\">60</text><line x1=\"42\" y1=\"80\" x2=\"48\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"85\" text-anchor=\"end\" fill=\"currentColor\">80</text><line x1=\"42\" y1=\"50\" x2=\"48\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"39\" y=\"55\" text-anchor=\"end\" fill=\"currentColor\">100</text><text x=\"39\" y=\"217\" text-anchor=\"end\" fill=\"currentColor\">0</text><polyline points=\"45,170 129,80 297,80 360,35\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/></svg>",
+   "options": [
+    "40 кДж/кг",
+    "120 кДж/кг",
+    "80 кДж/кг",
+    "160 кДж/кг"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Горизонтальный участок — плавление при 80 °C: на него ушло \\(60-20=40\\) кДж. \\(\\lambda=\\frac{Q}{m}=\\frac{40}{0{,}5}=80\\) кДж/кг."
+  },
+  {
+   "type": "single",
+   "topic": "Первый закон термодинамики",
+   "text": "При изобарном расширении одноатомный идеальный газ совершил работу 400 Дж. Какое количество теплоты получил газ?",
+   "options": [
+    "400 Дж",
+    "600 Дж",
+    "1000 Дж",
+    "1400 Дж"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "При \\(p=\\mathrm{const}\\) \\(A=\\nu R\\Delta T\\), \\(\\Delta U=\\frac{3}{2}\\nu R\\Delta T=600\\) Дж. \\(Q=\\Delta U+A=600+400=1000\\) Дж."
+  },
+  {
+   "type": "single",
+   "topic": "Закон Кулона",
+   "text": "Два одинаковых по модулю точечных заряда находятся в вакууме на расстоянии 10 см и взаимодействуют с силой 0,9 Н. Чему равен модуль каждого заряда? \\(k=9\\cdot10^9\\) Н·м²/Кл².",
+   "options": [
+    "1 мкКл",
+    "10 мкКл",
+    "0,1 мкКл",
+    "3 мкКл"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(F=\\frac{kq^2}{r^2}\\Rightarrow q=r\\sqrt{\\frac{F}{k}}=0{,}1\\cdot\\sqrt{\\frac{0{,}9}{9\\cdot10^9}}=10^{-6}\\) Кл = 1 мкКл."
+  },
+  {
+   "type": "single",
+   "topic": "Энергия конденсатора",
+   "text": "Конденсатор ёмкостью 4 мкФ, имеющий заряд \\(2\\cdot10^{-4}\\) Кл, отключили от источника и замкнули на резистор. Какое количество теплоты выделится в резисторе при полной разрядке конденсатора?",
+   "options": [
+    "10 мДж",
+    "0,4 мДж",
+    "50 мДж",
+    "5 мДж"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Вся энергия поля конденсатора переходит в теплоту: \\(Q=W=\\frac{q^2}{2C}=\\frac{(2\\cdot10^{-4})^2}{2\\cdot4\\cdot10^{-6}}=5\\cdot10^{-3}\\) Дж = 5 мДж."
+  },
+  {
+   "type": "single",
+   "topic": "Соединение проводников",
+   "text": "Чему равно сопротивление участка цепи AB, схема которого показана на рисунке? \\(R_1=2\\) Ом, \\(R_2=6\\) Ом, \\(R_3=1\\) Ом, \\(R_4=2\\) Ом.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 175\" width=\"420\" font-family=\"sans-serif\" font-size=\"14\"><circle cx=\"20\" cy=\"90\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"400\" cy=\"90\" r=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"20\" y=\"78\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"400\" y=\"78\" text-anchor=\"middle\" fill=\"currentColor\">B</text><line x1=\"24\" y1=\"90\" x2=\"64\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"110\" y1=\"90\" x2=\"150\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"64\" y=\"82\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"87\" y=\"76\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">1</tspan></text><circle cx=\"150\" cy=\"90\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"380\" cy=\"90\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"150\" y1=\"45\" x2=\"150\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"380\" y1=\"45\" x2=\"380\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"150\" y1=\"45\" x2=\"242\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"288\" y1=\"45\" x2=\"380\" y2=\"45\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"242\" y=\"37\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"265\" y=\"31\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">2</tspan></text><line x1=\"150\" y1=\"135\" x2=\"184.5\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"230.5\" y1=\"135\" x2=\"265\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"184.5\" y=\"127\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"207.5\" y=\"121\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">3</tspan></text><line x1=\"265\" y1=\"135\" x2=\"299.5\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"345.5\" y1=\"135\" x2=\"380\" y2=\"135\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"299.5\" y=\"127\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"322.5\" y=\"121\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">4</tspan></text><line x1=\"380\" y1=\"90\" x2=\"396\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+   "options": [
+    "11 Ом",
+    "2 Ом",
+    "4 Ом",
+    "8 Ом"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(R_3\\) и \\(R_4\\) соединены последовательно: 3 Ом; параллельно с \\(R_2\\): \\(\\frac{6\\cdot3}{6+3}=2\\) Ом; вместе с \\(R_1\\): \\(2+2=4\\) Ом."
+  },
+  {
+   "type": "single",
+   "topic": "Закон Ома для полной цепи",
+   "text": "Источник тока с ЭДС 12 В при подключении резистора сопротивлением 5 Ом даёт ток 2 А. Чему равна сила тока короткого замыкания этого источника?",
+   "options": [
+    "2,4 А",
+    "2 А",
+    "6 А",
+    "12 А"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "\\(I=\\frac{\\varepsilon}{R+r}\\Rightarrow r=\\frac{12}{2}-5=1\\) Ом. При коротком замыкании \\(I_{\\text{кз}}=\\frac{\\varepsilon}{r}=12\\) А."
+  },
+  {
+   "type": "single",
+   "topic": "Сила Ампера",
+   "text": "Прямой проводник с током расположен между полюсами магнита перпендикулярно плоскости рисунка; ток направлен от нас (см. рисунок). Куда направлена сила Ампера, действующая на проводник?",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 190\" width=\"300\" font-family=\"sans-serif\" font-size=\"14\"><rect x=\"95\" y=\"15\" width=\"110\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"44\" text-anchor=\"middle\" font-size=\"18\" fill=\"currentColor\">N</text><rect x=\"95\" y=\"130\" width=\"110\" height=\"45\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"150\" y=\"159\" text-anchor=\"middle\" font-size=\"18\" fill=\"currentColor\">S</text><circle cx=\"150\" cy=\"95\" r=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"88\" x2=\"157\" y2=\"102\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"143\" y1=\"102\" x2=\"157\" y2=\"88\" stroke=\"currentColor\" stroke-width=\"1.8\"/><text x=\"172\" y=\"100\" text-anchor=\"start\" font-style=\"italic\" fill=\"currentColor\">I</text></svg>",
+   "options": [
+    "вправо",
+    "вертикально вниз",
+    "от нас",
+    "влево"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Линии индукции направлены от N к S — вниз. По правилу левой руки (линии входят в ладонь, четыре пальца — по току, от нас) отогнутый большой палец показывает влево."
+  },
+  {
+   "type": "single",
+   "topic": "Электромагнитная индукция",
+   "text": "Катушка из 50 витков площадью 100 см² каждый находится в однородном магнитном поле, линии индукции которого перпендикулярны плоскости витков. Индукция поля равномерно уменьшается от 0,6 Тл до 0,2 Тл за 0,04 с. Чему равна ЭДС индукции в катушке?",
+   "options": [
+    "0,1 В",
+    "5 В",
+    "7,5 В",
+    "2,5 В"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "\\(\\varepsilon=N\\frac{\\Delta B\\cdot S}{\\Delta t}=50\\cdot\\frac{0{,}4\\cdot0{,}01}{0{,}04}=5\\) В."
+  },
+  {
+   "type": "single",
+   "topic": "Электромагнитные волны",
+   "text": "Радиолокатор послал импульс, и отражённый от самолёта сигнал вернулся через 200 мкс. На каком расстоянии от радиолокатора находится самолёт? \\(c=3\\cdot10^8\\) м/с.",
+   "options": [
+    "30 км",
+    "60 км",
+    "15 км",
+    "3 км"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сигнал проходит путь туда и обратно: \\(L=\\frac{ct}{2}=\\frac{3\\cdot10^8\\cdot2\\cdot10^{-4}}{2}=3\\cdot10^4\\) м = 30 км."
+  },
+  {
+   "type": "single",
+   "topic": "Фотоэффект",
+   "text": "Красная граница фотоэффекта для металла соответствует длине волны 330 нм. Чему равна работа выхода электронов из этого металла? \\(h=6{,}6\\cdot10^{-34}\\) Дж·с, \\(c=3\\cdot10^8\\) м/с, 1 эВ = \\(1{,}6\\cdot10^{-19}\\) Дж.",
+   "options": [
+    "6 эВ",
+    "7,5 эВ",
+    "3,75 эВ",
+    "1,9 эВ"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "\\(A=\\frac{hc}{\\lambda_{\\text{кр}}}=\\frac{6{,}6\\cdot10^{-34}\\cdot3\\cdot10^8}{3{,}3\\cdot10^{-7}}=6\\cdot10^{-19}\\) Дж \\(=\\frac{6}{1{,}6}=3{,}75\\) эВ."
+  },
+  {
+   "type": "single",
+   "topic": "Энергия связи ядра",
+   "text": "Чему примерно равна энергия связи ядра гелия \\({}^{4}_{2}\\text{He}\\)? Масса протона 1,00728 а.е.м., масса нейтрона 1,00866 а.е.м., масса ядра гелия 4,00151 а.е.м.; 1 а.е.м. соответствует энергии 931,5 МэВ.",
+   "options": [
+    "7,07 МэВ",
+    "14,1 МэВ",
+    "28,3 МэВ",
+    "56,6 МэВ"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Дефект массы \\(\\Delta m=2\\cdot1{,}00728+2\\cdot1{,}00866-4{,}00151=0{,}03037\\) а.е.м.; \\(E_{\\text{св}}=0{,}03037\\cdot931{,}5\\approx28{,}3\\) МэВ."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Механические колебания",
+   "text": "Чему равна частота колебаний груза?",
+   "options": [
+    "0,2 Гц",
+    "5 Гц",
+    "10 Гц",
+    "2,5 Гц"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "По графику период \\(T=0{,}2\\) с (между соседними максимумами); \\(\\nu=\\frac{1}{T}=5\\) Гц."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Пружинный маятник",
+   "text": "Чему равна жёсткость пружины? Принять \\(\\pi^2\\approx10\\).",
+   "options": [
+    "100 Н/м",
+    "10 Н/м",
+    "50 Н/м",
+    "1000 Н/м"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(T=2\\pi\\sqrt{\\frac{m}{k}}\\Rightarrow k=\\frac{4\\pi^2m}{T^2}=\\frac{4\\cdot10\\cdot0{,}1}{0{,}04}=100\\) Н/м."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Механические колебания",
+   "text": "Чему равна максимальная скорость груза? Принять \\(\\pi\\approx3{,}14\\).",
+   "options": [
+    "1,57 м/с",
+    "0,25 м/с",
+    "0,785 м/с",
+    "3,14 м/с"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Амплитуда \\(A=5\\) см, \\(\\omega=\\frac{2\\pi}{T}=31{,}4\\) рад/с; \\(v_{\\max}=A\\omega=0{,}05\\cdot31{,}4=1{,}57\\) м/с."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Механические колебания",
+   "text": "Чему равна полная механическая энергия колебаний груза?",
+   "options": [
+    "0,125 Дж",
+    "0,25 Дж",
+    "2,5 Дж",
+    "0,0125 Дж"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "\\(E=\\frac{kA^2}{2}=\\frac{100\\cdot0{,}05^2}{2}=0{,}125\\) Дж."
+  },
+  {
+   "type": "single",
+   "context": "c1",
+   "topic": "Механические колебания",
+   "text": "Какой путь проходит груз за 1 с?",
+   "options": [
+    "0,25 м",
+    "0,5 м",
+    "0,2 м",
+    "1 м"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "За 1 с груз совершает \\(\\frac{1}{0{,}2}=5\\) колебаний, за одно колебание проходит путь \\(4A=20\\) см. Путь \\(5\\cdot20=100\\) см = 1 м."
+  },
+  {
+   "type": "match",
+   "topic": "Равноускоренное движение",
+   "text": "Координата тела, движущегося вдоль оси \\(Ox\\), меняется по закону \\(x=10-8t+2t^2\\) (все величины в СИ). Установите соответствие между физической величиной и её значением.",
+   "items": [
+    "координата тела в момент времени 2 с",
+    "проекция скорости тела на ось \\(Ox\\) в момент времени 3 с"
+   ],
+   "options": [
+    "10 м",
+    "2 м",
+    "4 м/с",
+    "−4 м/с"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "\\(x(2)=10-16+8=2\\) м. Из уравнения \\(v_0=-8\\) м/с, \\(a=4\\) м/с², \\(v=-8+4t\\), \\(v(3)=4\\) м/с."
+  },
+  {
+   "type": "match",
+   "topic": "Электростатика",
+   "text": "Установите соответствие между физической величиной и формулой для её вычисления (\\(k\\) — коэффициент в законе Кулона, \\(q\\) — точечный заряд, \\(r\\) — расстояние от заряда до точки поля).",
+   "items": [
+    "модуль напряжённости поля точечного заряда",
+    "потенциал поля точечного заряда"
+   ],
+   "options": [
+    "\\(\\frac{kq}{r}\\)",
+    "\\(\\frac{kq}{r^2}\\)",
+    "\\(\\frac{kq^2}{r}\\)",
+    "\\(kqr\\)"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "\\(E=\\frac{kq}{r^2}\\) (В/м), \\(\\varphi=\\frac{kq}{r}\\) (В). Выражение \\(\\frac{kq^2}{r}\\) имеет размерность энергии, \\(kqr\\) — В·м."
+  },
+  {
+   "type": "match",
+   "topic": "Единицы физических величин",
+   "text": "Установите соответствие между физической величиной и её единицей в СИ.",
+   "items": [
+    "индуктивность",
+    "магнитный поток"
+   ],
+   "options": [
+    "Ф",
+    "Тл",
+    "Вб",
+    "Гн"
+   ],
+   "answer": [
+    3,
+    2
+   ],
+   "explanation": "Индуктивность измеряется в генри (1 Гн = 1 В·с/А), магнитный поток \\(\\Phi=BS\\) — в веберах (1 Вб = 1 Тл·м²). Тесла — единица индукции, фарад — электроёмкости."
+  },
+  {
+   "type": "match",
+   "topic": "Конденсатор",
+   "text": "Плоский воздушный конденсатор подключён к источнику постоянного напряжения. Не отключая источник, пространство между пластинами полностью заполнили диэлектриком с диэлектрической проницаемостью 2. Установите соответствие между физической величиной и её изменением.",
+   "items": [
+    "заряд конденсатора",
+    "напряжённость электрического поля между пластинами"
+   ],
+   "options": [
+    "не изменится",
+    "увеличится в 4 раза",
+    "увеличится в 2 раза",
+    "уменьшится в 2 раза"
+   ],
+   "answer": [
+    2,
+    0
+   ],
+   "explanation": "Напряжение задаёт источник: \\(U=\\mathrm{const}\\). Ёмкость \\(C=\\frac{\\varepsilon\\varepsilon_0S}{d}\\) выросла в 2 раза, значит, заряд \\(q=CU\\) вырос в 2 раза; напряжённость \\(E=\\frac{U}{d}\\) не изменилась."
+  },
+  {
+   "type": "match",
+   "topic": "Специальная теория относительности",
+   "text": "Космический корабль летит относительно Земли со скоростью \\(0{,}8c\\) (\\(c\\) — скорость света). Длина корабля в системе отсчёта, связанной с кораблём, 100 м. Установите соответствие между физической величиной и её значением.",
+   "items": [
+    "длина корабля в системе отсчёта, связанной с Землёй",
+    "время по земным часам, за которое по часам корабля проходит 3 ч"
+   ],
+   "options": [
+    "1,8 ч",
+    "60 м",
+    "5 ч",
+    "100 м"
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "\\(\\sqrt{1-\\frac{v^2}{c^2}}=\\sqrt{1-0{,}64}=0{,}6\\). Длина сокращается: \\(l=100\\cdot0{,}6=60\\) м; время по земным часам растягивается: \\(t=\\frac{3}{0{,}6}=5\\) ч."
+  },
+  {
+   "type": "multi",
+   "topic": "Динамика",
+   "text": "Брусок массой \\(m_1=2\\) кг лежит на горизонтальном столе и связан лёгкой нерастяжимой нитью, перекинутой через неподвижный блок, с грузом массой \\(m_2=3\\) кг (см. рисунок). Коэффициент трения бруска о стол 0,2, массой блока и трением в нём пренебречь. Систему отпускают без начальной скорости. Выберите все верные утверждения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 195\" width=\"340\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"15\" y1=\"60\" x2=\"250\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"15\" y1=\"60\" x2=\"250\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"15\" y1=\"60\" x2=\"10.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"25\" y1=\"60\" x2=\"20.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"35\" y1=\"60\" x2=\"30.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"45\" y1=\"60\" x2=\"40.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"55\" y1=\"60\" x2=\"50.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"65\" y1=\"60\" x2=\"60.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"75\" y1=\"60\" x2=\"70.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"85\" y1=\"60\" x2=\"80.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"95\" y1=\"60\" x2=\"90.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"105\" y1=\"60\" x2=\"100.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"115\" y1=\"60\" x2=\"110.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"125\" y1=\"60\" x2=\"120.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"135\" y1=\"60\" x2=\"130.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"145\" y1=\"60\" x2=\"140.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"155\" y1=\"60\" x2=\"150.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"165\" y1=\"60\" x2=\"160.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"175\" y1=\"60\" x2=\"170.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"185\" y1=\"60\" x2=\"180.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"195\" y1=\"60\" x2=\"190.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"205\" y1=\"60\" x2=\"200.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"215\" y1=\"60\" x2=\"210.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"225\" y1=\"60\" x2=\"220.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"235\" y1=\"60\" x2=\"230.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"245\" y1=\"60\" x2=\"240.8\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"250\" y1=\"60\" x2=\"250\" y2=\"188\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"95\" y=\"26\" width=\"70\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"130\" y=\"48\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">m<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">1</tspan></text><line x1=\"250\" y1=\"58\" x2=\"266\" y2=\"47\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"266\" cy=\"47\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><circle cx=\"266\" cy=\"47\" r=\"2\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"165\" y1=\"34\" x2=\"266\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"279\" y1=\"47\" x2=\"279\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"257\" y=\"125\" width=\"44\" height=\"44\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"279\" y=\"153\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">m<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">2</tspan></text></svg>",
+   "options": [
+    "Сила трения скольжения, действующая на брусок, равна 6 Н.",
+    "Если бы трения не было, ускорение грузов было бы 10 м/с².",
+    "Сила натяжения нити равна 30 Н.",
+    "Сила натяжения нити равна 14,4 Н.",
+    "Ускорение грузов равно 5,2 м/с².",
+    "За первую секунду движения грузы проходят 5,2 м."
+   ],
+   "answer": [
+    3,
+    4
+   ],
+   "explanation": "\\(a=\\frac{m_2g-\\mu m_1g}{m_1+m_2}=\\frac{30-4}{5}=5{,}2\\) м/с²; \\(T=m_2(g-a)=3\\cdot4{,}8=14{,}4\\) Н; сила трения \\(\\mu m_1g=4\\) Н; без трения \\(a=\\frac{30}{5}=6\\) м/с²; за 1 с \\(s=\\frac{at^2}{2}=2{,}6\\) м."
+  },
+  {
+   "type": "multi",
+   "topic": "Термодинамика",
+   "text": "Одноатомный идеальный газ постоянной массы совершает циклический процесс 1→2→3→4→1, график которого показан на рисунке. Выберите все верные утверждения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 235\" width=\"370\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"50\" y1=\"200\" x2=\"338.8\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"344.8,200 335.8,203.5 335.8,196.5\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"50\" y1=\"200\" x2=\"50\" y2=\"22\" stroke=\"currentColor\" stroke-width=\"1.5\"/><polygon points=\"50,16 53.5,25 46.5,25\" fill=\"currentColor\" stroke=\"none\"/><text x=\"314.8\" y=\"219\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">V</tspan>, л</text><text x=\"59\" y=\"24\" text-anchor=\"start\" fill=\"currentColor\"><tspan font-style=\"italic\">p</tspan>, кПа</text><line x1=\"112\" y1=\"155\" x2=\"112\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"112\" y1=\"155\" x2=\"50\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"112\" y1=\"65\" x2=\"112\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"112\" y1=\"65\" x2=\"50\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"236\" y1=\"65\" x2=\"236\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"236\" y1=\"65\" x2=\"50\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"236\" y1=\"155\" x2=\"236\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"236\" y1=\"155\" x2=\"50\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"0.9\" stroke-dasharray=\"4 3\"/><line x1=\"112\" y1=\"197\" x2=\"112\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"112\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">1</text><line x1=\"174\" y1=\"197\" x2=\"174\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"174\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">2</text><line x1=\"236\" y1=\"197\" x2=\"236\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"236\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">3</text><line x1=\"298\" y1=\"197\" x2=\"298\" y2=\"203\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"298\" y=\"217\" text-anchor=\"middle\" fill=\"currentColor\">4</text><line x1=\"47\" y1=\"155\" x2=\"53\" y2=\"155\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"44\" y=\"160\" text-anchor=\"end\" fill=\"currentColor\">100</text><line x1=\"47\" y1=\"110\" x2=\"53\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"44\" y=\"115\" text-anchor=\"end\" fill=\"currentColor\">200</text><line x1=\"47\" y1=\"65\" x2=\"53\" y2=\"65\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"44\" y=\"70\" text-anchor=\"end\" fill=\"currentColor\">300</text><text x=\"44\" y=\"217\" text-anchor=\"end\" fill=\"currentColor\">0</text><polyline points=\"112,155 112,65 236,65 236,155 112,155\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"112,105 115.5,114 108.5,114\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"179,65 170,68.5 170,61.5\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"236,115 232.5,106 239.5,106\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"169,155 178,151.5 178,158.5\" fill=\"currentColor\" stroke=\"none\"/><text x=\"102\" y=\"171\" text-anchor=\"middle\" fill=\"currentColor\">1</text><text x=\"102\" y=\"57\" text-anchor=\"middle\" fill=\"currentColor\">2</text><text x=\"244\" y=\"57\" text-anchor=\"middle\" fill=\"currentColor\">3</text><text x=\"244\" y=\"171\" text-anchor=\"middle\" fill=\"currentColor\">4</text></svg>",
+   "options": [
+    "Наибольшая температура газа — в состоянии 2.",
+    "За цикл газ совершает работу 400 Дж.",
+    "На участке 3→4 газ получает теплоту.",
+    "На участке 2→3 газ совершает работу 600 Дж.",
+    "На участке 1→2 газ не совершает работы.",
+    "На участке 4→1 внутренняя энергия газа увеличивается."
+   ],
+   "answer": [
+    1,
+    3,
+    4
+   ],
+   "explanation": "Работа за цикл равна площади прямоугольника: \\(200\\) кПа \\(\\cdot\\,2\\) л = 400 Дж; на 2→3 \\(A=300\\) кПа \\(\\cdot\\,2\\) л = 600 Дж; на 1→2 объём не меняется — работы нет. \\(T\\sim pV\\): наибольшая в состоянии 3; на 4→1 и 3→4 температура падает, на 3→4 газ отдаёт теплоту."
+  },
+  {
+   "type": "multi",
+   "topic": "Постоянный ток",
+   "text": "В цепи, схема которой показана на рисунке, ЭДС источника \\(\\varepsilon=9\\) В, его внутреннее сопротивление \\(r=1\\) Ом, \\(R_1=4\\) Ом, \\(R_2=6\\) Ом, \\(R_3=12\\) Ом. Выберите все верные утверждения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 200\" width=\"420\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"30\" y1=\"35\" x2=\"206\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"214\" y1=\"35\" x2=\"390\" y2=\"35\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"206\" y1=\"21\" x2=\"206\" y2=\"49\" stroke=\"currentColor\" stroke-width=\"1.8\"/><line x1=\"214\" y1=\"28\" x2=\"214\" y2=\"42\" stroke=\"currentColor\" stroke-width=\"3.5\"/><text x=\"210\" y=\"17\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">ε, r</text><line x1=\"30\" y1=\"35\" x2=\"30\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"390\" y1=\"35\" x2=\"390\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"30\" y1=\"130\" x2=\"87\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"133\" y1=\"130\" x2=\"190\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"87\" y=\"122\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"110\" y=\"116\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">1</tspan></text><circle cx=\"190\" cy=\"130\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><circle cx=\"330\" cy=\"130\" r=\"2.8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"190\" y1=\"95\" x2=\"190\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"330\" y1=\"95\" x2=\"330\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"95\" x2=\"237\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"283\" y1=\"95\" x2=\"330\" y2=\"95\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"237\" y=\"87\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"260\" y=\"81\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">2</tspan></text><line x1=\"190\" y1=\"175\" x2=\"237\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.5\"/><line x1=\"283\" y1=\"175\" x2=\"330\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"237\" y=\"167\" width=\"46\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"260\" y=\"161\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">R<tspan dy=\"4\" font-size=\"10\" font-style=\"normal\">3</tspan></text><line x1=\"330\" y1=\"130\" x2=\"390\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>",
+   "options": [
+    "КПД источника равен 75 %.",
+    "На резисторе \\(R_2\\) выделяется мощность 2 Вт.",
+    "Сила тока через источник равна 1 А.",
+    "Сила тока через резистор \\(R_3\\) равна 0,5 А.",
+    "Напряжение на резисторе \\(R_1\\) равно 4 В.",
+    "Напряжение на зажимах источника равно 9 В."
+   ],
+   "answer": [
+    2,
+    4
+   ],
+   "explanation": "\\(R_{23}=\\frac{6\\cdot12}{18}=4\\) Ом, \\(I=\\frac{9}{4+4+1}=1\\) А, \\(U_1=4\\) В, \\(U_{23}=4\\) В, \\(I_3=\\frac{4}{12}=\\frac{1}{3}\\) А, \\(P_2=\\frac{4^2}{6}\\approx2{,}7\\) Вт, \\(U=\\varepsilon-Ir=8\\) В, КПД \\(\\frac{8}{9}\\approx89\\) %."
+  },
+  {
+   "type": "multi",
+   "topic": "Линзы",
+   "text": "Предмет AB высотой 3 см расположен перпендикулярно главной оптической оси тонкой собирающей линзы с фокусным расстоянием 20 см на расстоянии 25 см от неё (см. рисунок). Выберите все верные утверждения.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 190\" width=\"420\" font-family=\"sans-serif\" font-size=\"14\"><line x1=\"10\" y1=\"100\" x2=\"410\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><line x1=\"230\" y1=\"22\" x2=\"230\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"230,21 233.5,30 226.5,30\" fill=\"currentColor\" stroke=\"none\"/><polygon points=\"230,179 226.5,170 233.5,170\" fill=\"currentColor\" stroke=\"none\"/><line x1=\"130\" y1=\"96\" x2=\"130\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"130\" y=\"120\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">F</text><line x1=\"330\" y1=\"96\" x2=\"330\" y2=\"104\" stroke=\"currentColor\" stroke-width=\"1.6\"/><text x=\"330\" y=\"120\" text-anchor=\"middle\" font-style=\"italic\" fill=\"currentColor\">F</text><line x1=\"105\" y1=\"100\" x2=\"105\" y2=\"91\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"105,85 108.5,94 101.5,94\" fill=\"currentColor\" stroke=\"none\"/><text x=\"97\" y=\"118\" text-anchor=\"middle\" fill=\"currentColor\">A</text><text x=\"95\" y=\"89\" text-anchor=\"end\" fill=\"currentColor\">B</text></svg>",
+   "options": [
+    "Изображение предмета действительное.",
+    "Изображение находится на расстоянии 1 м от линзы.",
+    "Высота изображения равна 6 см.",
+    "Изображение прямое.",
+    "Если поместить предмет на расстоянии 10 см от линзы, его изображение будет действительным.",
+    "Оптическая сила линзы равна 0,05 дптр."
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "\\(\\frac{1}{f}=\\frac{1}{20}-\\frac{1}{25}=\\frac{1}{100}\\Rightarrow f=100\\) см = 1 м > 0 — изображение действительное, перевёрнутое; \\(\\Gamma=\\frac{100}{25}=4\\), высота \\(4\\cdot3=12\\) см; \\(D=\\frac{1}{0{,}2}=5\\) дптр. При \\(d=10\\) см \\(<F\\) изображение мнимое."
+  },
+  {
+   "type": "multi",
+   "topic": "Ядерные реакции",
+   "text": "Дана ядерная реакция \\({}^{9}_{4}\\text{Be}+{}^{4}_{2}\\text{He}\\rightarrow{}^{12}_{6}\\text{C}+X\\). Выберите все верные утверждения.",
+   "options": [
+    "В ядерных реакциях сохраняются суммарный электрический заряд и суммарное число нуклонов.",
+    "Ядро \\({}^{9}_{4}\\text{Be}\\) содержит 9 нейтронов.",
+    "Заряд ядра углерода \\({}^{12}_{6}\\text{C}\\) равен \\(12e\\).",
+    "Частица \\(X\\) — нейтрон.",
+    "Ядро \\({}^{12}_{6}\\text{C}\\) содержит 6 нейтронов.",
+    "Частица \\(X\\) — протон."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "explanation": "Сохранение массового числа: \\(9+4=12+A\\Rightarrow A=1\\); заряда: \\(4+2=6+Z\\Rightarrow Z=0\\) — нейтрон. В \\({}^{12}_{6}\\text{C}\\) \\(12-6=6\\) нейтронов, заряд ядра \\(6e\\); в \\({}^{9}_{4}\\text{Be}\\) \\(9-4=5\\) нейтронов."
+  }
+ ]
+}

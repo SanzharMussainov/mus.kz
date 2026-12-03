@@ -1,0 +1,663 @@
+{
+ "subject": "english",
+ "variant": 12,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "The Weather Station in the Schoolyard",
+   "text": "When fifteen-year-old Nursultan Abenov from Pavlodar got a cheap thermometer for his birthday, he did not expect it to change his life. He hung it outside his bedroom window and began writing down the temperature three times a day. After a month he had a notebook full of numbers and one big question: why were his numbers often higher than the ones in the TV forecast?\nHis physics teacher, Mrs Kim, explained that official weather stations are usually located outside cities, where there are fewer buildings. “Cities are islands of heat,” she said. “Concrete and asphalt store warmth during the day and release it at night.”\nNursultan decided to test this idea. With the help of two classmates, he built two small weather stations from cheap parts: a temperature sensor, a wind meter made from plastic cups and a tiny computer that sent the data to a website every ten minutes. They placed one station in the schoolyard and the other in his grandfather’s garden in a village thirty kilometres away.\nThe results were surprising. On calm summer nights, the city was sometimes six degrees warmer than the village. During the day, however, the difference was much smaller, and on windy days there was almost no difference at all.\nThe project won first prize at a national science fair, and a university in Astana has invited the team to present their work. Nursultan has already been offered a place on a summer course for young scientists.\n“Science isn’t only something you read about in textbooks,” he says. “Anyone who is curious can do it, even with a thermometer that costs less than a pizza.”"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Synonyms",
+   "text": "Synonym of “brief”",
+   "options": [
+    "bright",
+    "short",
+    "heavy",
+    "loud"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Brief — «краткий, недолгий», синоним — short."
+  },
+  {
+   "type": "single",
+   "topic": "Antonyms",
+   "text": "Antonym of “arrive”",
+   "options": [
+    "reach",
+    "depart",
+    "come",
+    "enter"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Arrive — «прибывать», антоним — depart («отправляться, уезжать»)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nThe teacher asked us to hand ___ our essays by Friday.",
+   "options": [
+    "off",
+    "away",
+    "in",
+    "up"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Hand in — «сдавать (работу, документ)»."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nMy brother is … university student, and he wants to become … astronaut.",
+   "options": [
+    "an, an",
+    "a, a",
+    "the, an",
+    "a, an"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Выбор a/an зависит от первого звука: university начинается со звука [j] → a; astronaut — с гласного звука → an."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct prepositions\nThe film is based … a true story, and it was made … 2019.",
+   "options": [
+    "in, on",
+    "of, at",
+    "on, at",
+    "on, in"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Устойчивое сочетание be based on; с годом употребляется предлог in (in 2019)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\n___ student in our class has a laptop.",
+   "options": [
+    "All",
+    "Both",
+    "Many",
+    "Every"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "После every — существительное в единственном числе и глагол в единственном числе (every student has). All, both, many требуют множественного числа (all students have)."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Correct word to fill the gap\nThe school bought ___ new sports equipment last month.",
+   "options": [
+    "a",
+    "an",
+    "some",
+    "many"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Equipment — неисчисляемое существительное: с ним не употребляются a/an и many; подходит some."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nIn spring the days get ___ .",
+   "options": [
+    "more and more long",
+    "longer and longer",
+    "the longer and longer",
+    "long and longer"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Постепенное изменение выражается повтором сравнительной степени: longer and longer («всё длиннее и длиннее»); long — односложное, поэтому -er, а не more."
+  },
+  {
+   "type": "single",
+   "topic": "Enough / too",
+   "text": "Correct option\nThere is ___ sugar in this tea; I can’t drink it.",
+   "options": [
+    "too many",
+    "enough",
+    "too much",
+    "too"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Sugar — неисчисляемое, поэтому too much (too many — с исчисляемыми). Перед существительным одно too не ставится, а enough противоречит смыслу."
+  },
+  {
+   "type": "single",
+   "topic": "Causative (have something done)",
+   "text": "Correct form of the verb\nI don’t cut my hair myself. I ___ at the hairdresser’s every month.",
+   "options": [
+    "cut it",
+    "have cut it",
+    "am cutting it",
+    "have it cut"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Конструкция have something done — действие выполняет другой человек по нашей просьбе: I have it cut. Every month — регулярное действие, поэтому Present Simple."
+  },
+  {
+   "type": "single",
+   "topic": "Past Perfect",
+   "text": "Correct form of the verb\nBy the time the firefighters arrived, the neighbours ___ the fire.",
+   "options": [
+    "had already put out",
+    "have already put out",
+    "will already put out",
+    "are already putting out"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Действие завершилось до другого момента в прошлом (by the time … arrived) — Past Perfect: had put out."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nSomebody will meet you at the airport.",
+   "options": [
+    "You will meet at the airport.",
+    "You would be met at the airport.",
+    "You will be met at the airport.",
+    "You will be meeting at the airport."
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Future Simple Passive: will be + V3 (meet – met – met)."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“Please don’t park your car here,” the guard said to Marat.",
+   "options": [
+    "The guard asked Marat not to park his car there.",
+    "The guard asked Marat don’t park his car there.",
+    "The guard said Marat not to park his car there.",
+    "The guard asked Marat not parking his car there."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Просьба передаётся конструкцией ask somebody (not) to do; here → there, your → his. После said дополнение без to не ставится."
+  },
+  {
+   "type": "single",
+   "topic": "Time clauses",
+   "text": "Correct form of the verb\nI’ll phone you as soon as I ___ in Astana.",
+   "options": [
+    "will arrive",
+    "arrived",
+    "arrive",
+    "would arrive"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В придаточных времени после as soon as, when, before, after будущее время выражается Present Simple: as soon as I arrive."
+  },
+  {
+   "type": "single",
+   "topic": "It’s time",
+   "text": "Correct form of the verb\nIt’s already eleven o’clock. It’s time you ___ to bed.",
+   "options": [
+    "are going",
+    "went",
+    "will go",
+    "have gone"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После It’s time + подлежащее глагол употребляется в Past Simple, хотя речь идёт о настоящем: It’s time you went to bed."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs (deduction)",
+   "text": "Correct modal verb\nThat ___ be Aruzhan at the door: she is in Paris this week.",
+   "options": [
+    "can’t",
+    "must",
+    "should",
+    "mustn’t"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Уверенность в невозможности выражается can’t («не может быть»): Аружан сейчас в Париже. Mustn’t выражает запрет, а не вывод."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Sentence with the similar meaning\nRunning ten kilometres is not difficult for Asel; she has done it every morning for years.",
+   "options": [
+    "Asel used to run ten kilometres.",
+    "Asel is running ten kilometres.",
+    "Asel didn’t use to run ten kilometres.",
+    "Asel is used to running ten kilometres."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Be used to + -ing — «привыкнуть к чему-то». Used to + V1 означает привычку в прошлом, которой больше нет, а Асель бегает до сих пор."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nI clearly remember ___ the door, but now it’s open!",
+   "options": [
+    "to lock",
+    "lock",
+    "locking",
+    "locked"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Remember doing — «помнить, что сделал» (воспоминание о прошлом действии); remember to do — «не забыть сделать»."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nYou’d better take an umbrella, …?",
+   "options": [
+    "hadn’t you",
+    "wouldn’t you",
+    "didn’t you",
+    "don’t you"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "You’d better = you had better, поэтому в хвостике повторяется had: hadn’t you?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Correct word to fill the gap\nI didn’t understand ___ the teacher said about the test.",
+   "options": [
+    "which",
+    "what",
+    "that",
+    "who"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "What = the thing that («то, что»); which и that требуют существительного перед собой, who относится к людям."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunction\nYou can pay ___ by card or in cash.",
+   "options": [
+    "neither",
+    "either",
+    "both",
+    "whether"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Either … or — «или … или». Neither сочетается с nor, both — с and."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nArman is a very ___ driver: he has never had an accident.",
+   "options": [
+    "carefully",
+    "careful",
+    "care",
+    "careless"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Перед существительным driver нужно прилагательное; по смыслу (ни одной аварии) — careful («осторожный»), а не careless («небрежный»)."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “fast” in the sentence “Aisulu runs very fast.” is …",
+   "options": [
+    "an adjective",
+    "a noun",
+    "an adverb",
+    "a verb"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Fast здесь описывает действие (runs как?) — это наречие; форма fast одинакова у прилагательного и наречия."
+  },
+  {
+   "type": "single",
+   "topic": "Idioms",
+   "text": "Correct word to fill the gap\nDon’t worry about the test: it’s a piece of ___ .",
+   "options": [
+    "bread",
+    "pie",
+    "sugar",
+    "cake"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Идиома a piece of cake — «проще простого»."
+  },
+  {
+   "type": "single",
+   "topic": "Speaking norms",
+   "text": "Correct response\n— Sorry, I’ve broken your pencil.\n— …",
+   "options": [
+    "You’re welcome.",
+    "Never mind. I’ve got another one.",
+    "Help yourself.",
+    "With pleasure."
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "На извинение отвечают Never mind / That’s all right («ничего страшного»). You’re welcome — ответ на благодарность, Help yourself — «угощайтесь», With pleasure — согласие на просьбу."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, Nursultan’s numbers were often different from the TV forecast because …",
+   "options": [
+    "official weather stations are usually outside cities",
+    "his thermometer was broken",
+    "he measured the temperature only at night",
+    "the forecast was for another region"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Учительница объяснила, что официальные метеостанции обычно находятся за городом, а город — «остров тепла».",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the difference between the city and the village was the biggest …",
+   "options": [
+    "during the day",
+    "on windy days",
+    "in the early morning",
+    "on calm summer nights"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В четвёртом абзаце: в тихие летние ночи в городе было до шести градусов теплее; днём разница меньше, в ветреные дни её почти нет.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The verb form in “Nursultan has already been offered a place …” is …",
+   "options": [
+    "Present Perfect Passive",
+    "Past Perfect Passive",
+    "Present Perfect Continuous",
+    "Past Simple Passive"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Has been + V3 (offered) — Present Perfect Passive: место предложили Нурсултану.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Similar meaning of “release” (in the text)",
+   "options": [
+    "give off",
+    "keep",
+    "collect",
+    "absorb"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Release warmth — «отдавать тепло», близко по значению к give off. Keep, collect, absorb означают противоположное — удерживать или поглощать.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\n“Anyone who is curious can do it, even with a thermometer that costs less than a pizza.”",
+   "options": [
+    "Non-defining relative clause",
+    "Reported speech",
+    "Defining relative clause",
+    "Second Conditional"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Who is curious уточняет, о ком идёт речь (любой, кто любознателен), и не отделяется запятыми — это определительное придаточное.",
+   "context": "c1"
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If I spoke French, I would have understood the film yesterday.",
+    "If plants don’t get enough light, they turn yellow."
+   ],
+   "options": [
+    "zero conditional",
+    "third conditional",
+    "first conditional",
+    "mixed conditional"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "A: условие в настоящем (spoke — не говорю по-французски вообще), следствие в прошлом (would have understood yesterday) — смешанный тип. B: общая закономерность, Present Simple в обеих частях — нулевой тип."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Suffixes for people (professions)",
+   "items": [
+    "piano",
+    "music"
+   ],
+   "options": [
+    "-ist",
+    "-ian",
+    "-er",
+    "-ee"
+   ],
+   "answer": [
+    0,
+    1
+   ],
+   "explanation": "Piano → pianist («пианист»), music → musician («музыкант»)."
+  },
+  {
+   "type": "match",
+   "topic": "Future forms",
+   "text": "Match the use of the future form to the sentence",
+   "items": [
+    "a decision made at the moment of speaking",
+    "a plan made before the moment of speaking"
+   ],
+   "options": [
+    "Look at those dark clouds! It’s going to rain.",
+    "— It’s cold in here. — I’ll close the window.",
+    "I think robots will do most of the housework in the future.",
+    "We’re going to paint the kitchen next weekend."
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Will — спонтанное решение в момент речи (I’ll close the window). Be going to — заранее обдуманное намерение, план (We’re going to paint). Going to rain — прогноз по признакам, robots will — предположение о будущем."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“You must wear a helmet,” the instructor said to me.",
+    "“Did you enjoy the trip?” Grandma asked us."
+   ],
+   "options": [
+    "Grandma asked us did we enjoy the trip.",
+    "Grandma asked us if we had enjoyed the trip.",
+    "The instructor told me that I must to wear a helmet.",
+    "The instructor told me that I had to wear a helmet."
+   ],
+   "answer": [
+    3,
+    1
+   ],
+   "explanation": "Must в косвенной речи передаётся через had to (после must частица to не нужна). Общий вопрос вводится if/whether с прямым порядком слов, Past Simple → Past Perfect."
+  },
+  {
+   "type": "match",
+   "topic": "Collocations",
+   "text": "Match the verb to the words it goes with",
+   "items": [
+    "make",
+    "do"
+   ],
+   "options": [
+    "homework, the shopping, exercise",
+    "a mistake, a decision, a noise",
+    "a photo, a shower, a seat",
+    "attention, a visit, a compliment"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "Make a mistake / a decision / a noise; do homework / the shopping / exercise. С остальными сочетаются take (a photo, a shower, a seat) и pay (attention, a visit, a compliment)."
+  },
+  {
+   "type": "multi",
+   "topic": "Reported speech",
+   "text": "Correct sentence(s) in Reported Speech",
+   "options": [
+    "He asked me where have I put his book.",
+    "He asked if could he borrow my pen.",
+    "She said me that she was busy.",
+    "She asked me how old I was.",
+    "The coach told us not to give up.",
+    "Our guide told us that the museum was closed on Mondays."
+   ],
+   "answer": [
+    3,
+    4,
+    5
+   ],
+   "explanation": "В косвенном вопросе прямой порядок слов без do (where I had put, if he could borrow); после said дополнение без to не ставится (said that / told me that); отрицательная просьба — told us not to do."
+  },
+  {
+   "type": "multi",
+   "topic": "Множественное число",
+   "text": "Irregular plural form(s)",
+   "options": [
+    "mice",
+    "boxes",
+    "cities",
+    "children",
+    "geese",
+    "toys"
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "explanation": "Mouse → mice, child → children, goose → geese — неправильные формы. Boxes, toys, cities образованы по правилам (-es, -s, y → ies)."
+  },
+  {
+   "type": "multi",
+   "topic": "Future Perfect",
+   "text": "Correct form(s) of the verb\nBy next March, my mother … at this hospital for twenty years.",
+   "options": [
+    "will have been working",
+    "is working",
+    "had worked",
+    "will work",
+    "has worked",
+    "will have worked"
+   ],
+   "answer": [
+    0,
+    5
+   ],
+   "explanation": "By next March + for twenty years — действие продлится до момента в будущем: Future Perfect (will have worked) или Future Perfect Continuous (will have been working)."
+  },
+  {
+   "type": "multi",
+   "topic": "Степени сравнения",
+   "text": "Correct form(s) of adjectives",
+   "options": [
+    "This road is the more dangerous in the region.",
+    "Your essay is better than mine.",
+    "He is more older than his brother.",
+    "Bus tickets are less expensive than train tickets.",
+    "This is the most cheap hotel in the city.",
+    "It was the worst storm of the year."
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": "Good → better, bad → the worst, less expensive — верные формы. Правильно: the cheapest (односложное), older (без more), the most dangerous (превосходная степень при сравнении с группой)."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a table",
+   "text": "True statement(s) according to the table",
+   "options": [
+    "Pavlodar will be the coldest city on every day.",
+    "In Astana the temperature will rise every day from Monday to Thursday.",
+    "On Wednesday it will be warmer in Almaty than in Aktau.",
+    "In Almaty it will be warmer on Thursday than on Monday.",
+    "Shymkent will be the warmest city on every day.",
+    "In Aktau the temperature will be the same on Monday and Tuesday."
+   ],
+   "answer": [
+    2,
+    4,
+    5
+   ],
+   "explanation": "Шымкент — самый тёплый город во все дни (24, 25, 23, 26); в Актау в понедельник и вторник по +16; в среду в Алматы +21, в Актау +19. В четверг самый холодный город — Астана (+11), а не Павлодар; в Астане в среду похолодает до +9; в Алматы в четверг +17 — холоднее, чем в понедельник (+18).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 452 198\" width=\"452\"><text x=\"226.0\" y=\"20.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Weather forecast: daytime temperature, °C</text><rect x=\"10\" y=\"34\" width=\"432\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"10\" y1=\"34\" x2=\"442\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"60\" x2=\"442\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"442\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"442\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"442\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"442\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"190\" x2=\"442\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"10\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"120\" y1=\"34\" x2=\"120\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"196\" y1=\"34\" x2=\"196\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"272\" y1=\"34\" x2=\"272\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"362\" y1=\"34\" x2=\"362\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"442\" y1=\"34\" x2=\"442\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"65.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">City</text><text x=\"158.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Monday</text><text x=\"234.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Tuesday</text><text x=\"317.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Wednesday</text><text x=\"402.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Thursday</text><text x=\"65.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Astana</text><text x=\"158.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+12</text><text x=\"234.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+15</text><text x=\"317.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+9</text><text x=\"402.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+11</text><text x=\"65.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Almaty</text><text x=\"158.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+18</text><text x=\"234.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+20</text><text x=\"317.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+21</text><text x=\"402.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+17</text><text x=\"65.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Shymkent</text><text x=\"158.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+24</text><text x=\"234.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+25</text><text x=\"317.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+23</text><text x=\"402.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+26</text><text x=\"65.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Pavlodar</text><text x=\"158.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+10</text><text x=\"234.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+13</text><text x=\"317.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+8</text><text x=\"402.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+12</text><text x=\"65.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Aktau</text><text x=\"158.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+16</text><text x=\"234.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+16</text><text x=\"317.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+19</text><text x=\"402.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">+18</text></svg>"
+  }
+ ]
+}
