@@ -7,6 +7,8 @@ from fastapi import HTTPException
 from .models import User
 
 hasher = PasswordHasher()
+# Checked when the email is unknown, so a login takes the same time whether or not the account exists.
+DUMMY_HASH = hasher.hash(secrets.token_urlsafe(32))
 
 
 def hash_password(password):

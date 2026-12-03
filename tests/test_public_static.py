@@ -47,10 +47,15 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     for route in ('/math/', '/russian/'):
         response = client.get(route, follow_redirects=False)
         assert response.status_code == 301 and response.headers['location'] == '/'
-    probnik = client.get('/probnik/')
-    assert probnik.status_code == 200 and 'Пробник ЕНТ' in probnik.text
-    assert client.get('/probnik/data/v01/math.json').status_code == 200
-    assert "english:" in probnik.text and "География и английский язык" in probnik.text
+    from app.public_pages import SITE_URL
+    for route, target in (('/probnik/', '/probnik/'), ('/probnik', '/probnik/'), ('/trenazher/?s=math&t=x', '/trenazher/?s=math&t=x'),
+                          ('/kalkulyator/', '/kalkulyator/'), ('/zadacha-dnya/', '/zadacha-dnya/'),
+                          ('/probnik/data/v01/math.json', '/probnik/data/v01/math.json')):
+        response = client.get(route, follow_redirects=False)
+        assert response.status_code == 302 and response.headers['location'] == SITE_URL + target
+    from scripts.build_public import ROOT
+    probnik = (ROOT/'public/probnik/index.html').read_text(encoding='utf-8')
+    assert 'Пробник ЕНТ' in probnik and "english:" in probnik and "География и английский язык" in probnik
     monkeypatch.delenv('PUBLIC_CONTENT_URL', raising=False)
     build('https://cabinet.example.com', tmp_path)
     landing = (tmp_path/'index.html').read_text(encoding='utf-8')

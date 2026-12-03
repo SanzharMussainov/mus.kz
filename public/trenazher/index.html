@@ -348,7 +348,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
     return el;
   }
   function raw(tag, cls, html) { var el = document.createElement(tag); el.className = cls; el.innerHTML = html; return el; }
-  function isSvg(s) { return typeof s === 'string' && /^\s*<svg[\s>]/.test(s) && !/<script|\son\w+\s*=|href/i.test(s); }
+  function isSvg(s) { return typeof s === 'string' && /^\s*<svg[\s>]/.test(s) && !/<script|<foreignobject|<iframe|<object|<embed|srcdoc|[\s\/\"']on\w+\s*=|href|javascript:/i.test(s); }
   function figure(svg) { return isSvg(svg) ? raw('div', 'figure', svg) : null; }
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function clear() { app.textContent = ''; }

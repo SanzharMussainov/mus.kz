@@ -9,7 +9,7 @@ from fastapi.responses import RedirectResponse, FileResponse
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from starlette.middleware.sessions import SessionMiddleware
-from sqlalchemy import select, func
+from sqlalchemy import select, func, delete
 from sqlalchemy.exc import IntegrityError
 from .db import get_db, now
 from .models import *
@@ -27,12 +27,51 @@ ZONE = ZoneInfo('Asia/Qyzylorda')
 SECRET = os.getenv('SECRET_KEY', '')
 if len(SECRET) < 32 or SECRET.startswith('REPLACE_'):
     raise RuntimeError('Задайте SECRET_KEY: случайная строка минимум 32 символа.')
-app = FastAPI(title='mus.kz', docs_url=None, redoc_url=None)
+MAX_BODY = 11*1024*1024
+LEADS_PER_HOUR = 20
+
+
+class BodyLimit:
+    """Apply the size limit to chunked bodies too: they carry no Content-Length to check."""
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope['type'] != 'http':
+            return await self.app(scope, receive, send)
+        received = 0
+        async def limited_receive():
+            nonlocal received
+            message = await receive()
+            if message['type'] == 'http.request':
+                received += len(message.get('body', b''))
+                if received > MAX_BODY:
+                    raise HTTPException(413, 'Размер запроса превышает 11 МБ.')
+            return message
+        await self.app(scope, limited_receive, send)
+
+
+# No public API schema: it listed every cabinet route for anyone.
+app = FastAPI(title='mus.kz', docs_url=None, redoc_url=None, openapi_url=None)
+# Added first, so it runs innermost and its 413 goes through the normal error page.
+app.add_middleware(BodyLimit)
 app.add_middleware(SessionMiddleware, secret_key=SECRET, same_site='lax', https_only=os.getenv('COOKIE_SECURE','false').lower() == 'true', max_age=43200)
 app.mount('/static', StaticFiles(directory=ROOT/'static'), name='static')
-PROBNIK_DIR = ROOT.parent/'public'/'probnik'
-if PROBNIK_DIR.is_dir():
-    app.mount('/probnik', StaticFiles(directory=PROBNIK_DIR, html=True), name='probnik')
+# The free tools (practice test, trainer, calculator, task of the day) are served by the public
+# static site. The cabinet's strict CSP blocks their inline scripts, so send visitors there.
+from .public_pages import SITE_URL
+TOOL_PAGES = ('probnik', 'trenazher', 'kalkulyator', 'zadacha-dnya')
+
+
+def tool_redirect(request: Request):
+    tool, _, rest = request.url.path.strip('/').partition('/')
+    query = ('?' + request.url.query) if request.url.query else ''
+    return RedirectResponse(f'{SITE_URL}/{tool}/{rest}{query}', 302)
+
+
+for _tool in TOOL_PAGES:
+    app.add_api_route(f'/{_tool}', tool_redirect, methods=['GET', 'HEAD'], include_in_schema=False)
+    app.add_api_route(f'/{_tool}/{{rest:path}}', tool_redirect, methods=['GET', 'HEAD'], include_in_schema=False)
 templates = Jinja2Templates(directory=ROOT/'templates')
 templates.env.filters['date'] = lambda d: d.astimezone(ZONE).strftime('%d.%m.%Y · %H:%M') if d else '—'
 templates.env.filters['localinput'] = lambda d: d.astimezone(ZONE).strftime('%Y-%m-%dT%H:%M') if d else ''
@@ -45,7 +84,10 @@ templates.env.globals['getattr'] = getattr
 
 @app.middleware('http')
 async def security_headers(request, call_next):
-    if int(request.headers.get('content-length','0') or 0) > 11*1024*1024:
+    length = request.headers.get('content-length','0') or '0'
+    if not length.isdigit():
+        return templates.TemplateResponse(request=request, name='error.html', context={'error':'Некорректный размер запроса.'}, status_code=400)
+    if int(length) > MAX_BODY:
         return templates.TemplateResponse(request=request, name='error.html', context={'error':'Размер запроса превышает 11 МБ.'}, status_code=413)
     response = await call_next(request)
     response.headers['X-Content-Type-Options'] = 'nosniff'
@@ -53,7 +95,12 @@ async def security_headers(request, call_next):
     response.headers['Referrer-Policy'] = 'same-origin'
     response.headers['Cache-Control'] = 'no-store'
     response.headers['Content-Security-Policy'] = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    # Browsers ignore HSTS on plain-HTTP responses, so local development is unaffected.
+    response.headers['Strict-Transport-Security'] = 'max-age=31536000'
+    response.headers['Permissions-Policy'] = 'camera=(), microphone=(), geolocation=(), payment=()'
+    response.headers['Cross-Origin-Opener-Policy'] = 'same-origin'
     return response
+
 
 
 def render(request, db, name, **context):
@@ -118,6 +165,10 @@ async def apply(request: Request, db=Depends(get_db)):
     last = request.session.get('lead_at',0)
     if now().timestamp()-last < 60:
         raise ValueError('Заявка уже отправлена. Повторить можно через минуту.')
+    # The per-visitor limit above lives in the visitor's own cookie; this one cannot be reset by dropping it.
+    recent=db.scalar(select(func.count()).select_from(Lead).where(Lead.created_at > now()-timedelta(hours=1)).execution_options(include_deleted=True))
+    if recent >= LEADS_PER_HOUR:
+        raise ValueError('Сейчас слишком много заявок. Напишите нам в WhatsApp или Telegram.')
     group_id=int(form['group_id']) if form.get('group_id') else None
     if group_id:
         group=get_or_404(db,Group,group_id)
@@ -142,7 +193,10 @@ async def login(request: Request, db=Depends(get_db)):
     if failures >= 8:
         raise HTTPException(429,'Слишком много попыток. Повторите через 15 минут.')
     user=db.scalar(select(User).where(User.email==email))
-    if not user or not user.active or not verify(str(form.get('password',''))[:200],user.password_hash):
+    # Always run one Argon2 check so the response time does not reveal which emails have accounts.
+    valid=verify(str(form.get('password',''))[:200],user.password_hash if user else DUMMY_HASH)
+    if not user or not user.active or not valid:
+        db.execute(delete(LoginFailure).where(LoginFailure.created_at < now()-timedelta(days=1)))
         db.add(LoginFailure(key=key)); db.commit()
         raise ValueError('Неверный email или пароль.')
     request.session.clear(); request.session['user_id']=user.id; request.session['auth_stamp']=auth_stamp(user)
