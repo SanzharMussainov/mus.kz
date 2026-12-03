@@ -17,12 +17,6 @@
 .ent-board-link{align-self:flex-start;background:var(--apricot);color:#0f2c59;font-weight:700;padding:11px 18px;border-radius:10px}
 .ent-board-link:hover{background:#ffc68a;color:#0f2c59}
 
-.ent-courses{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
-.ent-courses .card{display:flex;flex-direction:column}
-.ent-courses .course-number{margin:0 0 10px;color:var(--subject);font-size:46px;font-weight:600;line-height:1.1;letter-spacing:-1px}
-.ent-courses .price-value{margin-top:auto}
-.ent-featured{outline:3px solid var(--apricot);outline-offset:-3px}
-.ent-small{font-size:13px!important;margin:0}
 .ent-note{margin-top:8px;font-size:14px;color:#52677a;max-width:70ch}
 
 
@@ -32,5 +26,34 @@
 .ent-teacher-prices{margin:18px 0;padding:14px 16px;border-radius:10px;background:var(--wash)}
 .ent-photo-placeholder{display:grid;place-items:center;background:#173e79;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:24px 24px}
 .ent-photo-placeholder span{font-family:'Caveat','Segoe Print','Comic Sans MS',cursive;font-size:160px;line-height:1;color:var(--apricot);transform:rotate(-5deg)}
-.ent-price-ask{margin-top:28px;padding:24px 28px;border-radius:14px;background:#fff;border:2px solid var(--apricot);display:flex;flex-direction:column;gap:16px}
+.ent-catalog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px;align-items:stretch}
+.ent-catalog .card{margin:0}
+.ent-group{padding:24px 24px 18px}
+.ent-group-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 12px!important;font-weight:700;font-size:15px;color:var(--subject)}
+.ent-group-meta{font-size:12.5px;font-weight:600;color:#52677a;background:var(--wash);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.ent-course-list{list-style:none;margin:0;padding:0}
+.ent-course-list li{display:flex;gap:14px;align-items:center;padding:11px 0;border-top:1px solid #e3ebf6}
+.ent-course-list li:first-child{border-top:0}
+.ent-sym{flex:0 0 42px;height:42px;border-radius:11px;background:var(--wash);color:var(--subject);display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:-.02em}
+.ent-course-list b{display:block;font-size:16px;line-height:1.3;color:#172d4d}
+.ent-course-list small{display:block;font-size:13px;line-height:1.4;color:#52677a}
+.ent-group-dark{background:#173e79!important;border-color:#173e79!important;box-shadow:10px 10px 0 var(--apricot)!important;
+  background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px)!important;background-size:24px 24px!important}
+.ent-group-dark .ent-group-head{color:#fff}
+.ent-group-dark .ent-group-meta{background:var(--apricot);color:#0f2c59}
+.ent-group-dark .ent-course-list li{border-top-color:#ffffff26}
+.ent-group-dark .ent-course-list b{color:#fff}
+.ent-group-dark .ent-course-list small{color:#c9d6ea}
+.ent-group-dark .ent-sym{background:#ffffff1a;color:#fff}
+.ent-group-dark .ent-course-star .ent-sym{background:var(--apricot);color:#0f2c59}
 .ent-price-ask p{margin:0}
+@media(max-width:700px){.ent-group-dark{box-shadow:6px 6px 0 var(--apricot)!important}}
+.ent-price-ask{padding:20px 24px;border-radius:12px;background:#fff;border:2px solid var(--apricot);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.ent-price-ask .ent-cta-actions{gap:10px}
+@media(min-width:960px){.ent-catalog{grid-template-columns:repeat(3,minmax(0,1fr))}.ent-catalog>.ent-group:nth-child(1),.ent-catalog>.ent-group:nth-child(3){grid-row:span 2}}
+.ent-group{display:flex;flex-direction:column}
+.ent-group-note{margin:auto 0 0!important;padding-top:16px;font-size:13px!important;line-height:1.45;color:#52677a}
+.ent-group-dark .ent-group-note{color:#dfe8f7!important;border-top:1px dashed #ffffff40;margin-top:16px!important}
+.ent-nowrap{white-space:nowrap}
+.ent-group-head{line-height:1.3!important}
+@media(max-width:700px){.ent-group{padding:20px 18px 14px}.ent-sym{flex-basis:38px;height:38px}}

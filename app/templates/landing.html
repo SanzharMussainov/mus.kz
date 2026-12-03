@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% block title %}Подготовка к ЕНТ онлайн · MUS.KZ{% endblock %}
-{% block head %}<link rel="stylesheet" href="/static/ent.css?v=3"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, информатике, английскому языку, истории Казахстана и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/ent.css?v=7"><meta name="description" content="Онлайн-школа MUS.KZ: подготовка к ЕНТ по математике, физике, информатике, английскому языку, истории Казахстана и математической грамотности. Живые уроки в группах, пробник ЕНТ каждую неделю.">{% endblock %}
 {% block public %}
 <section class="hero section ent-hero">
   <div>
@@ -32,21 +32,24 @@
     <h2>Курсы</h2>
     <p>Оплата помесячно. Первый урок бесплатно.</p>
   </div>
-  <div class="cards ent-courses">
-    {% for c in courses %}
-    <article class="card course-card{% if c.featured %} ent-featured{% endif %}">
-      <p class="course-number" aria-hidden="true">{{c.symbol}}</p>
-      <h3>{{c.title}}</h3>
-      <p>{{c.text}}</p>
-      <p class="price-value ent-small">{{c.lessons}}</p>
-    </article>
+  <div class="ent-catalog">
+    {% for g in course_groups %}
+    <div class="card ent-group{% if g.dark %} ent-group-dark{% endif %}">
+      <p class="ent-group-head"><span>{{g.title}}</span><span class="ent-group-meta">{{g.meta}}</span></p>
+      <ul class="ent-course-list">
+        {% for c in g.courses %}
+        <li{% if c.featured %} class="ent-course-star"{% endif %}><span class="ent-sym" aria-hidden="true">{{c.symbol}}</span><span><b>{{c.name}}</b><small>{{c.short}}</small></span></li>
+        {% endfor %}
+      </ul>
+      {% if g.note %}<p class="ent-group-note">{{g.note}}</p>{% endif %}
+    </div>
     {% endfor %}
-  </div>
-  <div class="ent-price-ask">
-    <p><strong>Цены и скидки</strong> — в нашем Telegram-канале или в WhatsApp: <a href="{{whatsapp_url}}" target="_blank" rel="noopener noreferrer">{{whatsapp_phone}}</a>. Ответим и подберём курс под ваш профиль.</p>
+    <div class="ent-price-ask">
+    <p><strong>Цены и скидки</strong> — в WhatsApp <a class="ent-nowrap" href="{{whatsapp_url}}" target="_blank" rel="noopener noreferrer">{{whatsapp_phone}}</a> или в Telegram-канале.</p>
     <div class="ent-cta-actions">
-      <a class="button" href="{{whatsapp_url}}" target="_blank" rel="noopener noreferrer">Узнать цены в WhatsApp</a>
-      <a class="button outline" href="{{telegram_url}}" target="_blank" rel="noopener noreferrer">Telegram-канал</a>
+      <a class="button" href="{{whatsapp_url}}" target="_blank" rel="noopener noreferrer">Узнать цены</a>
+      <a class="button outline" href="{{telegram_url}}" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
     </div>
   </div>
 </section>

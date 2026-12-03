@@ -54,7 +54,7 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     monkeypatch.delenv('PUBLIC_CONTENT_URL', raising=False)
     build('https://cabinet.example.com', tmp_path)
     landing = (tmp_path/'index.html').read_text(encoding='utf-8')
-    for text in ('https://wa.me/77771102585?text=', 'Узнать цены в WhatsApp', '+7 777 110 25 85', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
+    for text in ('https://wa.me/77771102585?text=', '+7 777 110 25 85', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
                  'https://t.me/+XStYs5VgwLRmOTcy', 'href="/probnik/"', 'theme-ent',
                  'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу',
                  'Айым', 'IELTS 7', 'Английский язык', 'Информатика', 'История Казахстана', 'Ислам', 'Ахметбек', 'Всё в одном'):

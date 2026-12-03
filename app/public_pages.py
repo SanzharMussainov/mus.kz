@@ -51,12 +51,40 @@ def courses():
                  review_label=price_label(c['price'] - REVIEW_DISCOUNT)) for c in COURSES]
 
 
+# Compact catalogue on the home page: courses grouped, one short line each.
+COURSE_GROUPS = [
+    dict(title='Профильные предметы', meta='12 уроков в месяц',
+         items=('Профильная математика', 'Физика', 'Информатика', 'Английский язык')),
+    dict(title='Для всех профилей', meta='8 уроков в месяц',
+         items=('История Казахстана', 'Математическая грамотность')),
+    dict(title='Пакеты', meta='выгоднее', dark=True,
+         note='В любой курс входят пробник ЕНТ каждую неделю, записи уроков и проверка домашки.',
+         items=('Пакет из двух профильных', 'Всё в одном')),
+]
+COURSE_SHORT = {
+    'Профильная математика': ('Математика', 'Алгебра, функции, производная, геометрия'),
+    'Физика': ('Физика', 'Механика, электричество, оптика, графики'),
+    'Информатика': ('Информатика', 'Python, логика, системы счисления'),
+    'Английский язык': ('Английский язык', 'Грамматика, лексика, тексты и диаграммы'),
+    'История Казахстана': ('История Казахстана', 'Периоды, даты, личности, источники'),
+    'Математическая грамотность': ('Мат. грамотность', 'Проценты, диаграммы, задачи из жизни'),
+    'Пакет из двух профильных': ('Два профильных', 'Мат+физ, мат+гео, мат+инф или гео+англ · 24 урока'),
+    'Всё в одном': ('Всё в одном', '2 профильных + мат. грамотность + история · 40 уроков'),
+}
+
+
+def course_groups():
+    by_title = {c['title']: c for c in courses()}
+    return [dict(g, courses=[dict(by_title[t], name=COURSE_SHORT[t][0], short=COURSE_SHORT[t][1]) for t in g['items']])
+            for g in COURSE_GROUPS]
+
+
 def teacher_courses(tutor):
     return [c for c in courses() if tutor in c['tutors']]
 
 
 def landing_context():
-    return dict(courses=courses(), steps=STEPS,
+    return dict(courses=courses(), course_groups=course_groups(), steps=STEPS,
                 sanzhar_courses=teacher_courses('sanzhar'), aiym_courses=teacher_courses('aiym'),
                 islam_courses=teacher_courses('islam'), akhmetbek_courses=teacher_courses('akhmetbek'),
                 telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
