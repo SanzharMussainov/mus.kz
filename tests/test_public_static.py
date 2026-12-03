@@ -66,3 +66,26 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     assert 'url=/' in (tmp_path/'russian/index.html').read_text(encoding='utf-8')
     test = (tmp_path/'probnik/index.html').read_text(encoding='utf-8')
     assert test.startswith('<!doctype html>') and '<meta charset="utf-8">' in test
+
+
+def test_static_site_free_tools_and_seo(tmp_path, monkeypatch):
+    import json, re
+    from scripts.build_public import build
+    monkeypatch.delenv('PUBLIC_CONTENT_URL', raising=False)
+    build('https://cabinet.example.com', tmp_path)
+    landing = (tmp_path/'index.html').read_text(encoding='utf-8')
+    for text in ('id="free"', 'href="/trenazher/"', 'href="/kalkulyator/"', 'href="/zadacha-dnya/"', 'id="faq"',
+                 'Частые вопросы', 'rel="canonical"', 'og:image', '/static/og.png', 'ent-wa-float'):
+        assert text in landing
+    blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', landing, re.S)
+    types = {json.loads(b)['@type'] for b in blocks}
+    assert {'EducationalOrganization', 'FAQPage'} <= types
+    assert (tmp_path/'static/og.png').stat().st_size > 10000
+    sitemap = (tmp_path/'sitemap.xml').read_text(encoding='utf-8')
+    for page in ('/probnik/', '/zadacha-dnya/'):
+        assert page in sitemap
+    assert 'Sitemap:' in (tmp_path/'robots.txt').read_text(encoding='utf-8')
+    task = (tmp_path/'zadacha-dnya/index.html').read_text(encoding='utf-8')
+    assert task.count('class="task"') >= 15 and 'Ответ и решение' in task
+    probnik = (tmp_path/'probnik/index.html').read_text(encoding='utf-8')
+    assert 'Поделиться результатом' in probnik and '/trenazher/?s=' in probnik

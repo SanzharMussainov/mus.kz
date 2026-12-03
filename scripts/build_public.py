@@ -14,7 +14,10 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from app.public_pages import landing_context
+from app.public_pages import landing_context, SITE_URL
+import subprocess
+
+TOOL_PAGES = ('probnik', 'trenazher', 'kalkulyator', 'zadacha-dnya')
 
 REDIRECT_HOME = ('<!doctype html><html lang="ru"><head><meta charset="utf-8">'
                  '<meta http-equiv="refresh" content="0; url=/"><link rel="canonical" href="/">'
@@ -57,11 +60,22 @@ def build(cabinet_url, output=None):
         (directory / 'index.html').write_text(REDIRECT_HOME, encoding='utf-8')
     # Copy only public assets, never app sources, configuration, or uploaded files.
     shutil.copytree(ROOT/'app/static',output/'static',dirs_exist_ok=True)
-    # The ENT practice test: a self-contained page with its question files.
-    if (output/'probnik').exists():
-        shutil.rmtree(output/'probnik')
-    shutil.copytree(ROOT/'public/probnik',output/'probnik')
-    (output/'robots.txt').write_text('User-agent: *\nAllow: /\n',encoding='utf-8')
+    # Self-contained free tools: the practice test with its question files, the topic trainer,
+    # the score calculator and the task of the day. Each lives in public/<name>/.
+    if (ROOT/'scripts/build_trainer_index.py').exists() and (ROOT/'public/trenazher').exists():
+        subprocess.run([sys.executable,str(ROOT/'scripts/build_trainer_index.py')],check=True,cwd=ROOT,stdout=subprocess.DEVNULL)
+    pages=[]
+    for name in TOOL_PAGES:
+        if not (ROOT/'public'/name/'index.html').exists():
+            continue
+        if (output/name).exists():
+            shutil.rmtree(output/name)
+        shutil.copytree(ROOT/'public'/name,output/name)
+        pages.append(name)
+    urls=[SITE_URL+'/']+[f'{SITE_URL}/{name}/' for name in pages]
+    (output/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        +''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n',encoding='utf-8')
+    (output/'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n',encoding='utf-8')
     return output
 
 if __name__=='__main__':

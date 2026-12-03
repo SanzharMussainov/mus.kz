@@ -13,6 +13,24 @@ PROBNIK_URL = '/probnik/'
 WHATSAPP_PHONE = '+7 777 110 25 85'
 WHATSAPP_URL = 'https://wa.me/77771102585?text=' + quote('Здравствуйте! Хочу узнать цены на курсы MUS.KZ')
 REVIEW_DISCOUNT = 2000
+SITE_URL = 'https://mus-kz-public.onrender.com'
+
+# Free tools on the public site: the main reason to visit, return and share.
+FREE_TOOLS = (
+    dict(href='/probnik/', sym='140', title='Пробник ЕНТ', text='Полный вариант в формате 2026 года: 5 предметов, таймер, баллы и слабые темы сразу после теста.'),
+    dict(href='/trenazher/', sym='✓', title='Тренажёр по темам', text='Выберите тему — например, логарифмы — и решайте только её, с проверкой и объяснением.'),
+    dict(href='/kalkulyator/', sym='Σ', title='Калькулятор баллов', text='Введите баллы по предметам и узнайте сумму и пройдены ли пороги ЕНТ.'),
+    dict(href='/zadacha-dnya/', sym='!', title='Задача дня', text='Каждый день новая задача ЕНТ с решением и разбором типичных ошибок.'),
+)
+
+FAQ = (
+    ('Как проходят занятия?', 'Живые онлайн-уроки по 1 часу в небольших группах в Google Meet. Записи всех уроков остаются у учеников, домашние задания проверяет преподаватель.'),
+    ('Для кого курсы?', 'Для учеников 10–11 классов, которые готовятся к ЕНТ. Профили: математика и физика, математика и география, математика и информатика, география и английский язык. Историю Казахстана, математическую грамотность и грамотность чтения сдают все.'),
+    ('На каком языке обучение?', 'На русском языке.'),
+    ('Сколько стоит обучение?', 'Цены и скидки зависят от набора предметов. Напишите нам в WhatsApp +7 777 110 25 85 или в Telegram-канал — ответим и подберём курс. Первый урок бесплатный.'),
+    ('Пробник ЕНТ платный?', 'Нет, пробник бесплатный для всех. Он в формате ЕНТ 2026 года, баллы и разбор ошибок появляются сразу после теста.'),
+    ('Как записаться на пробный урок?', 'Заполните форму записи или напишите в WhatsApp. Преподаватель свяжется с вами и подберёт время.'),
+)
 
 
 def price_label(value):
@@ -83,11 +101,25 @@ def teacher_courses(tutor):
     return [c for c in courses() if tutor in c['tutors']]
 
 
+def jsonld():
+    """Structured data for search engines: the school and its FAQ. Safe to embed in <script>."""
+    import json
+    org = {'@context': 'https://schema.org', '@type': 'EducationalOrganization', 'name': 'MUS.KZ',
+           'description': 'Онлайн-школа подготовки к ЕНТ: живые уроки в небольших группах, пробник ЕНТ каждую неделю.',
+           'url': SITE_URL + '/', 'logo': SITE_URL + '/static/logo.svg', 'telephone': WHATSAPP_PHONE,
+           'areaServed': 'KZ', 'sameAs': [TELEGRAM_URL]}
+    faq = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FAQ]}
+    # Escape "<" so the JSON can never close the surrounding <script> element.
+    return [json.dumps(x, ensure_ascii=False).replace('<', '\\u003c') for x in (org, faq)]
+
+
 def landing_context():
     return dict(courses=courses(), course_groups=course_groups(), steps=STEPS,
                 sanzhar_courses=teacher_courses('sanzhar'), aiym_courses=teacher_courses('aiym'),
                 telegram_url=TELEGRAM_URL, signup_url=SIGNUP_FORM_URL, probnik_url=PROBNIK_URL,
                 whatsapp_url=WHATSAPP_URL, whatsapp_phone=WHATSAPP_PHONE,
+                site_url=SITE_URL, free_tools=FREE_TOOLS, faq=FAQ, jsonld=jsonld(),
                 review_discount=price_label(REVIEW_DISCOUNT), subject='ent')
 
 

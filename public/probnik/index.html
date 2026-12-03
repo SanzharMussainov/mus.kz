@@ -3,9 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Пробник ЕНТ MUS.KZ</title>
+<title>Пробник ЕНТ онлайн бесплатно — формат 2026 | MUS.KZ</title>
 <meta name="description" content="Бесплатный пробник ЕНТ онлайн от MUS.KZ: 10 вариантов в формате 2026 года, баллы и разбор ошибок сразу после теста.">
 <link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=2">
+<link rel="canonical" href="https://mus-kz-public.onrender.com/probnik/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MUS.KZ"><meta property="og:title" content="Бесплатный пробник ЕНТ онлайн · MUS.KZ">
+<meta property="og:description" content="Полный вариант ЕНТ в формате 2026 года: 5 предметов, таймер, баллы и слабые темы сразу после теста."><meta property="og:url" content="https://mus-kz-public.onrender.com/probnik/">
+<meta property="og:image" content="https://mus-kz-public.onrender.com/static/og.png"><meta name="twitter:card" content="summary_large_image">
 <style>html,body{margin:0}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -116,6 +120,7 @@ a { color: inherit; }
 .step-title { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; }
 .step-title i { font-style: normal; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--pen); color: var(--pen); font: 700 20px/1 var(--hand); background: var(--paper); flex: none; }
 .variants { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px; }
+.variants.many { grid-template-columns: repeat(var(--vcols), minmax(0, 1fr)) !important; }
 @media (max-width: 520px) { .variants { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .variants label { display: grid; place-items: center; height: 44px; border-radius: 10px; border: 1.5px solid var(--rule); background: var(--paper); cursor: pointer; font-weight: 600; font-variant-numeric: tabular-nums; }
 .variants label:has(input:checked) { background: var(--navy); border-color: var(--navy); color: var(--on-navy); }
@@ -256,6 +261,8 @@ pre.code { margin: 0; font-family: var(--mono); font-size: 14px; line-height: 1.
 .weak-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
 .weak-card li { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
 .weak-card li .num { white-space: nowrap; color: var(--red); font-weight: 600; }
+.weak-card li a { color: var(--pen); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.weak-card li a:hover { text-decoration-thickness: 2px; }
 .cta { background: var(--navy-deep); color: var(--on-navy); border-radius: 20px; padding: 28px; display: grid; gap: 14px; }
 @media (max-width: 520px) { .cta { padding: 20px 16px; } }
 .cta h2 { font-size: clamp(22px, 3vw, 28px); }
@@ -316,7 +323,9 @@ mjx-container[display="false"] { margin: 0 .08em; }
   var CONFIG = {
     formUrl: 'https://forms.gle/sQU8Ba7ngVowuxZM9',
     channelUrl: 'https://t.me/+XStYs5VgwLRmOTcy',
-    whatsapp: '77771102585'
+    whatsapp: '77771102585',
+    variants: 10,
+    site: 'https://mus-kz-public.onrender.com'
   };
   var LOGO = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#173e79"/><path d="M64 24H36v7l13 19-13 19v7h28v-9H48l12-17-12-17h16z" fill="#ffb66d"/><path d="M30 25c-9-7-10 5-10 13v27c0 10-2 16-9 10M74 25c9 0 7 8 7 15 0 6 3 10 8 10-5 0-8 4-8 10 0 7 2 15-7 15" fill="none" stroke="#fff8ed" stroke-width="5" stroke-linecap="round"/></svg>';
 
@@ -473,7 +482,8 @@ mjx-container[display="false"] { margin: 0 .08em; }
     function stepTitle(n, t) { return h('div', { class: 'step-title' }, [h('i', { text: String(n) }), t]); }
 
     var vgrid = h('div', { class: 'variants', role: 'radiogroup', 'aria-label': 'Вариант' });
-    for (var v = 1; v <= 10; v++) (function (v) {
+    if (CONFIG.variants > 10) { vgrid.style.setProperty('--vcols', Math.ceil(CONFIG.variants / 2)); vgrid.classList.add('many'); }
+    for (var v = 1; v <= CONFIG.variants; v++) (function (v) {
       var inp = h('input', { type: 'radio', name: 'variant', id: 'f-v' + v, value: String(v) });
       inp.checked = v === 1;
       inp.addEventListener('change', function () { form.variant = v; });
@@ -705,6 +715,58 @@ mjx-container[display="false"] { margin: 0 .08em; }
   function finish() { stopTimer(); st.screen = 'result'; st.finishedAt = Date.now(); save(); renderResult(); window.scrollTo(0, 0); }
 
   // ---------- result ----------
+  // A 1080x1920 story card with the score, drawn on canvas, shared as a PNG (or downloaded).
+  function shareCard(rows, total, max, btn) {
+    var W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H;
+    var x = c.getContext('2d');
+    var fonts = ['700 300px Caveat', '600 80px Caveat', '800 64px "Golos Text"', '600 40px "Golos Text"', '400 40px "Golos Text"'];
+    var ready = document.fonts && document.fonts.load ? Promise.all(fonts.map(function (f) { return document.fonts.load(f, 'АБВ0123'); })) : Promise.resolve();
+    var label = btn.textContent; btn.disabled = true; btn.textContent = 'Готовим картинку…';
+    ready.catch(function () {}).then(function () {
+      x.fillStyle = '#173e79'; x.fillRect(0, 0, W, H);
+      x.strokeStyle = 'rgba(255,255,255,.07)'; x.lineWidth = 2;
+      for (var g = 0; g <= W; g += 48) { x.beginPath(); x.moveTo(g, 0); x.lineTo(g, H); x.stroke(); }
+      for (g = 0; g <= H; g += 48) { x.beginPath(); x.moveTo(0, g); x.lineTo(W, g); x.stroke(); }
+      x.fillStyle = '#fff'; x.textBaseline = 'alphabetic';
+      x.font = '800 64px "Golos Text", sans-serif'; x.fillText('MUS.KZ', 90, 200);
+      x.fillStyle = '#ffb66d'; x.font = '600 40px "Golos Text", sans-serif'; x.fillText('Пробник ЕНТ · вариант ' + st.variant, 90, 270);
+      x.fillStyle = '#fff'; x.font = '800 76px "Golos Text", sans-serif';
+      x.fillText('Мой результат', 90, 470);
+      // red pen ellipse and score
+      x.save(); x.translate(540, 760); x.rotate(-0.1);
+      x.strokeStyle = '#ff8f86'; x.lineWidth = 12; x.lineCap = 'round';
+      x.beginPath(); x.ellipse(0, 0, 330, 200, 0, 0.3, Math.PI * 2 + 0.05); x.stroke();
+      x.fillStyle = '#ff8f86'; x.textAlign = 'center'; x.font = '700 300px Caveat, cursive'; x.fillText(String(total), 0, 100);
+      x.font = '600 80px Caveat, cursive'; x.fillText('из ' + max, 250, 250);
+      x.restore(); x.textAlign = 'left';
+      var y = 1120;
+      rows.forEach(function (r) {
+        x.fillStyle = '#dfe8f7'; x.font = '400 40px "Golos Text", sans-serif'; x.fillText(SUBJ[r.code].name, 90, y);
+        x.fillStyle = '#fff'; x.font = '600 40px "Golos Text", sans-serif'; x.textAlign = 'right'; x.fillText(r.score + ' из ' + r.max, W - 90, y); x.textAlign = 'left';
+        x.strokeStyle = 'rgba(255,255,255,.18)'; x.lineWidth = 2; x.beginPath(); x.moveTo(90, y + 28); x.lineTo(W - 90, y + 28); x.stroke();
+        y += 92;
+      });
+      x.fillStyle = '#ffb66d'; x.beginPath();
+      if (x.roundRect) x.roundRect(90, 1600, W - 180, 210, 28); else x.rect(90, 1600, W - 180, 210); x.fill();
+      x.fillStyle = '#0f2c59'; x.font = '800 46px "Golos Text", sans-serif'; x.fillText('А сколько наберёшь ты?', 130, 1668);
+      x.font = '600 32px "Golos Text", sans-serif'; x.fillText('Бесплатный пробник ЕНТ:', 130, 1722);
+      x.fillText(CONFIG.site.replace('https://', '') + '/probnik', 130, 1770);
+      c.toBlob(function (blob) {
+        btn.disabled = false; btn.textContent = label;
+        if (!blob) return;
+        var file = null;
+        try { file = new File([blob], 'mus-kz-probnik.png', { type: 'image/png' }); } catch (e) {}
+        var shareText = 'Мой результат на пробнике ЕНТ: ' + total + ' из ' + max + '. Пройди бесплатно: ' + CONFIG.site + '/probnik/';
+        if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+          navigator.share({ files: [file], text: shareText }).catch(function () {});
+        } else {
+          var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'mus-kz-probnik.png';
+          document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+        }
+      }, 'image/png');
+    });
+  }
+
   function renderResult() {
     stopTimer(); clear(); app.appendChild(header());
     var rows = st.subjects.map(function (c) { var s = subjectScore(c); return { code: c, score: s.score, max: s.max, pass: s.score >= SUBJ[c].thr }; });
@@ -752,7 +814,8 @@ mjx-container[display="false"] { margin: 0 .08em; }
     main.appendChild(h('section', { class: 'mark-sheet grid-paper' }, [mark, h('div', { class: 'mark-side' }, [
       h('h1', { text: (st.name ? st.name + ', ваш' : 'Ваш') + ' результат' }),
       h('p', { class: 'verdict', text: verdict }),
-      h('div', { class: 'mark-actions' }, [h('button', { type: 'button', class: 'btn', onclick: restart }, ['Пройти другой вариант'])])
+      h('div', { class: 'mark-actions' }, [h('button', { type: 'button', class: 'btn', onclick: restart }, ['Пройти другой вариант']),
+        h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { shareCard(rows, total, max, this); } }, ['Поделиться результатом'])])
     ])]));
 
     var tb = h('tbody');
@@ -768,7 +831,8 @@ mjx-container[display="false"] { margin: 0 .08em; }
       weak.forEach(function (w) {
         var ul = h('ul');
         w.list.slice(0, 6).forEach(function (t) {
-          ul.appendChild(h('li', null, [h('span', { text: t.topic }), h('span', { class: 'num', text: '−' + t.lost + ' ' + plural(t.lost, 'балл', 'балла', 'баллов') })]));
+          var href = '/trenazher/?s=' + encodeURIComponent(w.code) + '&t=' + encodeURIComponent(t.topic);
+          ul.appendChild(h('li', null, [h('a', { href: href, title: 'Потренировать тему в тренажёре' }, [t.topic]), h('span', { class: 'num', text: '−' + t.lost + ' ' + plural(t.lost, 'балл', 'балла', 'баллов') })]));
         });
         var rest = w.list.length - 6;
         if (rest > 0) ul.appendChild(h('li', { class: 'muted' }, [h('span', { text: 'и ещё ' + rest + ' ' + plural(rest, 'тема', 'темы', 'тем') })]));
@@ -776,7 +840,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
       });
       main.appendChild(h('section', { class: 'weak' }, [
         h('h2', { text: 'Над чем поработать' }),
-        h('p', { class: 'muted small', text: 'Темы, в которых потеряны баллы. Начните с тех, что выше в списке: там потеряно больше всего.' }),
+        h('p', { class: 'muted small', text: 'Темы, в которых потеряны баллы. Начните с тех, что выше в списке: там потеряно больше всего. Нажмите на тему, чтобы потренировать её в тренажёре.' }),
         grid
       ]));
     }
