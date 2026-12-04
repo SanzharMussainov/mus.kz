@@ -1,6 +1,6 @@
 {% extends 'base.html' %}
 {% block title %}Подготовка к ЕНТ онлайн · MUS.KZ{% endblock %}
-{% block head %}<link rel="stylesheet" href="/static/ent.css?v=8"><link rel="canonical" href="{{site_url}}/">
+{% block head %}{% if static_site %}<script src="/static/metrika.js" defer></script>{% endif %}<link rel="stylesheet" href="/static/ent.css?v=8"><link rel="canonical" href="{{site_url}}/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="MUS.KZ"><meta property="og:title" content="Подготовка к ЕНТ онлайн · MUS.KZ">
 <meta property="og:description" content="Живые онлайн-уроки в небольших группах, бесплатный пробник ЕНТ, тренажёр по темам и калькулятор баллов."><meta property="og:url" content="{{site_url}}/">
 <meta property="og:image" content="{{site_url}}/static/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">

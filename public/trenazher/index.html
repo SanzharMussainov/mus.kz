@@ -276,6 +276,7 @@ mjx-container { font-size: 108% !important; }
 mjx-container[display="false"] { margin: 0 .08em; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 </style>
+<script src="/static/metrika.js" defer></script>
 </head>
 <body>
 <div id="app">
@@ -742,6 +743,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
 
   function finishSession() {
     if (!sess.res.length) { var s = sess.s; renderTopics(s); toTop(); return; }
+    if (window.musGoal) musGoal('trainer_finish');
     renderSummary(); toTop();
   }
 

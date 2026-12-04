@@ -19,7 +19,7 @@ def escape(text):
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'public' / 'zadacha-dnya' / 'index.html'
 SITE = 'https://mus-kz-public.onrender.com'
-CHANNEL = 'https://t.me/+XStYs5VgwLRmOTcy'
+CHANNEL = 'https://t.me/+iMzbFj1piQcwMTBi'
 WA = '77771102585'
 
 # subject, topic, question, options, correct index, solution lines, trap
@@ -170,7 +170,7 @@ def build():
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap">
-<style>{CSS}</style></head>
+<style>{CSS}</style><script src="/static/metrika.js" defer></script></head>
 <body>
 <header class="site-head"><div class="wrap"><a class="brand" href="/" aria-label="MUS.KZ — на главную">{LOGO}MUS.KZ</a>
 <a class="btn btn-line btn-sm" href="{CHANNEL}" target="_blank" rel="noopener">Telegram-канал</a></div></header>
@@ -208,6 +208,7 @@ def build():
     var ans = +task.getAttribute('data-ans'), opts = task.querySelectorAll('.opt'), v = task.querySelector('.verdict');
     for (var i = 0; i < opts.length; i++) opts[i].addEventListener('click', function () {{
       var k = +this.getAttribute('data-i');
+      if (window.musGoal) musGoal('zadacha_answer');
       for (var j = 0; j < opts.length; j++) {{ opts[j].disabled = true; if (j === ans) opts[j].classList.add('right'); }}
       if (k !== ans) this.classList.add('wrong');
       v.className = 'verdict ' + (k === ans ? 'ok' : 'bad');

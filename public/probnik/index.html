@@ -297,6 +297,7 @@ mjx-container { font-size: 108% !important; }
 mjx-container[display="false"] { margin: 0 .08em; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 </style>
+<script src="/static/metrika.js" defer></script>
 </head>
 <body>
 <div id="app"></div>
@@ -323,7 +324,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
 (function () {
   var CONFIG = {
     formUrl: 'https://forms.gle/sQU8Ba7ngVowuxZM9',
-    channelUrl: 'https://t.me/+XStYs5VgwLRmOTcy',
+    channelUrl: 'https://t.me/+iMzbFj1piQcwMTBi',
     whatsapp: '77771102585',
     variants: 12,
     site: 'https://mus-kz-public.onrender.com'
@@ -713,7 +714,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
     modal.querySelector('button').focus();
   }
 
-  function finish() { stopTimer(); st.screen = 'result'; st.finishedAt = Date.now(); save(); renderResult(); window.scrollTo(0, 0); }
+  function finish() { if (window.musGoal) musGoal('probnik_finish'); stopTimer(); st.screen = 'result'; st.finishedAt = Date.now(); save(); renderResult(); window.scrollTo(0, 0); }
 
   // ---------- result ----------
   // A 1080x1920 story card with the score, drawn on canvas, shared as a PNG (or downloaded).
@@ -816,7 +817,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
       h('h1', { text: (st.name ? st.name + ', ваш' : 'Ваш') + ' результат' }),
       h('p', { class: 'verdict', text: verdict }),
       h('div', { class: 'mark-actions' }, [h('button', { type: 'button', class: 'btn', onclick: restart }, ['Пройти другой вариант']),
-        h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { shareCard(rows, total, max, this); } }, ['Поделиться результатом'])])
+        h('button', { type: 'button', class: 'btn btn-ghost', onclick: function () { if (window.musGoal) musGoal('probnik_share'); shareCard(rows, total, max, this); } }, ['Поделиться результатом'])])
     ])]));
 
     var tb = h('tbody');

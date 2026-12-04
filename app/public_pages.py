@@ -6,7 +6,7 @@ The previous personal teacher pages are kept in archive/teacher-profiles/.
 """
 from urllib.parse import quote
 
-TELEGRAM_URL = 'https://t.me/+XStYs5VgwLRmOTcy'
+TELEGRAM_URL = 'https://t.me/+iMzbFj1piQcwMTBi'
 SIGNUP_FORM_URL = 'https://forms.gle/sQU8Ba7ngVowuxZM9'
 PROBNIK_URL = '/probnik/'
 # Prices are not shown on the site: visitors ask in Telegram or WhatsApp.

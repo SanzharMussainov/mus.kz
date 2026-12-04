@@ -60,7 +60,7 @@ def test_ent_school_pages(client, db, data, tmp_path, monkeypatch):
     build('https://cabinet.example.com', tmp_path)
     landing = (tmp_path/'index.html').read_text(encoding='utf-8')
     for text in ('https://wa.me/77771102585?text=', '+7 777 110 25 85', 'https://forms.gle/sQU8Ba7ngVowuxZM9',
-                 'https://t.me/+XStYs5VgwLRmOTcy', 'href="/probnik/"', 'theme-ent',
+                 'https://t.me/+iMzbFj1piQcwMTBi', 'href="/probnik/"', 'theme-ent',
                  'src="/static/teacher.jpg"', 'Санжар Русланович', 'Назарбаев Университет', 'по 1 часу',
                  'Айым Жандарбекқызы', 'src="/static/teacher-aiym.jpg"', 'Astana International University', 'IELTS 7',
                  'Английский язык', 'Информатика', 'История Казахстана', 'Всё в одном'):
@@ -94,3 +94,12 @@ def test_static_site_free_tools_and_seo(tmp_path, monkeypatch):
     assert task.count('class="task"') >= 15 and 'Ответ и решение' in task
     probnik = (tmp_path/'probnik/index.html').read_text(encoding='utf-8')
     assert 'Поделиться результатом' in probnik and '/trenazher/?s=' in probnik
+    # Analytics: one shared script on the public pages and the goal hooks; never in the cabinet.
+    assert (tmp_path/'static/metrika.js').is_file()
+    for page in ('index.html', 'probnik/index.html', 'trenazher/index.html', 'kalkulyator/index.html', 'zadacha-dnya/index.html'):
+        assert '/static/metrika.js' in (tmp_path/page).read_text(encoding='utf-8'), page
+    assert "musGoal('probnik_finish')" in probnik and "musGoal('zadacha_answer')" in task
+
+
+def test_cabinet_pages_have_no_analytics(client):
+    assert 'metrika' not in client.get('/').text
