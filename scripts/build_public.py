@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT))
 from app.public_pages import landing_context, SITE_URL
 import subprocess
 
-TOOL_PAGES = ('probnik', 'trenazher', 'kalkulyator', 'zadacha-dnya')
+TOOL_PAGES = ('probnik', 'trenazher', 'kalkulyator', 'zadacha-dnya', 'predmety')
 
 REDIRECT_HOME = ('<!doctype html><html lang="ru"><head><meta charset="utf-8">'
                  '<meta http-equiv="refresh" content="0; url=/"><link rel="canonical" href="/">'
@@ -64,6 +64,9 @@ def build(cabinet_url, output=None):
     # the score calculator and the task of the day. Each lives in public/<name>/.
     if (ROOT/'scripts/build_trainer_index.py').exists() and (ROOT/'public/trenazher').exists():
         subprocess.run([sys.executable,str(ROOT/'scripts/build_trainer_index.py')],check=True,cwd=ROOT,stdout=subprocess.DEVNULL)
+    # Subject pages read the fresh topics.json, so they are built after the trainer index.
+    if (ROOT/'scripts/build_subject_pages.py').exists():
+        subprocess.run([sys.executable,str(ROOT/'scripts/build_subject_pages.py')],check=True,cwd=ROOT,stdout=subprocess.DEVNULL)
     pages=[]
     for name in TOOL_PAGES:
         if not (ROOT/'public'/name/'index.html').exists():
@@ -73,6 +76,8 @@ def build(cabinet_url, output=None):
         shutil.copytree(ROOT/'public'/name,output/name)
         pages.append(name)
     urls=[SITE_URL+'/']+[f'{SITE_URL}/{name}/' for name in pages]
+    if 'predmety' in pages:
+        urls+=[f'{SITE_URL}/predmety/{d.name}/' for d in sorted((ROOT/'public/predmety').iterdir()) if (d/'index.html').exists()]
     (output/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         +''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)+'</urlset>\n',encoding='utf-8')
     (output/'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n',encoding='utf-8')

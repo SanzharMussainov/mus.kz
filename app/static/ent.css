@@ -60,6 +60,7 @@
 
 /* Free tools, FAQ, floating WhatsApp button */
 .ent-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.ent-tools > .ent-tool:first-child{grid-column:1/-1}
 .ent-tool{display:flex;gap:16px;align-items:flex-start;margin:0;text-decoration:none;color:inherit;padding:22px;transition:transform .15s,box-shadow .15s}
 .ent-tool:hover{transform:translateY(-2px);box-shadow:6px 6px 0 var(--apricot)}
 .ent-tool b{display:block;font-size:18px;line-height:1.3;color:#172d4d}

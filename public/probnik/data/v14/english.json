@@ -1,0 +1,664 @@
+{
+ "subject": "english",
+ "variant": 14,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "Where Apples Come From",
+   "text": "When you bite into an apple, you probably do not think about its family history. Yet scientists have spent almost a century looking for the place where the first apples grew, and their search has led them to the mountains of south-eastern Kazakhstan.\nIn 1929 the Russian botanist Nikolai Vavilov travelled to Almaty, which was then called Alma-Ata. He was amazed to see whole forests of wild apple trees on the slopes around the town. The fruit was of every size, colour and taste, and Vavilov suggested that this region was the birthplace of the apple. Many years later, DNA research proved that he had been right: the wild apple of the Tian Shan is the main ancestor of the apples that are sold in shops all over the world.\nHow did the fruit leave its mountain home? Bears, which prefer the biggest and sweetest apples, probably carried the seeds from valley to valley. Later, traders travelling along the Silk Road took apples with them as food for the long journey and dropped the seeds along the way.\nToday the wild forests are in danger. During the last century, many trees were cut down to make room for houses and fields, and the forests have become much smaller. This worries scientists because many wild apple trees can survive diseases and cold winters that kill garden trees. If the wild forests disappeared, these useful qualities would be lost forever.\nFortunately, part of the forests is now protected in national parks, and young trees are being grown in special gardens. So next time you eat an apple, remember that its story began in Kazakhstan."
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “reply”",
+   "options": [
+    "question",
+    "repeat",
+    "answer",
+    "refuse"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Reply — «отвечать; ответ», синоним — answer."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “borrow”",
+   "options": [
+    "take",
+    "buy",
+    "lend",
+    "keep"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Borrow — «брать взаймы», антоним — lend («давать взаймы»)."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nDad will pick me ___ from the airport at six o’clock.",
+   "options": [
+    "on",
+    "off",
+    "out",
+    "up"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Pick somebody up — «заехать за кем-то, встретить (на машине)»."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\n… Lake Balkhash is in … south-east of Kazakhstan.",
+   "options": [
+    "-, the",
+    "The, the",
+    "-, -",
+    "The, a"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "С названиями озёр со словом Lake артикль не употребляется (Lake Balkhash); со сторонами света — the (in the south-east)."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct preposition to fill the gap\nMy uncle insisted ___ paying for the whole dinner.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Глагол insist употребляется с предлогом on: insist on doing something («настаивать на чём-то»)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\nDon’t hurry. We have ___ time before the film starts.",
+   "options": [
+    "plenty of",
+    "many",
+    "a few",
+    "several"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Time — неисчисляемое существительное: с ним возможно plenty of («много, более чем достаточно»). Many, a few, several употребляются только с исчисляемыми во множественном числе."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Correct word to fill the gap\nWe need two ___ of paper to draw the plan.",
+   "options": [
+    "loaves",
+    "sheets",
+    "bars",
+    "bottles"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Неисчисляемое paper считают листами: a sheet of paper, two sheets of paper. A loaf — о хлебе, a bar — о шоколаде или мыле, a bottle — о жидкостях."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the word\nOf all my classmates, Timur spends the ___ time on social media: only ten minutes a day.",
+   "options": [
+    "least",
+    "less",
+    "fewest",
+    "littlest"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Little — less — the least: после the при сравнении внутри группы нужна превосходная степень. Fewest употребляется с исчисляемыми существительными, а time — неисчисляемое."
+  },
+  {
+   "type": "single",
+   "topic": "Enough / too",
+   "text": "Correct option\nSanzhar didn’t run ___ to win the race; he came third.",
+   "options": [
+    "enough fast",
+    "too fast",
+    "fast enough",
+    "enough fastly"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Enough ставится после наречия или прилагательного: fast enough. Too fast противоречит смыслу, а формы fastly не существует."
+  },
+  {
+   "type": "single",
+   "topic": "Past Simple",
+   "text": "Correct form of the verb\nKazakhstan ___ its independence in 1991.",
+   "options": [
+    "gained",
+    "has gained",
+    "had gained",
+    "was gaining"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Указан точный момент в прошлом (in 1991), действие завершено — Past Simple: gained."
+  },
+  {
+   "type": "single",
+   "topic": "Past Perfect",
+   "text": "Correct form of the verb\nWhen we woke up, everything was white: it ___ heavily during the night.",
+   "options": [
+    "had snowed",
+    "has snowed",
+    "snows",
+    "is snowing"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Снег шёл до другого момента в прошлом (до того, как мы проснулись) — Past Perfect: had snowed."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nNobody has told me about the meeting.",
+   "options": [
+    "I haven’t told about the meeting.",
+    "I haven’t been told about the meeting.",
+    "I wasn’t being told about the meeting.",
+    "I am not told about the meeting."
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Present Perfect Passive: have/has been + V3. Отрицание из nobody переходит в глагол: I haven’t been told."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“Where will you spend your holidays?” Aunt Raushan asked us.",
+   "options": [
+    "Aunt Raushan asked us where would we spend our holidays.",
+    "Aunt Raushan asked us where we would spend our holidays.",
+    "Aunt Raushan asked us where we will spend your holidays.",
+    "Aunt Raushan asked us where will you spend your holidays."
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В косвенном вопросе порядок слов прямой (where we would spend), will → would, you → we, your → our."
+  },
+  {
+   "type": "single",
+   "topic": "First Conditional",
+   "text": "Correct form of the verb\nThe coach will be angry if you ___ late for training again.",
+   "options": [
+    "will be",
+    "are",
+    "were",
+    "would be"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Реальное условие в будущем: после if — Present Simple (if you are late), в главной части — will."
+  },
+  {
+   "type": "single",
+   "topic": "Would rather",
+   "text": "Correct form of the verb\nIt’s a lovely evening. I’d rather ___ home than take the bus.",
+   "options": [
+    "to walk",
+    "walk",
+    "walking",
+    "walked"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "После would rather («предпочёл бы») употребляется инфинитив без to: I’d rather walk."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs (deduction)",
+   "text": "Correct modal structure\nDana got the highest mark in the class. She ___ very hard for the exam.",
+   "options": [
+    "must have studied",
+    "must study",
+    "should have studied",
+    "can’t have studied"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Уверенное предположение о прошлом — must have + V3: «должно быть, она много занималась». Should have studied — упрёк, can’t have studied — «не может быть, чтобы занималась»."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Sentence with the similar meaning\nRuslan played the dombra when he was a child, but he doesn’t play it now.",
+   "options": [
+    "Ruslan is used to playing the dombra.",
+    "Ruslan got used to playing the dombra.",
+    "Ruslan uses to play the dombra.",
+    "Ruslan used to play the dombra."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Used to + V1 — привычка или состояние в прошлом, которых больше нет. Be / get used to + -ing означает «привыкнуть», а формы uses to не существует."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nThe lesson finished early, so the teacher let us ___ home.",
+   "options": [
+    "go",
+    "to go",
+    "going",
+    "went"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "После let + дополнение употребляется инфинитив без to: let us go."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nYour brother hardly ever eats meat, …?",
+   "options": [
+    "doesn’t he",
+    "does he",
+    "is he",
+    "hasn’t he"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Hardly ever («почти никогда») делает предложение отрицательным по смыслу, поэтому хвостик положительный: does he?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThe hotel ___ we stayed at was very close to the sea.",
+   "options": [
+    "where",
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "В придаточном уже есть предлог at (stayed at), поэтому нужно which: the hotel which we stayed at. Where = at which, с ним предлог не повторяется (the hotel where we stayed)."
+  },
+  {
+   "type": "single",
+   "topic": "Linking words",
+   "text": "Correct linking word\nThe bus was twenty minutes late. ___ , we got to the theatre on time.",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "Otherwise",
+    "However"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Вторая фраза противопоставлена первой (автобус опоздал, но мы успели) — However («однако»). Therefore — «поэтому», moreover — «кроме того», otherwise — «иначе»."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nSmoking is very ___ to your health.",
+   "options": [
+    "harmless",
+    "harm",
+    "harmful",
+    "harmfully"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "После is very нужно прилагательное; по смыслу — harmful («вредный»), а не harmless («безвредный»)."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “water” in the sentence “Please water the flowers twice a week.” is …",
+   "options": [
+    "a noun",
+    "an adjective",
+    "an adverb",
+    "a verb"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Water здесь обозначает действие («поливайте») и стоит в повелительном наклонении — это глагол."
+  },
+  {
+   "type": "single",
+   "topic": "Idioms",
+   "text": "Correct word to fill the gap\nMy cousin lives in Canada, so we see each other once in a blue ___ .",
+   "options": [
+    "sun",
+    "star",
+    "moon",
+    "sky"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Идиома once in a blue moon — «очень редко»."
+  },
+  {
+   "type": "single",
+   "topic": "So do I / Neither do I",
+   "text": "Correct response\n— I don’t like horror films.\n— …",
+   "options": [
+    "So do I.",
+    "Neither I do.",
+    "I don’t too.",
+    "Neither do I."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Согласие с отрицательным высказыванием: Neither + вспомогательный глагол + подлежащее (Neither do I). So do I — согласие с утвердительным; в отрицании вместо too употребляется either."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, Vavilov’s idea about the birthplace of the apple was later confirmed by …",
+   "options": [
+    "traders on the Silk Road",
+    "old stories of local people",
+    "the workers of national parks",
+    "DNA research"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Во втором абзаце: много лет спустя исследования ДНК доказали, что Вавилов был прав.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, the wild apple forests have become smaller because …",
+   "options": [
+    "bears ate most of the apples",
+    "many trees were cut down to make room for houses and fields",
+    "the winters became too cold for the trees",
+    "diseases killed most of the wild trees"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "В четвёртом абзаце: за последнее столетие много деревьев вырубили, чтобы освободить место для домов и полей.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\n“Bears, which prefer the biggest and sweetest apples, probably carried the seeds from valley to valley.”",
+   "options": [
+    "Defining relative clause",
+    "Second Conditional",
+    "Reported speech",
+    "Non-defining relative clause"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Придаточное which prefer the biggest and sweetest apples выделено запятыми и сообщает дополнительную информацию о медведях — это неопределительное (non-defining) придаточное.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Similar meaning of “amazed” (in the text)",
+   "options": [
+    "very tired",
+    "frightened",
+    "very surprised",
+    "disappointed"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Amazed — «поражённый, изумлённый», то есть very surprised.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The verb form in “… young trees are being grown in special gardens” is …",
+   "options": [
+    "Present Simple Passive",
+    "Present Perfect Passive",
+    "Present Continuous Passive",
+    "Future Simple Passive"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Am/is/are being + V3 (are being grown) — Present Continuous Passive: деревья выращивают сейчас.",
+   "context": "c1"
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If we had booked a table, we wouldn’t have waited outside for an hour.",
+    "If the temperature falls below zero, water turns into ice."
+   ],
+   "options": [
+    "second conditional",
+    "first conditional",
+    "third conditional",
+    "zero conditional"
+   ],
+   "answer": [
+    2,
+    3
+   ],
+   "explanation": "A: нереальное условие в прошлом, if + Past Perfect, would have + V3 — третий тип. B: закон природы, Present Simple в обеих частях — нулевой тип."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Adjective suffixes",
+   "items": [
+    "sun",
+    "fool"
+   ],
+   "options": [
+    "-ish",
+    "-ive",
+    "-ous",
+    "-y"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Sun → sunny («солнечный»), fool → foolish («глупый»)."
+  },
+  {
+   "type": "match",
+   "topic": "Tenses",
+   "text": "Match the sentences to the tense",
+   "items": [
+    "Look! The children are building a snowman.",
+    "The children had built a snowman before it got dark."
+   ],
+   "options": [
+    "Past Perfect",
+    "Present Continuous",
+    "Present Perfect",
+    "Past Continuous"
+   ],
+   "answer": [
+    1,
+    0
+   ],
+   "explanation": "Are building (am/is/are + V-ing) — Present Continuous, действие происходит сейчас. Had built (had + V3) — Past Perfect, действие завершилось до другого момента в прошлом."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“Is the museum open today?” the tourist asked.",
+    "“I didn’t break the window,” said Sanzhar."
+   ],
+   "options": [
+    "Sanzhar denied breaking the window.",
+    "Sanzhar denied to break the window.",
+    "The tourist asked was the museum open that day.",
+    "The tourist asked if the museum was open that day."
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Общий вопрос вводится if с прямым порядком слов (if the museum was open), today → that day. После deny («отрицать») употребляется герундий: denied breaking."
+  },
+  {
+   "type": "match",
+   "topic": "Предлоги",
+   "text": "Adjective + preposition",
+   "items": [
+    "fond",
+    "similar"
+   ],
+   "options": [
+    "at",
+    "of",
+    "on",
+    "to"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Be fond of — «любить, увлекаться»; be similar to — «быть похожим на»."
+  },
+  {
+   "type": "multi",
+   "topic": "-ing / -ed adjectives",
+   "text": "Correct use of -ing, -ed adjective(s)",
+   "options": [
+    "I’m very interesting in history.",
+    "It was a disappointing result for our team.",
+    "The news was shocked.",
+    "The final match was very exciting.",
+    "We were tiring after the long walk.",
+    "I was really bored during the lecture."
+   ],
+   "answer": [
+    1,
+    3,
+    5
+   ],
+   "explanation": "Прилагательные на -ed описывают чувства человека (bored, interested, tired), на -ing — то, что эти чувства вызывает (exciting, disappointing, shocking). Правильно: interested in history, the news was shocking, we were tired."
+  },
+  {
+   "type": "multi",
+   "topic": "Subject–verb agreement",
+   "text": "Sentence(s) with correct subject–verb agreement",
+   "options": [
+    "The police are looking for the thief.",
+    "My trousers is too long.",
+    "People is very friendly in this village.",
+    "My brother and I am in the same class.",
+    "Everybody knows the answer.",
+    "Mathematics is my favourite subject."
+   ],
+   "answer": [
+    0,
+    4,
+    5
+   ],
+   "explanation": "Everybody согласуется с глаголом в единственном числе, police — во множественном, mathematics (название предмета) — в единственном. Trousers и people требуют множественного числа (are), как и два подлежащих, соединённых and (my brother and I are)."
+  },
+  {
+   "type": "multi",
+   "topic": "Causative (have something done)",
+   "text": "Correct sentence(s) with “have something done”",
+   "options": [
+    "He has his car to wash every Saturday.",
+    "They had the roof fixing last month.",
+    "I had my bike repaired yesterday.",
+    "We are having our kitchen painted this week.",
+    "She had her hair cutted last week.",
+    "Where do you have your photos printed?"
+   ],
+   "answer": [
+    2,
+    3,
+    5
+   ],
+   "explanation": "Have + дополнение + V3: действие выполняет кто-то другой по нашей просьбе (had my bike repaired, are having our kitchen painted, have your photos printed). Третья форма cut — cut, а инфинитив (to wash) и -ing (fixing) в этой конструкции не употребляются."
+  },
+  {
+   "type": "multi",
+   "topic": "Questions",
+   "text": "Correct question(s)",
+   "options": [
+    "What happened to your arm?",
+    "Where you are going?",
+    "How long does it take to get to the airport?",
+    "Does she can drive?",
+    "Who wrote this poem?",
+    "What means this word?"
+   ],
+   "answer": [
+    0,
+    2,
+    4
+   ],
+   "explanation": "В вопросе к подлежащему (Who wrote…? What happened…?) вспомогательный глагол do не нужен. В остальных вопросах вспомогательный глагол стоит перед подлежащим: Where are you going? What does this word mean? С модальным can do/does не употребляется: Can she drive?"
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a chart",
+   "text": "True statement(s) according to the graph\nThe graph shows how many steps Aigerim walked each day of one week.",
+   "options": [
+    "From Wednesday to Sunday Aigerim walked more steps each day than the day before.",
+    "She walked the same number of steps on Tuesday and Thursday.",
+    "On Sunday she walked fewer steps than on Monday.",
+    "On Friday she walked 3 thousand steps more than on Thursday.",
+    "On Saturday Aigerim walked twice as many steps as on Monday.",
+    "During the week she walked 56 thousand steps in total."
+   ],
+   "answer": [
+    1,
+    4,
+    5
+   ],
+   "explanation": "В субботу 12 тысяч шагов — вдвое больше, чем в понедельник (6); во вторник и четверг по 8 тысяч; всего 6 + 8 + 5 + 8 + 10 + 12 + 7 = 56 тысяч. В воскресенье число шагов упало до 7 тысяч (роста нет), в пятницу на 2, а не на 3 тысячи больше, чем в четверг, а в воскресенье (7) больше, чем в понедельник (6).",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 300\" width=\"460\"><text x=\"230.0\" y=\"22.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Aigerim’s steps in one week</text><line x1=\"58\" y1=\"262.0\" x2=\"440\" y2=\"262.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"267.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">0</text><line x1=\"58\" y1=\"230.9\" x2=\"440\" y2=\"230.9\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"235.9\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">2</text><line x1=\"58\" y1=\"199.7\" x2=\"440\" y2=\"199.7\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"204.7\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">4</text><line x1=\"58\" y1=\"168.6\" x2=\"440\" y2=\"168.6\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"173.6\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">6</text><line x1=\"58\" y1=\"137.4\" x2=\"440\" y2=\"137.4\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"142.4\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">8</text><line x1=\"58\" y1=\"106.3\" x2=\"440\" y2=\"106.3\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"111.3\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">10</text><line x1=\"58\" y1=\"75.1\" x2=\"440\" y2=\"75.1\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"80.1\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">12</text><line x1=\"58\" y1=\"44.0\" x2=\"440\" y2=\"44.0\" stroke=\"currentColor\" stroke-width=\"0.6\" stroke-dasharray=\"4 3\" stroke-opacity=\"0.5\"/><text x=\"52.0\" y=\"49.0\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"currentColor\">14</text><line x1=\"58\" y1=\"38\" x2=\"58\" y2=\"262\" stroke=\"currentColor\" stroke-width=\"1.2\"/><line x1=\"58\" y1=\"262\" x2=\"440\" y2=\"262\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polyline points=\"85.3,168.6 139.9,137.4 194.4,184.1 249.0,137.4 303.6,106.3 358.1,75.1 412.7,153.0\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"85.3\" cy=\"168.6\" r=\"4\" fill=\"currentColor\"/><text x=\"85.3\" y=\"157.6\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">6</text><line x1=\"85.3\" y1=\"262\" x2=\"85.3\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"85.3\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Mon</text><circle cx=\"139.9\" cy=\"137.4\" r=\"4\" fill=\"currentColor\"/><text x=\"139.9\" y=\"126.4\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">8</text><line x1=\"139.9\" y1=\"262\" x2=\"139.9\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"139.9\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Tue</text><circle cx=\"194.4\" cy=\"184.1\" r=\"4\" fill=\"currentColor\"/><text x=\"194.4\" y=\"173.1\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">5</text><line x1=\"194.4\" y1=\"262\" x2=\"194.4\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"194.4\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Wed</text><circle cx=\"249.0\" cy=\"137.4\" r=\"4\" fill=\"currentColor\"/><text x=\"249.0\" y=\"126.4\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">8</text><line x1=\"249.0\" y1=\"262\" x2=\"249.0\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"249.0\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Thu</text><circle cx=\"303.6\" cy=\"106.3\" r=\"4\" fill=\"currentColor\"/><text x=\"303.6\" y=\"95.3\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">10</text><line x1=\"303.6\" y1=\"262\" x2=\"303.6\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"303.6\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Fri</text><circle cx=\"358.1\" cy=\"75.1\" r=\"4\" fill=\"currentColor\"/><text x=\"358.1\" y=\"64.1\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">12</text><line x1=\"358.1\" y1=\"262\" x2=\"358.1\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"358.1\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Sat</text><circle cx=\"412.7\" cy=\"153.0\" r=\"4\" fill=\"currentColor\"/><text x=\"412.7\" y=\"142.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">7</text><line x1=\"412.7\" y1=\"262\" x2=\"412.7\" y2=\"266\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"412.7\" y=\"282.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Sun</text><text x=\"16\" y=\"153.0\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" transform=\"rotate(-90 16 153.0)\">Steps, thousands</text></svg>"
+  }
+ ]
+}

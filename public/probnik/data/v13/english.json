@@ -1,0 +1,663 @@
+{
+ "subject": "english",
+ "variant": 13,
+ "contexts": [
+  {
+   "id": "c1",
+   "title": "The Repair Café",
+   "text": "On the last Saturday of every month, the workshop of School No. 12 in Karaganda smells of coffee and hot metal. People of all ages queue at the door with broken kettles, silent radios and bicycles that have lost their brakes. They have come to the Repair Café, where things are mended instead of being thrown away.\nThe idea belongs to Dias Omarov, a sixteen-year-old student. Last winter his headphones stopped working, and the shop assistant advised him to buy a new pair. Dias opened them at home instead and found one loose wire. “It took me ten minutes to fix them,” he says. “I wondered how many things people throw away because of a problem like that.”\nHis technology teacher, Mr Popov, allowed him to use the school workshop, and five classmates agreed to help. At first, they could only repair simple things, so they invited two retired engineers from the neighbourhood. The engineers do not mend things for the visitors; they show them how to do it themselves.\nThe café is free, but there is one rule: owners must stay and take part in the repair. “If people just left their things with us, they would learn nothing,” Dias explains.\nNot everything can be saved. About a third of the objects are too badly damaged, and their owners have to take them home unrepaired. However, since the café opened, more than two hundred things have been given a second life, including a sewing machine that is older than Mr Popov.\nNext year the team is planning to open a second café in another school. “Repairing is not only about saving money,” says Dias. “It teaches you to respect things and the people who made them.”"
+  }
+ ],
+ "questions": [
+  {
+   "type": "single",
+   "topic": "Синонимы",
+   "text": "Synonym of “silent”",
+   "options": [
+    "quiet",
+    "noisy",
+    "empty",
+    "polite"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Silent — «тихий, безмолвный», синоним — quiet. Noisy («шумный») — антоним."
+  },
+  {
+   "type": "single",
+   "topic": "Антонимы",
+   "text": "Antonym of “victory”",
+   "options": [
+    "success",
+    "defeat",
+    "triumph",
+    "prize"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Victory — «победа», антоним — defeat («поражение»). Success и triumph близки по значению к victory."
+  },
+  {
+   "type": "single",
+   "topic": "Phrasal verbs",
+   "text": "Correct preposition in phrasal verb\nI can’t put ___ with this noise any longer; I’m going to talk to the neighbours.",
+   "options": [
+    "on",
+    "off",
+    "down",
+    "up"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Put up with — «мириться с чем-то, терпеть»."
+  },
+  {
+   "type": "single",
+   "topic": "Артикли",
+   "text": "Appropriate articles\nWe had … dinner at … Italian restaurant last night.",
+   "options": [
+    "a, an",
+    "-, an",
+    "the, a",
+    "-, a"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "С названиями приёмов пищи (have dinner) артикль не употребляется; restaurant упоминается впервые, а Italian начинается с гласного звука — an."
+  },
+  {
+   "type": "single",
+   "topic": "Предлоги",
+   "text": "Correct preposition to fill the gap\nWhether we go camping this weekend depends ___ the weather.",
+   "options": [
+    "on",
+    "of",
+    "from",
+    "at"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Глагол depend употребляется с предлогом on: depend on the weather («зависеть от погоды»)."
+  },
+  {
+   "type": "single",
+   "topic": "Quantifiers",
+   "text": "Correct quantifier\n___ of the two films was interesting, so we left the cinema early.",
+   "options": [
+    "None",
+    "Neither",
+    "Both",
+    "Either"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "О двух предметах в отрицательном значении говорят neither («ни один из двух»). None употребляется о трёх и более, both требует глагола во множественном числе и противоречит смыслу, как и either."
+  },
+  {
+   "type": "single",
+   "topic": "Countable / uncountable",
+   "text": "Uncountable noun",
+   "options": [
+    "traffic",
+    "journey",
+    "vehicle",
+    "road"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Traffic («уличное движение») — неисчисляемое существительное: нельзя сказать a traffic или two traffics. Journey, vehicle, road — исчисляемые."
+  },
+  {
+   "type": "single",
+   "topic": "Степени сравнения",
+   "text": "Correct form of the adjective\nThe coffee in this café is ___ than the coffee I make at home.",
+   "options": [
+    "stronger",
+    "more strong",
+    "strongest",
+    "more stronger"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Перед than нужна сравнительная степень; strong — односложное прилагательное, поэтому stronger (без more)."
+  },
+  {
+   "type": "single",
+   "topic": "Enough / too",
+   "text": "Correct option\nWe didn’t have ___ to finish the test, so I left two questions unanswered.",
+   "options": [
+    "too much time",
+    "too many time",
+    "enough time",
+    "enough of time"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Enough ставится перед существительным без предлога: enough time. Too much time противоречит смыслу, а too many с неисчисляемым time не употребляется."
+  },
+  {
+   "type": "single",
+   "topic": "Present Simple",
+   "text": "Correct form of the verb\nThis soup ___ delicious. What did you put in it?",
+   "options": [
+    "is tasting",
+    "taste",
+    "tastes",
+    "has been tasting"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Taste в значении «иметь вкус» — глагол состояния и в Continuous не употребляется; подлежащее в 3-м лице единственного числа — tastes."
+  },
+  {
+   "type": "single",
+   "topic": "Present Perfect",
+   "text": "Correct form of the verb\nMy grandfather ___ in this village all his life, and he doesn’t want to move anywhere.",
+   "options": [
+    "lived",
+    "was living",
+    "has lived",
+    "lives"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Действие началось в прошлом и продолжается до сих пор (all his life, дедушка жив и никуда не переезжает) — Present Perfect: has lived."
+  },
+  {
+   "type": "single",
+   "topic": "Passive voice",
+   "text": "Passive form\nPeople say that this old bridge is dangerous.",
+   "options": [
+    "This old bridge says to be dangerous.",
+    "This old bridge is said being dangerous.",
+    "This old bridge is saying to be dangerous.",
+    "This old bridge is said to be dangerous."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "People say that + предложение → подлежащее + is said + to-infinitive: The bridge is said to be dangerous («Говорят, что мост опасен»)."
+  },
+  {
+   "type": "single",
+   "topic": "Reported speech",
+   "text": "Correct sentence in Reported Speech\n“I’m going to visit my aunt tonight,” Dina said.",
+   "options": [
+    "Dina said me that she was going to visit her aunt that night.",
+    "Dina said that she will going to visit her aunt that night.",
+    "Dina said that I was going to visit my aunt that night.",
+    "Dina said that she was going to visit her aunt that night."
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Am going to → was going to, I → she, my → her, tonight → that night. После said дополнение без to не ставится (said to me / told me)."
+  },
+  {
+   "type": "single",
+   "topic": "Third Conditional",
+   "text": "Correct form of the verb\nIf the weather ___ better last Sunday, we would have gone to the mountains.",
+   "options": [
+    "was",
+    "would be",
+    "has been",
+    "had been"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Нереальное условие в прошлом (last Sunday): if + Past Perfect, в главной части would have + V3."
+  },
+  {
+   "type": "single",
+   "topic": "I wish",
+   "text": "Correct form of the verb\nI wish I ___ so far from school. It takes me an hour to get there every day.",
+   "options": [
+    "didn’t live",
+    "don’t live",
+    "won’t live",
+    "haven’t lived"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сожаление о настоящем: после wish — Past Simple (I wish I didn’t live so far)."
+  },
+  {
+   "type": "single",
+   "topic": "Modal verbs",
+   "text": "Correct modal structure\nWhy didn’t you say you were coming? You ___ us, and we would have met you at the station.",
+   "options": [
+    "must have phoned",
+    "should phone",
+    "should have phoned",
+    "had to phone"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Should have + V3 — упрёк: действие было желательным, но не произошло. Must have phoned — уверенное предположение («наверняка позвонил»), оно противоречит ситуации."
+  },
+  {
+   "type": "single",
+   "topic": "Used to",
+   "text": "Correct form of the verb\nSailors are used to ___ away from home for months.",
+   "options": [
+    "be",
+    "been",
+    "being",
+    "have been"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Be used to + -ing — «быть привыкшим к чему-то»; to здесь предлог, поэтому после него нужен герундий: are used to being."
+  },
+  {
+   "type": "single",
+   "topic": "Gerund / infinitive",
+   "text": "Correct form of the verb\nThese windows are very dirty. They need ___ .",
+   "options": [
+    "to clean",
+    "clean",
+    "cleaning",
+    "cleaned"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "Need + -ing имеет пассивное значение: The windows need cleaning = need to be cleaned («окна нужно помыть»). To clean означало бы, что окна сами должны что-то мыть."
+  },
+  {
+   "type": "single",
+   "topic": "Question tags",
+   "text": "Correct question tag\nYour parents won’t be angry, …?",
+   "options": [
+    "won’t they",
+    "are they",
+    "do they",
+    "will they"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "В отрицательном предложении хвостик положительный; повторяется вспомогательный глагол will: won’t be → will they?"
+  },
+  {
+   "type": "single",
+   "topic": "Relative clauses",
+   "text": "Relative clause\nThe friend with ___ I shared a room at the camp is from Atyrau.",
+   "options": [
+    "whom",
+    "who",
+    "which",
+    "that"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Сразу после предлога о человеке употребляется только whom: with whom. Which относится к предметам, а that и who после предлога не ставятся."
+  },
+  {
+   "type": "single",
+   "topic": "Союзы",
+   "text": "Correct conjunctions\n… Aidar … his sister can swim: they are both afraid of water.",
+   "options": [
+    "Either, or",
+    "Neither, nor",
+    "Both, and",
+    "Neither, or"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Neither … nor — «ни … ни»: оба боятся воды, значит, плавать не умеет ни один. Neither сочетается только с nor."
+  },
+  {
+   "type": "single",
+   "topic": "Словообразование",
+   "text": "Correct form of the word\nThe ___ of this swimming pool is fifty metres.",
+   "options": [
+    "long",
+    "lengthen",
+    "length",
+    "lengthy"
+   ],
+   "answer": [
+    2
+   ],
+   "explanation": "После артикля the нужно существительное: long → length («длина»). Lengthen — глагол, lengthy — прилагательное."
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "Conjunction",
+   "options": [
+    "during",
+    "already",
+    "above",
+    "although"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Although («хотя») — союз, соединяет части предложения. During и above — предлоги, already — наречие."
+  },
+  {
+   "type": "single",
+   "topic": "Polysemantic words",
+   "text": "One word for both sentences\nCould you turn on the ___ ? It’s getting dark.\nThis suitcase is very ___ ; I can carry it with one hand.",
+   "options": [
+    "lamp",
+    "light",
+    "heavy",
+    "bright"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Light — многозначное слово: существительное «свет» (turn on the light) и прилагательное «лёгкий» (a light suitcase)."
+  },
+  {
+   "type": "single",
+   "topic": "Speaking norms",
+   "text": "Correct response\n— Could you pass me the salt, please?\n— …",
+   "options": [
+    "Here you are.",
+    "Yes, please.",
+    "You’re welcome.",
+    "Not at all."
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "Передавая что-либо, говорят Here you are («вот, пожалуйста»). Yes, please — согласие на предложение, You’re welcome и Not at all — ответы на благодарность."
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, Dias got the idea for the Repair Café after …",
+   "options": [
+    "a shop assistant had sold him a new pair of headphones",
+    "he had fixed his own headphones",
+    "his teacher had asked him to repair an old radio",
+    "he had visited a similar café in another city"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Во втором абзаце: Диас сам открыл наушники, за десять минут починил их и задумался, сколько вещей выбрасывают из-за такой мелочи.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Reading",
+   "text": "According to the text, people who bring broken things to the café must …",
+   "options": [
+    "stay and help to repair them",
+    "pay a small sum of money",
+    "leave them at the school for a week",
+    "bring their own tools"
+   ],
+   "answer": [
+    0
+   ],
+   "explanation": "В четвёртом абзаце: кафе бесплатное, но есть одно правило — владельцы должны остаться и участвовать в ремонте.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Grammar in the text",
+   "text": "The sentence functions\n“If people just left their things with us, they would learn nothing.”",
+   "options": [
+    "First Conditional",
+    "Third Conditional",
+    "Reported speech",
+    "Second Conditional"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "If + Past Simple (left), в главной части would + V1 (would learn) — нереальное условие в настоящем, Second Conditional.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Vocabulary",
+   "text": "Similar meaning of “mended” (in the text)",
+   "options": [
+    "damaged",
+    "sold",
+    "collected",
+    "repaired"
+   ],
+   "answer": [
+    3
+   ],
+   "explanation": "Mend — «чинить», синоним — repair: things are mended = things are repaired.",
+   "context": "c1"
+  },
+  {
+   "type": "single",
+   "topic": "Части речи",
+   "text": "The word “loose” in “… and found one loose wire” is …",
+   "options": [
+    "a verb",
+    "an adjective",
+    "a noun",
+    "an adverb"
+   ],
+   "answer": [
+    1
+   ],
+   "explanation": "Loose («незакреплённый, отошедший») стоит перед существительным wire и описывает его — это прилагательное. Не путайте с глаголом lose («терять»).",
+   "context": "c1"
+  },
+  {
+   "type": "match",
+   "topic": "Conditionals",
+   "text": "Match the sentences to the type of conditional",
+   "items": [
+    "If Sabina passes her driving test, her father will lend her his car.",
+    "If I had charged my phone last night, I would be able to call a taxi now."
+   ],
+   "options": [
+    "first conditional",
+    "third conditional",
+    "mixed conditional",
+    "second conditional"
+   ],
+   "answer": [
+    0,
+    2
+   ],
+   "explanation": "A: реальное условие в будущем, if + Present Simple, will + V1 — первый тип. B: условие в прошлом (had charged last night), следствие в настоящем (would be able now) — смешанный тип."
+  },
+  {
+   "type": "match",
+   "topic": "Словообразование",
+   "text": "Negative prefixes",
+   "items": [
+    "regular",
+    "honest"
+   ],
+   "options": [
+    "dis-",
+    "un-",
+    "in-",
+    "ir-"
+   ],
+   "answer": [
+    3,
+    0
+   ],
+   "explanation": "Regular → irregular («нерегулярный, неправильный»), honest → dishonest («нечестный»)."
+  },
+  {
+   "type": "match",
+   "topic": "Modal verbs",
+   "text": "Match the modal verb to its meaning",
+   "items": [
+    "Aliya could read when she was four.",
+    "It might snow tonight."
+   ],
+   "options": [
+    "advice",
+    "possibility",
+    "ability in the past",
+    "permission"
+   ],
+   "answer": [
+    2,
+    1
+   ],
+   "explanation": "Could read — умение в прошлом («умела читать»). Might snow — возможность, предположение («возможно, пойдёт снег»)."
+  },
+  {
+   "type": "match",
+   "topic": "Reported speech",
+   "text": "Reported speech",
+   "items": [
+    "“I’ll carry your bag,” Ruslan said to me.",
+    "“You should see a dentist,” Mum said to me."
+   ],
+   "options": [
+    "Ruslan offered carrying my bag.",
+    "Ruslan offered to carry my bag.",
+    "Mum advised me to see a dentist.",
+    "Mum advised me see a dentist."
+   ],
+   "answer": [
+    1,
+    2
+   ],
+   "explanation": "Предложение помощи передаётся offer + to-infinitive (offered to carry), совет — advise somebody + to-infinitive (advised me to see)."
+  },
+  {
+   "type": "match",
+   "topic": "Phrasal verbs",
+   "text": "Match the phrasal verb to its meaning",
+   "items": [
+    "turn up",
+    "go on"
+   ],
+   "options": [
+    "refuse",
+    "arrive",
+    "cancel",
+    "continue"
+   ],
+   "answer": [
+    1,
+    3
+   ],
+   "explanation": "Turn up — «появиться, прийти» (arrive); go on — «продолжать» (continue). Cancel — это call off, refuse — turn down."
+  },
+  {
+   "type": "multi",
+   "topic": "Word order",
+   "text": "Sentence(s) with correct word order",
+   "options": [
+    "Do you know where the post office is?",
+    "My father always reads the news before work.",
+    "We yesterday went to the cinema.",
+    "He is never late for school.",
+    "Could you tell me what time does the film start?",
+    "She speaks very well English."
+   ],
+   "answer": [
+    0,
+    1,
+    3
+   ],
+   "explanation": "В косвенном вопросе порядок слов прямой, без do/does (where the post office is; what time the film starts). Наречия частотности ставятся перед смысловым глаголом, но после be. Дополнение не отрывается от глагола (speaks English very well), а yesterday ставится в начале или в конце предложения."
+  },
+  {
+   "type": "multi",
+   "topic": "Time clauses",
+   "text": "Correct sentence(s) about the future",
+   "options": [
+    "If it will be sunny on Sunday, we’ll have a picnic.",
+    "She won’t go out until she finishes her homework.",
+    "After I finish this book, I’ll lend it to you.",
+    "We’ll start the meeting as soon as everybody will arrive.",
+    "Before you will leave, turn off the lights.",
+    "I’ll call you when I get home."
+   ],
+   "answer": [
+    1,
+    2,
+    5
+   ],
+   "explanation": "В придаточных времени и условия (when, until, after, as soon as, before, if) будущее действие выражается Present Simple, а не will: as soon as everybody arrives; if it is sunny; before you leave."
+  },
+  {
+   "type": "multi",
+   "topic": "So / such",
+   "text": "Correct sentence(s) with “so” or “such”",
+   "options": [
+    "The tea was so hot that I couldn’t drink it.",
+    "It was a such cold day.",
+    "It was such a boring film that we left early.",
+    "They are such nice people.",
+    "He speaks such quickly that I can’t understand him.",
+    "She has so beautiful eyes."
+   ],
+   "answer": [
+    0,
+    2,
+    3
+   ],
+   "explanation": "So ставится перед прилагательным или наречием без существительного (so hot, so quickly), such — перед (прилагательным +) существительным, артикль a идёт после such: such a cold day, such beautiful eyes."
+  },
+  {
+   "type": "multi",
+   "topic": "Mixed Conditional",
+   "text": "Sentence(s) with Mixed Conditional",
+   "options": [
+    "If you see Marat, give him this book.",
+    "If she weren’t afraid of flying, she would have gone to Dubai with us last year.",
+    "If babies are hungry, they cry.",
+    "If I were rich, I would buy a yacht.",
+    "If the driver had seen the sign, he would have stopped.",
+    "If I had learnt to swim as a child, I wouldn’t be afraid of water now."
+   ],
+   "answer": [
+    1,
+    5
+   ],
+   "explanation": "В смешанном типе части относятся к разному времени: had learnt (прошлое) → wouldn’t be now (настоящее); weren’t afraid (вообще) → would have gone last year (прошлое). Остальные предложения — третий, второй, нулевой и первый типы."
+  },
+  {
+   "type": "multi",
+   "topic": "Reading a table",
+   "text": "True statement(s) according to the table",
+   "options": [
+    "The Family plan costs 1,500 tenge more than the Smart plan.",
+    "Only one plan costs less than 3,000 tenge a month.",
+    "The Family plan includes twice as many minutes as the Smart plan.",
+    "The Student plan includes more internet than the Smart plan.",
+    "The Max plan costs three times as much as the Start plan.",
+    "The more expensive a plan is, the more internet it includes."
+   ],
+   "answer": [
+    0,
+    3,
+    4
+   ],
+   "explanation": "Max стоит 6,000 тенге — втрое больше, чем Start (2,000); в Student 20 ГБ, в Smart только 15; Family дороже Smart на 4,500 − 3,000 = 1,500 тенге. Smart дороже, чем Student, но интернета в нём меньше; в Family 350 минут, а не 400; дешевле 3,000 тенге два тарифа — Start и Student.",
+   "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 198\" width=\"460\"><text x=\"230.0\" y=\"20.0\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Mobile phone plans (per month)</text><rect x=\"10\" y=\"34\" width=\"440\" height=\"26\" fill=\"currentColor\" fill-opacity=\"0.15\" stroke=\"none\"/><line x1=\"10\" y1=\"34\" x2=\"450\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"60\" x2=\"450\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"86\" x2=\"450\" y2=\"86\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"112\" x2=\"450\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"138\" x2=\"450\" y2=\"138\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"164\" x2=\"450\" y2=\"164\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"190\" x2=\"450\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"10\" y1=\"34\" x2=\"10\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"110\" y1=\"34\" x2=\"110\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"220\" y1=\"34\" x2=\"220\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"330\" y1=\"34\" x2=\"330\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><line x1=\"450\" y1=\"34\" x2=\"450\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"60.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Plan</text><text x=\"165.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Price, tenge</text><text x=\"275.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Internet, GB</text><text x=\"390.0\" y=\"51.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"bold\">Calls, minutes</text><text x=\"60.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Start</text><text x=\"165.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2,000</text><text x=\"275.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">8</text><text x=\"390.0\" y=\"77.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">100</text><text x=\"60.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Student</text><text x=\"165.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">2,500</text><text x=\"275.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">20</text><text x=\"390.0\" y=\"103.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">150</text><text x=\"60.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Smart</text><text x=\"165.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">3,000</text><text x=\"275.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">15</text><text x=\"390.0\" y=\"129.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">200</text><text x=\"60.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Family</text><text x=\"165.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">4,500</text><text x=\"275.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">30</text><text x=\"390.0\" y=\"155.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">350</text><text x=\"60.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">Max</text><text x=\"165.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">6,000</text><text x=\"275.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">60</text><text x=\"390.0\" y=\"181.7\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\">600</text></svg>"
+  }
+ ]
+}

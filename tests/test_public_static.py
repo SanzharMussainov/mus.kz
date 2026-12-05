@@ -99,6 +99,11 @@ def test_static_site_free_tools_and_seo(tmp_path, monkeypatch):
     for page in ('index.html', 'probnik/index.html', 'trenazher/index.html', 'kalkulyator/index.html', 'zadacha-dnya/index.html'):
         assert '/static/metrika.js' in (tmp_path/page).read_text(encoding='utf-8'), page
     assert "musGoal('probnik_finish')" in probnik and "musGoal('zadacha_answer')" in task
+    # Subject pages for search: in the sitemap, with analytics, never with prices.
+    assert '/predmety/matematika/' in sitemap and 'href="/predmety/"' in landing
+    for slug in ('', 'matematika/', 'istoriya-kazakhstana/', 'gramotnost-chteniya/'):
+        page = (tmp_path/'predmety'/slug/'index.html').read_text(encoding='utf-8')
+        assert '/static/metrika.js' in page and '₸' not in page and 'rel="canonical"' in page
 
 
 def test_cabinet_pages_have_no_analytics(client):

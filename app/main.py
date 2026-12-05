@@ -60,7 +60,7 @@ app.mount('/static', StaticFiles(directory=ROOT/'static'), name='static')
 # The free tools (practice test, trainer, calculator, task of the day) are served by the public
 # static site. The cabinet's strict CSP blocks their inline scripts, so send visitors there.
 from .public_pages import SITE_URL
-TOOL_PAGES = ('probnik', 'trenazher', 'kalkulyator', 'zadacha-dnya')
+TOOL_PAGES = ('probnik', 'trenazher', 'kalkulyator', 'zadacha-dnya', 'predmety')
 
 
 def tool_redirect(request: Request):
