@@ -164,11 +164,12 @@ input[type="search"]:focus { border-color: var(--pen); }
 
 /* practice bar */
 .bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--navy-deep); color: var(--on-navy); }
-.bar .wrap { display: grid; gap: 8px; padding-block: 10px 12px; }
+.bar .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding-block: 10px 12px; }
 .bar-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .bar-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .bar-title svg { width: 32px; height: 32px; border-radius: 8px; flex: none; }
 .bar-title strong { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 520px) { .bar-title strong { font-size: 14px; line-height: 1.25; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; } }
 .bar-prog { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(255,255,255,.8); font-variant-numeric: tabular-nums; }
 .track { height: 4px; border-radius: 999px; background: rgba(255,255,255,.18); overflow: hidden; }
 .track i { display: block; height: 100%; background: var(--apricot); border-radius: inherit; transition: width .25s; }
@@ -403,6 +404,27 @@ mjx-container[display="false"] { margin: 0 .08em; }
     s.topics.forEach(function (t) { var p = topicProgress(s.code, t); ok += p.ok; tried += p.tried; });
     return { ok: ok, tried: tried, n: s.count };
   }
+  // Topics get merged and renamed when the index is rebuilt: move saved answers to the topic that holds the question now.
+  function migrateProgress() {
+    var changed = false;
+    index.subjects.forEach(function (s) {
+      var names = {}, where = {};
+      s.topics.forEach(function (t) { var k = pkey(s.code, t); names[k] = true; t.q.forEach(function (r) { where[rkey(r)] = k; }); });
+      Object.keys(store.p).forEach(function (k) {
+        if (k.indexOf(s.code + '|') !== 0) return;
+        var rec = store.p[k] || {};
+        Object.keys(rec).forEach(function (rk) {
+          var nk = where[rk];
+          if (!nk || nk === k) return;
+          var dst = store.p[nk] = store.p[nk] || {};
+          if (dst[rk] === undefined) dst[rk] = rec[rk];
+          delete rec[rk]; changed = true;
+        });
+        if (!names[k] && !Object.keys(rec).length) { delete store.p[k]; changed = true; }
+      });
+    });
+    if (changed) saveStore();
+  }
   function meter(ok, n) { return h('div', { class: 'meter', 'aria-hidden': 'true' }, [h('i', { style: 'width:' + (n ? Math.round(100 * ok / n) : 0) + '%' })]); }
 
   // ---------- data ----------
@@ -531,14 +553,14 @@ mjx-container[display="false"] { margin: 0 .08em; }
 
     var listBox = h('div', { class: 'topic-list' });
     main.appendChild(listBox);
-    // Topics with few questions go under a fold so the main list stays short (physics has 180+ topics).
+    // Topics with few questions (raw names not yet in scripts/trainer_topics.json) go under a fold so the main list stays short.
     var cut = s.topics.filter(function (t) { return t.n >= 3; }).length >= 12 ? 3 : 2;
     var big = s.topics.filter(function (t) { return t.n >= cut; }), small = s.topics.filter(function (t) { return t.n < cut; });
     function draw() {
       var qv = norm(input.value);
       listBox.textContent = '';
       if (qv) {
-        var hits = s.topics.filter(function (t) { return norm(t.name).indexOf(qv) >= 0; });
+        var hits = s.topics.filter(function (t) { return norm(t.name).indexOf(qv) >= 0 || (t.aka || []).some(function (a) { return norm(a).indexOf(qv) >= 0; }); });
         found.textContent = hits.length ? 'Найдено: ' + nTopics(hits.length) : 'Ничего не нашли. Попробуйте другое слово.';
         var g = h('div', { class: 'topic-grid' });
         hits.forEach(function (t) { g.appendChild(topicCard(s, t)); });
@@ -806,6 +828,7 @@ mjx-container[display="false"] { margin: 0 .08em; }
     app.appendChild(h('main', { class: 'wrap loading' }, [h('p', { class: 'muted', text: 'Загружаем темы…' })]));
     fetch(CONFIG.indexUrl, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('index'); return r.json(); }).then(function (j) {
       index = j;
+      migrateProgress();
       var s = subjectBy(param('s') || ''), tn = param('t');
       if (!s) { renderHome(); return; }
       if (tn) { var t = topicBy(s, tn); if (t) { startTopic(s, t, 'all'); return; } renderTopics(s, tn); return; }
