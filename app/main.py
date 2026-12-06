@@ -1,16 +1,21 @@
 import os
 import re
+import hmac
+import json
+import random
+import hashlib
 from pathlib import Path
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urlparse, urlsplit
 from fastapi import FastAPI, Request, Depends, HTTPException
-from fastapi.responses import RedirectResponse, FileResponse
+from fastapi.responses import RedirectResponse, FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+from starlette.concurrency import run_in_threadpool
 from starlette.middleware.sessions import SessionMiddleware
-from sqlalchemy import select, func, delete
-from sqlalchemy.exc import IntegrityError
+from sqlalchemy import select, func, delete, desc
+from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 from .db import get_db, now
 from .models import *
 from .security import *
@@ -179,6 +184,147 @@ async def apply(request: Request, db=Depends(get_db)):
     return render(request,db,'thanks.html')
 
 
+# First-party visit counter of the public static site (static/metrika.js sends the beacons).
+# Stored per hit: day, page path, goal, referrer host, mobile/desktop and a visitor hash that
+# changes every day. No IP, User-Agent, cookies or query strings are kept.
+HIT_MAX_BODY = 2048
+HITS_PER_VISITOR = 120      # per visitor and day
+HITS_PER_DAY = 20000        # all visitors together, so nobody can fill the database
+HIT_RETENTION_DAYS = 400
+HIT_CLEANUP_CHANCE = 0.01
+HIT_GOALS = {
+    'whatsapp': 'Нажали WhatsApp',
+    'telegram': 'Нажали Telegram',
+    'signup_form': 'Открыли форму записи',
+    'probnik_finish': 'Завершили пробник',
+    'probnik_share': 'Поделились результатом пробника',
+    'trainer_finish': 'Завершили сессию тренажёра',
+    'zadacha_answer': 'Ответили на задачу дня',
+}
+BOT_UA = re.compile(r'bot|crawl|spider|headless|lighthouse|slurp|facebookexternalhit|python-|curl/|wget/', re.I)
+MOBILE_UA = re.compile(r'mobi|android|iphone|ipad|ipod', re.I)
+LOCAL_ORIGIN = re.compile(r'http://(127\.0\.0\.1|localhost)(:\d{1,5})?')
+
+
+def hit_origin_allowed(origin):
+    if origin == SITE_URL:
+        return True
+    # Local builds of the public site, only when explicitly enabled for development.
+    return os.getenv('STATS_ALLOW_LOCAL','').lower() in ('1','true') and bool(LOCAL_ORIGIN.fullmatch(origin or ''))
+
+
+def local_today():
+    return now().astimezone(ZONE).date()
+
+
+def client_ip(request):
+    # Render puts the visitor's address first in X-Forwarded-For.
+    forwarded = request.headers.get('x-forwarded-for','').split(',')[0].strip()
+    return forwarded or (request.client.host if request.client else '')
+
+
+def visitor_hash(day, ip, user_agent):
+    """Keyed hash that cannot be linked across days or turned back into an IP without SECRET_KEY."""
+    message = f'page-hit|{day.isoformat()}|{ip}|{user_agent}'.encode()
+    return hmac.new(SECRET.encode(), message, hashlib.sha256).hexdigest()[:16]
+
+
+def hit_path(value):
+    if not isinstance(value, str):
+        return None
+    path = value[:1000].split('?',1)[0].split('#',1)[0]
+    if not path.startswith('/') or path.startswith('//') or any(ord(c) < 33 or ord(c) == 127 for c in path):
+        return None
+    if path.endswith('/index.html'):
+        path = path[:-len('index.html')]
+    return path[:200]
+
+
+def hit_ref_host(value, own_hosts):
+    if not isinstance(value, str) or not value:
+        return None
+    try:
+        host = (urlsplit(value[:500]).hostname or '').lower()
+    except ValueError:
+        return None
+    host = host[4:] if host.startswith('www.') else host
+    if not re.fullmatch(r'[a-z0-9.-]{1,100}', host) or host in own_hosts:
+        return None
+    return host
+
+
+def parse_hit(data, origin):
+    if not isinstance(data, dict) or data.get('k') not in ('view','goal'):
+        return None
+    path = hit_path(data.get('p'))
+    if not path:
+        return None
+    goal = data.get('g') if data['k'] == 'goal' else None
+    if data['k'] == 'goal' and not (isinstance(goal, str) and goal in HIT_GOALS):
+        return None
+    own = {urlsplit(SITE_URL).hostname, urlsplit(origin).hostname}
+    ref = hit_ref_host(data.get('r'), own) if data['k'] == 'view' else None
+    return dict(kind=data['k'], path=path, goal=goal, ref_host=ref)
+
+
+def record_hit(db, hit, ip, user_agent):
+    today = local_today()
+    visitor = visitor_hash(today, ip, user_agent)
+    try:
+        if random.random() < HIT_CLEANUP_CHANCE:
+            db.execute(delete(PageHit).where(PageHit.day < today - timedelta(days=HIT_RETENTION_DAYS)))
+        total = db.scalar(select(func.count()).select_from(PageHit).where(PageHit.day == today))
+        mine = db.scalar(select(func.count()).select_from(PageHit).where(PageHit.day == today, PageHit.visitor == visitor))
+        if total < HITS_PER_DAY and mine < HITS_PER_VISITOR:
+            db.add(PageHit(day=today, visitor=visitor, device='mobile' if MOBILE_UA.search(user_agent) else 'desktop', **hit))
+        db.commit()
+    except SQLAlchemyError:
+        # A lost page view must never break the visitor's page or show an error.
+        db.rollback()
+
+
+def hit_response(origin, preflight=False):
+    response = Response(status_code=204)
+    response.headers['Vary'] = 'Origin'
+    if hit_origin_allowed(origin):
+        response.headers['Access-Control-Allow-Origin'] = origin
+        if preflight:
+            response.headers['Access-Control-Allow-Methods'] = 'POST'
+            response.headers['Access-Control-Allow-Headers'] = 'Content-Type'
+            response.headers['Access-Control-Max-Age'] = '86400'
+    return response
+
+
+@app.options('/hit', include_in_schema=False)
+def hit_preflight(request: Request):
+    return hit_response(request.headers.get('origin',''), preflight=True)
+
+
+@app.post('/hit', include_in_schema=False)
+async def hit(request: Request, db=Depends(get_db)):
+    """Beacon from the public site. Always 204: invalid or unwanted hits are dropped silently."""
+    origin = request.headers.get('origin','')
+    response = hit_response(origin)
+    user_agent = request.headers.get('user-agent','')[:500]
+    if not hit_origin_allowed(origin) or not user_agent or BOT_UA.search(user_agent) or request.headers.get('dnt') == '1':
+        return response
+    if int(request.headers.get('content-length') or 0) > HIT_MAX_BODY:
+        return response
+    body = b''
+    async for chunk in request.stream():
+        body += chunk
+        if len(body) > HIT_MAX_BODY:
+            return response
+    try:
+        data = json.loads(body.decode('utf-8'))
+    except (ValueError, RecursionError):
+        return response
+    parsed = parse_hit(data, origin)
+    if parsed:
+        await run_in_threadpool(record_hit, db, parsed, client_ip(request), user_agent)
+    return response
+
+
 @app.get('/login')
 def login_page(request: Request, db=Depends(get_db)):
     return render(request,db,'login.html')
@@ -218,6 +364,66 @@ def dashboard(request: Request, db=Depends(get_db)):
         notices=[(u,payment_notice(db,u.id)) for u in students]; notices=[(u,n) for u,n in notices if n]
         return render(request,db,'dashboard.html', meetings=[m for m in meetings if m.status=='scheduled' and m.starts_at>=now()][:6], pending=[m for m in meetings if m.status=='scheduled' and m.starts_at<now()], notices=notices, leads=db.scalars(select(Lead).where(Lead.status=='new')).all(), student_count=len(students))
     return render(request,db,'dashboard.html', meetings=[m for m in meetings if m.status=='scheduled' and m.starts_at>=now() and participates(db,m,user.id)][:6], report=weekly_report(db,user.id), courses=db.scalars(select(Course).where(Course.id.in_(course_ids(db,user.id)))).all(), balance=balance(db,user.id))
+
+
+WEEKDAYS = ('пн','вт','ср','чт','пт','сб','вс')
+STATS_PERIODS = (7, 30, 90)
+
+
+def percent(part, whole):
+    if not whole:
+        return '—'
+    value = part * 100 / whole
+    return (f'{value:.1f}'.replace('.', ',') if 0 < value < 10 else f'{value:.0f}') + ' %'
+
+
+# Registered before /admin/{section}, which would otherwise treat "stats" as an unknown section.
+@app.get('/admin/stats')
+def admin_stats(request: Request, days: int = 30, db=Depends(get_db)):
+    require_user(request,db,True)
+    days = days if days in STATS_PERIODS else 30
+    today = local_today(); start = today - timedelta(days=days-1)
+    period = (PageHit.day >= start, PageHit.day <= today)
+    views = PageHit.kind == 'view'
+
+    def visitors(*where):
+        """Unique visitors per day, summed: the hash changes daily, so one person on two days counts twice."""
+        pairs = select(PageHit.day, PageHit.visitor).where(*period, *where).distinct().subquery()
+        return db.scalar(select(func.count()).select_from(pairs)) or 0
+
+    per_day = {d: (n, u) for d, n, u in db.execute(select(PageHit.day, func.count(), func.count(PageHit.visitor.distinct())).where(*period, views).group_by(PageHit.day))}
+    daily = []
+    for i in range(days):
+        d = today - timedelta(days=i)
+        n, u = per_day.get(d, (0, 0))
+        daily.append(dict(label=f'{d:%d.%m} · {WEEKDAYS[d.weekday()]}', views=n, visitors=u, weekend=d.weekday() >= 5))
+    peak = max((row['views'] for row in daily), default=0) or 1
+    for row in daily:
+        row['width'] = round(row['views'] * 100 / peak)
+    total_views = sum(row['views'] for row in daily)
+    total_visitors = sum(row['visitors'] for row in daily)
+    count = func.count().label('n')
+    pages = db.execute(select(PageHit.path, count, func.count(PageHit.visitor.distinct())).where(*period, views).group_by(PageHit.path).order_by(desc('n'), PageHit.path).limit(15)).all()
+    referrers = db.execute(select(PageHit.ref_host, count).where(*period, views, PageHit.ref_host.is_not(None)).group_by(PageHit.ref_host).order_by(desc('n'), PageHit.ref_host).limit(10)).all()
+    direct = db.scalar(select(func.count()).select_from(PageHit).where(*period, views, PageHit.ref_host.is_(None))) or 0
+    devices = dict(db.execute(select(PageHit.device, func.count()).where(*period, views).group_by(PageHit.device)).all())
+    goal_counts = dict(db.execute(select(PageHit.goal, func.count()).where(*period, PageHit.kind == 'goal').group_by(PageHit.goal)).all())
+    goals = [(label, goal_counts.get(key, 0), visitors(PageHit.goal == key)) for key, label in HIT_GOALS.items()]
+    probnik_open = visitors(views, PageHit.path.like('/probnik%'))
+    trainer_open = visitors(views, PageHit.path.like('/trenazher%'))
+    conversions = [
+        ('Пробник: завершили / открыли', visitors(PageHit.goal == 'probnik_finish'), probnik_open),
+        ('Пробник: поделились / завершили', visitors(PageHit.goal == 'probnik_share'), visitors(PageHit.goal == 'probnik_finish')),
+        ('Тренажёр: завершили сессию / открыли', visitors(PageHit.goal == 'trainer_finish'), trainer_open),
+        ('WhatsApp: нажали / все посетители', visitors(PageHit.goal == 'whatsapp'), total_visitors),
+        ('Любой контакт (WhatsApp, Telegram, форма) / все посетители', visitors(PageHit.goal.in_(('whatsapp','telegram','signup_form'))), total_visitors),
+    ]
+    mobile = devices.get('mobile', 0)
+    return render(request,db,'stats.html',days=days,periods=STATS_PERIODS,start=start,today=today,daily=daily,
+        total_views=total_views,total_visitors=total_visitors,pages=pages,referrers=referrers,direct=direct,
+        mobile=mobile,desktop=devices.get('desktop',0),mobile_share=percent(mobile,total_views),desktop_share=percent(devices.get('desktop',0),total_views),
+        goals=goals,whatsapp=goal_counts.get('whatsapp',0),conversions=[(label,a,b,percent(a,b)) for label,a,b in conversions],
+        has_data=bool(total_views or goal_counts),retention=HIT_RETENTION_DAYS)
 
 
 @app.get('/admin/{section}')

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}{% block title %}Статистика сайта · {{settings.title or 'mus.kz'}}{% endblock %}{% block content %}
+<p class="eyebrow">УПРАВЛЕНИЕ</p>
+<div class="section-heading"><h1>Статистика сайта</h1><nav class="stats-periods" aria-label="Период">{% for d in periods %}<a class="button small{% if d != days %} outline{% endif %}" href="/admin/stats?days={{d}}"{% if d == days %} aria-current="page"{% endif %}>{{d}} дней</a>{% endfor %}</nav></div>
+<p class="muted">Публичный сайт, {{start.strftime('%d.%m.%Y')}} – {{today.strftime('%d.%m.%Y')}} (Asia/Qyzylorda). Собственный счётчик: без cookies, IP-адресов и сторонних сервисов. Посетитель считается отдельно в каждый день.</p>
+{% if not has_data %}<p class="notice">За этот период данных нет. Просмотры появятся после публикации сайта с новым счётчиком.</p>{% endif %}
+<div class="stats"><div><span>Просмотры страниц</span><strong>{{total_views}}</strong></div><div><span>Посетители по дням</span><strong>{{total_visitors}}</strong></div><div><span>С телефона</span><strong>{{mobile_share}}</strong><small class="muted">компьютер {{desktop_share}}</small></div><div><span>Нажали WhatsApp</span><strong>{{whatsapp}}</strong></div></div>
+
+<h2>Конверсии</h2>
+<div class="table-wrap"><table class="stats-table"><thead><tr><th>Показатель</th><th class="num">Посетители</th><th class="num">Доля</th></tr></thead><tbody>
+{% for label,part,whole,share in conversions %}<tr><td>{{label}}</td><td class="num">{{part}} / {{whole}}</td><td class="num"><strong>{{share}}</strong></td></tr>{% endfor %}
+</tbody></table></div>
+
+<div class="stats-grid">
+<section><h2>Популярные страницы</h2><div class="table-wrap"><table class="stats-table"><thead><tr><th>Страница</th><th class="num">Просмотры</th><th class="num">Посетители</th></tr></thead><tbody>
+{% for path,n,u in pages %}<tr><td class="path">{{path}}</td><td class="num">{{n}}</td><td class="num">{{u}}</td></tr>{% else %}<tr><td colspan="3" class="muted">Пока нет просмотров.</td></tr>{% endfor %}
+</tbody></table></div></section>
+<section><h2>Откуда пришли</h2><div class="table-wrap"><table class="stats-table"><thead><tr><th>Сайт</th><th class="num">Просмотры</th></tr></thead><tbody>
+{% for host,n in referrers %}<tr><td class="path">{{host}}</td><td class="num">{{n}}</td></tr>{% endfor %}
+<tr><td class="muted">Прямые заходы и переходы внутри сайта</td><td class="num">{{direct}}</td></tr>
+</tbody></table></div></section>
+</div>
+
+<h2>Цели</h2>
+<div class="table-wrap"><table class="stats-table"><thead><tr><th>Действие</th><th class="num">Раз</th><th class="num">Посетители</th></tr></thead><tbody>
+{% for label,n,u in goals %}<tr><td>{{label}}</td><td class="num">{{n}}</td><td class="num">{{u}}</td></tr>{% endfor %}
+</tbody></table></div>
+
+<h2>По дням</h2>
+<div class="table-wrap"><table class="stats-table stats-days"><thead><tr><th>Дата</th><th class="num">Просмотры</th><th class="num">Посетители</th><th class="bar-cell"><span class="visually-hidden">График</span></th></tr></thead><tbody>
+{% for row in daily %}<tr{% if row.weekend %} class="weekend"{% endif %}><td>{{row.label}}</td><td class="num">{{row.views}}</td><td class="num">{{row.visitors}}</td><td class="bar-cell">{% if row.views %}<span class="bar" style="width:{{row.width}}%"></span>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div>
+<p class="muted stats-note">Боты, автоматические браузеры и посетители с включённым «Не отслеживать» не учитываются. Записи старше {{retention}} дней удаляются автоматически.</p>
+{% endblock %}

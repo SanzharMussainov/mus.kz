@@ -1,22 +1,38 @@
-/* Yandex Metrica for the public site (landing and free tools). Not loaded in the cabinet.
-   Set ID to the counter number from metrika.yandex.ru; while it is 0 nothing is loaded.
-   Goals to create in Metrica (type "JavaScript event", identifier as below):
-     whatsapp, telegram, signup_form   — clicks on the contact links
-     probnik_finish, probnik_share     — test finished, result card shared
-     trainer_finish, zadacha_answer    — trainer session finished, task of the day answered */
+/* First-party visit counter for the public site (landing and free tools). Not loaded in the cabinet.
+   Sends a small anonymous beacon to the cabinet (POST /hit): page path, referrer site, goal name.
+   No cookies, no third-party services; the cabinet keeps no IP or browser string.
+   Goals: whatsapp, telegram, signup_form   — clicks on the contact links
+          probnik_finish, probnik_share     — test finished, result card shared
+          trainer_finish, zadacha_answer    — trainer session finished, task of the day answered
+   Results: cabinet → Статистика сайта (/admin/stats). */
 (function () {
-  var ID = 0;
+  var ENDPOINT = 'https://mus-kz.onrender.com/hit';
+  var loc = window.location;
+  var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(loc.hostname);
+  var dnt = navigator.doNotTrack === '1' || navigator.doNotTrack === 'yes' || window.doNotTrack === '1';
+  // Local builds and tests are not counted unless the address has ?track=1.
+  var enabled = !dnt && (!local || /[?&]track=1(&|$)/.test(loc.search));
+  // For local testing only: window.MUS_HIT_URL points the beacons at a local cabinet.
+  var url = (local && window.MUS_HIT_URL) || ENDPOINT;
+
+  function send(data) {
+    if (!enabled) return;
+    var body = JSON.stringify(data);
+    // A string body goes as text/plain: a simple cross-origin request without a preflight.
+    try { if (navigator.sendBeacon && navigator.sendBeacon(url, body)) return; } catch (e) {}
+    try { fetch(url, { method: 'POST', body: body, keepalive: true, mode: 'no-cors', credentials: 'omit' }); } catch (e) {}
+  }
+
+  function referrerOrigin() {
+    // Only the site the visitor came from, never the full address (it can hold search queries).
+    try { return document.referrer ? new URL(document.referrer).origin : ''; } catch (e) { return ''; }
+  }
+
   window.musGoal = function (name) {
-    if (ID && typeof window.ym === 'function') window.ym(ID, 'reachGoal', name);
+    send({ k: 'goal', p: loc.pathname, g: String(name) });
   };
-  if (!ID) return;
-  (function (m, e, t, r, i, k, a) {
-    m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
-    m[i].l = 1 * new Date();
-    k = e.createElement(t); a = e.getElementsByTagName(t)[0];
-    k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
-  })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
-  window.ym(ID, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: false });
+  send({ k: 'view', p: loc.pathname, r: referrerOrigin() });
+
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;

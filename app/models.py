@@ -1,7 +1,7 @@
-from sqlalchemy import String, Text, Integer, Boolean, ForeignKey, JSON, UniqueConstraint
+from sqlalchemy import String, Text, Integer, Boolean, ForeignKey, JSON, UniqueConstraint, Date, Index
 from sqlalchemy.orm import Mapped, mapped_column
 from .db import Base, UTCDateTime, now
-from datetime import datetime
+from datetime import datetime, date
 
 
 class SoftDelete:
@@ -185,3 +185,19 @@ class LoginFailure(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     key: Mapped[str] = mapped_column(String(300), index=True)
     created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=now)
+
+
+class PageHit(Base):
+    """First-party visit counter of the public site. No IP, no User-Agent, no cookies:
+    `visitor` is a keyed hash that changes every day, so it only counts unique visitors per day."""
+    __tablename__ = 'page_hits'
+    __table_args__ = (Index('ix_page_hits_day_kind', 'day', 'kind'), Index('ix_page_hits_day_visitor', 'day', 'visitor'))
+    id: Mapped[int] = mapped_column(primary_key=True)
+    created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=now)
+    day: Mapped[date] = mapped_column(Date)
+    kind: Mapped[str] = mapped_column(String(10))
+    path: Mapped[str] = mapped_column(String(200))
+    goal: Mapped[str | None] = mapped_column(String(30), nullable=True)
+    ref_host: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    device: Mapped[str] = mapped_column(String(10))
+    visitor: Mapped[str] = mapped_column(String(16))
